@@ -52,9 +52,9 @@ alkranal_1,dlg,EntryList/9/Text,0,"""물론 아니야. 어두운 터널에서 �
 alkranal_1,dlg,EntryList/10/Text,0,"""물론이죠."""
 alkranal_1,dlg,ReplyList/0/Text,0,"""그것처럼 보입니다. 더 이상 그런 얘기를 듣고 싶지 않아요""."
 alkranal_1,dlg,ReplyList/1/Text,0,"""그놈은 그 아래에서 상자를 약탈하려고 할 때 함정에 잡혔어요""."
-alkranal_1,dlg,ReplyList/2/Text,0,"""이야기를 나누고 싶지만, 참석해야 할 중요한 일들이 있어."""
+alkranal_1,dlg,ReplyList/2/Text,0,"""이야기를 나누고 싶지만, 처리해야 할 중요한 일들이 있어."""
 alkranal_1,dlg,ReplyList/4/Text,0,"""나는 그를 언더다크의 입구를 지키도록 남겨두었다."""
-alkranal_1,dlg,ReplyList/5/Text,0,"""이야기를 나누고 싶지만, 참석해야 할 중요한 일들이 있어."""
+alkranal_1,dlg,ReplyList/5/Text,0,"""이야기를 나누고 싶지만, 처리해야 할 중요한 일들이 있어."""
 alkranal_1,dlg,ReplyList/7/Text,0,"""그는 나를 죽이려 했고, 그 대가를 치른 것뿐이야."""
 alkranal_1,dlg,ReplyList/8/Text,0,"""날 모욕하려 들지만 통하지 않을 거야. 날 내버려둬, 독을 뱉는 자여."""
 alkranal_1,dlg,ReplyList/9/Text,0,"""이건 네 관심사가 아니야, 알크라날. 자신의 일에 집중하는 게 현명할 거야."""
@@ -75,13 +75,13 @@ alkranal_2,dlg,EntryList/11/Text,0,"<StartAction>[비열한 미소]</Start> ""�
 alkranal_2,dlg,EntryList/12/Text,0,<StartAction>[비열한 미소]</Start>###############################################################################
 alkranal_2,dlg,ReplyList/0/Text,0,"""너는 나를 기다리지 않았어. 나는 준비가 되지 않았지..."""
 alkranal_2,dlg,ReplyList/1/Text,0,"""나는 당신의 말투를 좋아하지 않아..."""
-alkranal_2,dlg,ReplyList/3/Text,0,"""이 일에 대한 마지막 말이 아직 끝난 것은 아니다."""
+alkranal_2,dlg,ReplyList/3/Text,0,"""이 일은 아직 끝나지 않았다."""
 alkranal_2,dlg,ReplyList/9/Text,0,"""다시 나에게 말해?"""
 alkranal_2,dlg,ReplyList/10/Text,0,"""이 경비 임무는 모욕이다!"""
 alkranal_2,dlg,ReplyList/12/Text,0,"""당신이 원하는 대로""."
 alkranal_2,dlg,ReplyList/14/Text,0,"알크라날, 난 자네의 명령을 받지 않는다."
 alkranal_3,dlg,EntryList/0/Text,0,"""날 내버려 둬, 쓰레기 같은 놈!"""
-alkranal_3,dlg,EntryList/2/Text,0,"""어떻게 감히 그런 말투로 우리에게 감히 말할 수 있단 말인가!"""
+alkranal_3,dlg,EntryList/2/Text,0,"""어떻게 감히 그런 말투로 우리에게 말할 수 있단 말인가!"""
 alkranal_3,dlg,EntryList/3/Text,0,"""사병님, 저는 여기 지휘관이고, 이 두 분은 제 명령을 따르실 겁니다""."
 alkranal_3,dlg,EntryList/4/Text,0,"""왜 이렇게 대하는지 궁금하냐?"""
 alkranal_3,dlg,EntryList/5/Text,0,"""그건 정말 좋았을 텐데, 넌 다 망쳤어..."""
@@ -144,7 +144,7 @@ drow_6,dlg,EntryList/0/Text,0,"""이 식물들은 정말 멋져."""
 drow_7,dlg,EntryList/0/Text,0,"""이 지역은 버려진 것 같다."""
 drow_8,dlg,EntryList/0/Text,0,"""나는 이것에 대해 나쁜 느낌을 가지고 있습니다""."
 drowsearch,dlg,EntryList/0/Text,0,"""사령관 <FirstName>. 이 정착지의 모든 표면 거주자들을 처리하라는 명령이 있습니다. 여기서 어떤 사람들을 보셨나요?"""
-drowsearch,dlg,EntryList/1/Text,0,흠. 괜찮으시다면 주변을 좀 둘러보겠습니다.
+drowsearch,dlg,EntryList/1/Text,0,"""흠. 괜찮으시다면 주변을 좀 둘러보겠습니다."""
 drowsearch,dlg,EntryList/2/Text,0,피위비엔은 모든 것을 신중히 확인하라고 말했다.
 drowsearch,dlg,EntryList/3/Text,0,"""명령은 명령이고 피위비엔은 실패를 용납하지 않는다."""
 drowsearch,dlg,EntryList/4/Text,0,"""네, 맞습니다. 가자."""
@@ -223,7 +223,7 @@ druid_1,dlg,EntryList/64/Text,0,"""정말 깊은 곳에서는 이 사실이 불�
 druid_1,dlg,EntryList/65/Text,0,"""나는 드로우가 아니며, 나의 신은 숲의 여신 미엘리키입니다. 나는 사물들을 그대로 볼 수 있습니다. 진실을 들어주실까요?"""
 druid_1,dlg,EntryList/66/Text,0,"""당신들이 롤스라고 부르는 여신은 한때 아라우슈니였으며, 코렐론 라레티안의 배우자였고, 셀다린의 최고 신으로서 모든 엘프의 창조자였다."""
 druid_1,dlg,EntryList/67/Text,0,"""아라우슈네는 장인들의 수호신이자 엘프 운명의 신이었고, 훗날 그녀처럼 어둡고 아름다운 용모를 가진 모든 엘프의 수호자가 되었다."""
-druid_1,dlg,EntryList/68/Text,0,"""아라우슈네는 연인과의 사이에서 바에라운과 에일리스트레이라는 두 자녀를 낳았고 모든 게 순조로울 터였다. 하지만 운명의 직조공인 그녀의 사악한 본성이 점점 더 고개를 쳐들었다."""
+druid_1,dlg,EntryList/68/Text,0,"""아라우슈네는 연인과의 사이에서 바에라운과 에일리스트레이라는 두 자녀를 낳았고 모든 게 순조로울 터였다. 하지만 운명의 위버인 그녀의 사악한 본성이 점점 더 고개를 쳐들었다."""
 druid_1,dlg,EntryList/69/Text,0,"""결국 그녀는 세일다린의 첫 번째를 배신하여 악의 신인 가우나다우르, 말라와 다른 타락한 신들과 함께 아르반도르를 침략하려고 시도했다""."
 druid_1,dlg,EntryList/70/Text,0,"""아라우슈네가 범죄로 인해 애비스의 거미 악마로 추방되었고, 거기서 롤트라는 이름을 얻었다."""
 druid_1,dlg,EntryList/71/Text,0,"""하지만 그녀는 자발적으로 떠난 것이 아니었다. 그녀의 범죄에 수없이 가담했던 그녀의 추종자들인 드로우들은 평화와 질서를 재구축하기 위해 지상에서 쫓겨났다."""
@@ -255,7 +255,7 @@ druid_1,dlg,EntryList/96/Text,0,우리는 금과 은과 같은 보물을 필요�
 druid_1,dlg,EntryList/97/Text,0,"""더러운 피조물. 넌 완전히 썩었어. 유감이지만 더 이상 널 위해 해줄 수 있는 게 없군. 죽어서 네 여신의 영원한 고통을 겪어라!"""
 druid_1,dlg,ReplyList/2/Text,0,나는 여전히 엘프들의 신화석을 찾고 있습니다.
 druid_1,dlg,ReplyList/5/Text,0,<StartAction> [ 무릎을 꿇] </Start>
-druid_1,dlg,ReplyList/17/Text,0,아니. 난 아직 엘프들의 미살라를 찾고 있다.
+druid_1,dlg,ReplyList/17/Text,0,아니. 난 아직 엘프들의 미살 돌을 찾고 있다.
 druid_1,dlg,ReplyList/18/Text,0,"""네 여신에 대해 말해봐."""
 druid_1,dlg,ReplyList/19/Text,0,"""내 여신, 거미 여왕 롤스에 대해 뭘 알지?"""
 druid_1,dlg,ReplyList/20/Text,0,"""그녀에 대해 말해줘."""
@@ -363,7 +363,7 @@ iounstone_lavend,dlg,ReplyList/9/Text,0,20 레벨의 마법
 iounstone_lavend,dlg,ReplyList/10/Text,0,마법 레벨 감소
 iounstone_lavend,dlg,ReplyList/11/Text,0,19레벨의 마법
 iounstone_lavend,dlg,ReplyList/12/Text,0,18 레벨의 마법
-iounstone_lavend,dlg,ReplyList/13/Text,0,17 레벨 마법
+iounstone_lavend,dlg,ReplyList/13/Text,0,주문 레벨 17
 iounstone_lavend,dlg,ReplyList/14/Text,0,16 레벨의 마법
 iounstone_lavend,dlg,ReplyList/15/Text,0,15 레벨의 마법
 iounstone_lavend,dlg,ReplyList/16/Text,0,14 레벨의 마법
@@ -398,7 +398,7 @@ iounstone_purple,dlg,ReplyList/9/Text,0,이온 돌에 마법을 저장하라
 iounstone_purple,dlg,ReplyList/10/Text,0,"그래, 마법을 보관하고 싶어요."
 iounstone_vibran,dlg,EntryList/0/Text,0,선명한 보라색 아이운 스톤에 주문을 걸어 보관할 수 있게 하세요.
 lilla,dlg,EntryList/0/Text,0,"""가자!"""
-lilla,dlg,EntryList/2/Text,0,"""가라, 검은 악마야!"""
+lilla,dlg,EntryList/2/Text,0,"""우리를 놓아줘, 검은 악마야!"""
 lilla,dlg,EntryList/3/Text,0,"""우리는 이것에 대해 아무것도 모릅니다. 가자!"""
 lilla,dlg,EntryList/4/Text,0,"""웨스틴은 맞다. 너희들은 다름 아닌 악한 짐승들일 뿐!"""
 lilla,dlg,EntryList/5/Text,0,"<StartAction>[울기 시작합니다]</Start>""나를 내버려 두오... 끔찍한 짐승아..."""
@@ -417,7 +417,7 @@ llomir_1,dlg,EntryList/6/Text,0,"""우리는 그러한 작전을 위한 장비�
 llomir_1,dlg,EntryList/7/Text,0,"""나는 알고 있지만, 여기서 죽는다는 생각은 없다. 어떻게 해야 할지 모르겠지만, 혼자 돌아갈 길을 찾을 수 있다는 것을 확신한다. 강제로 그렇게 해야 한다 해도 말이다. 네가 어떻게 될 거야? 피위비엔과 함께 마지막까지 있을 거야?"""
 llomir_1,dlg,EntryList/8/Text,0,"""대부분의 군인들은 같은 생각을 하고, 그들은 내게 맞서 싸워서 목숨을 버리지 않을 것이다. 피위비엔 혼자서는 나에게 맞서기에는 역부족이다."""
 llomir_1,dlg,EntryList/9/Text,0,"""지혜롭게 선택하라. 이런 절망적인 시기에 힘을 분산하는 것은 어리석은 일이다."""
-llomir_1,dlg,EntryList/10/Text,0,좋다. 적절한 기회가 올 때까지 당분간은 그 어리석은 여자의 명령을 계속 따르겠다.
+llomir_1,dlg,EntryList/10/Text,0,"좋다. 적절한 기회가 올 때까지 당분간은 그 어리석은 여자의 명령을 계속 따르겠다."""
 llomir_1,dlg,ReplyList/0/Text,0,"""Lolth는 우리가 신화 돌을 찾아야 한다고 합니다."
 llomir_1,dlg,ReplyList/2/Text,0,"""무엇을 원하나, 라로미르?"""
 llomir_1,dlg,ReplyList/3/Text,0,"""알아. 피위비엔은 변변찮은 사냥꾼 무리가 아니라 군대를 데려왔어야 했어. 강가 야영지에 보급품을 두고 왔다는 사실도 생각하지 못했지."""
@@ -442,10 +442,10 @@ llomir_2,dlg,ReplyList/5/Text,0,"""평화란 환상일 뿐이야. 이 바닥의 
 llomir_2,dlg,ReplyList/6/Text,0,"""희망은 마지막에 사라지지 않는다."""
 llomir_2,dlg,ReplyList/7/Text,0,"""알 수 없지만, 그래도 시도해볼게."""
 llomir_2,dlg,ReplyList/8/Text,0,"""당신이 원하는 대로 해, 하지만 내 길을 방해하지 마, 라로미르."""
-llomir_2,dlg,ReplyList/9/Text,0,"""고작 그 정도겠지, 르로미르. 어디 두고 보자고..."""
+llomir_2,dlg,ReplyList/9/Text,0,"""그건 두고 봐야지, 로미르. 어디 두고 보자고..."""
 llomir_2,dlg,ReplyList/10/Text,0,"""항상 혼자 있지 않다는 건 좋다, 라로미르."""
 llomir_2,dlg,ReplyList/11/Text,0,"""이 감성적인 헛소리들을 내게 구해 주시오. 오직 강인만이 살아남을 수 있습니다."
-llomir_2,dlg,ReplyList/12/Text,0,"""다른 대안은 필요 없다. 나는 강하며 거미 여신님의 은총을 받고 있지. 징징대지 말고 시키는 대로 해라. 그렇지 않으면 불경죄로 네 목을 베어 버릴 테니."""
+llomir_2,dlg,ReplyList/12/Text,0,"""다른 대안은 필요 없다. 나는 강하며 거미 여신님의 은총을 받고 있지. 징징대지 말고 시키는 대로 해라. 그렇지 않으면 불경죄로 널 죽여 버릴 테니."""
 llomir_2,dlg,ReplyList/14/Text,0,"""아마 여기 표면에서 하나를 찾을 수 있을 거야."""
 llomir_3,dlg,EntryList/1/Text,0,<StartAction>[시끄러]</Start>####################################################################################################################################################################################################################################################
 llomir_3,dlg,EntryList/2/Text,0,"피위비엔은 귀찮은 사람이라 했고, 그녀의 고집은 참을 수 없을 정도였지만, 그녀는 우리를 필요로 했다. 트리안디르는 자신의 병사들을 가지고 있었다."
@@ -530,7 +530,7 @@ llomir_5,dlg,EntryList/10/Text,0,"""네가 원하는 대로 할 것이다."""
 llomir_5,dlg,EntryList/11/Text,0,"""네가 원하는 대로 할 것이다."""
 llomir_5,dlg,EntryList/12/Text,0,"""네가 원하는 대로 할 것이다."""
 llomir_5,dlg,EntryList/13/Text,0,"""빛이 눈을 찔러. 눈이 멀 정도로 밝아. 후드로 눈을 가리면 괜찮아질지도 모르겠지만, 그마저도 제대로 보기가 힘들군. 당신은 어때?"""
-llomir_5,dlg,EntryList/14/Text,0,"""나는 쉽게 속지 않지만 그는 속아 넘어갔다. 그는 독사만큼이나 위험하다."""
+llomir_5,dlg,EntryList/14/Text,0,"""나는 쉽게 속지 않지만 그는 나를 속였다. 그는 독사만큼이나 위험하다."""
 llomir_5,dlg,EntryList/15/Text,0,"""그는 우리를 두려워하는 것 같습니다. 트리안더가 우리를 그의 군대에 받아들이기로 한 결정에 동의하지 않고 있어요."""
 llomir_5,dlg,EntryList/16/Text,0,"""트리안디르는 오늘 많은 병사들을 잃었습니다. 피위비엔의 병에서 일부를 얻은 것 같네요... 만약 제가 말씀드리는 것이 무엇인지 아시다면."""
 llomir_5,dlg,EntryList/17/Text,0,"""우리는 보게 될 것입니다. 나는 내 몫으로 문제를 피하려고 노력할 것입니다""."
@@ -591,7 +591,7 @@ llomir_5,dlg,ReplyList/33/Text,0,맞다. 이건 우리들의 죽음을 의미했
 llomir_5,dlg,ReplyList/34/Text,0,"""내가 롤트에서 미엘리키로 개종했을 때, 숲의 여주인은 나를 태양으로부터 보호하겠다고 약속했고, 분명히 그녀는 그 약속을 지켰다."""
 llomir_5,dlg,ReplyList/35/Text,0,"""그녀는 자녀들에게 주변 환경과 평화롭게 살아가고 서로를 용납할 수 있도록 가르칩니다. 하지만 필요할 때는 자신들을 방어하기 위해 조심해야 합니다."""
 llomir_5,dlg,ReplyList/36/Text,0,"""당신이 원하는 대로""."
-llomir_5,dlg,ReplyList/37/Text,0,"""지하 세계에 있을 때 롤스가 환속에 나타나 태양으로부터 나를 보호하겠다고 약속해 주었지. 아직도 그 힘이 유효한 것 같군."""
+llomir_5,dlg,ReplyList/37/Text,0,"""지하 세계에 있을 때 롤스가 환영 속에 나타나 태양으로부터 나를 보호하겠다고 약속해 주었지. 아직도 그 힘이 유효한 것 같군."""
 llomir_5,dlg,ReplyList/38/Text,0,"트리안디르는 로틀의 힘이 표면에 미치지 못할 것이라고 말했지만, 그녀의 보호는 여전히 작동합니다."
 llomir_5,dlg,ReplyList/39/Text,0,"""네가 맞아. 조심해."""
 llomir_5,dlg,ReplyList/40/Text,0,"""물론, 그 여자 에게 더 이상 기도 하지 않음에도 불구하고, 그녀는 여전히 내게 그녀의 보호 를 부여 합니다. 이 일이 얼마나 오래 지속 될지 보자""."
@@ -601,7 +601,7 @@ llomir_5,dlg,ReplyList/45/Text,0,"""슬프라, 미어, 나는 성직자 여인�
 llomir_5,dlg,ReplyList/47/Text,0,"""다른 결과를 기대했나?"""
 llomir_5,dlg,ReplyList/48/Text,0,"""그의 병사들을 보시오. 우리와 경쟁할 만한 사람은 아무도 없습니다."""
 llomir_5,dlg,ReplyList/49/Text,0,"""아마 그럴 거야. 하지만 승자의 정신이 부족하네."""
-llomir_5,dlg,ReplyList/50/Text,0,"""나는 이미 피해망상적인 지도자들은 넌더리가 나도록 겪었어."""
+llomir_5,dlg,ReplyList/50/Text,0,"""나는 이미 피해망상적인 지도자들을 넌더리가 나도록 겪었어."""
 llomir_5,dlg,ReplyList/51/Text,0,"""그동안 트리안디르의 게임을 해볼까. 하지만 기회가 되면 나는 떠나버리겠어."""
 llomir_5,dlg,ReplyList/52/Text,0,나는 혼자 일하는 게 더 낫다.
 llomir_5,dlg,ReplyList/54/Text,0,"""좋으면 저를 따라오세요. 항상 동반자가 있으면 좋습니다."""
@@ -629,7 +629,7 @@ lolth_1,dlg,EntryList/20/Text,0,"당신은 언더다크를 떠나고 지표면�
 lolth_1,dlg,EntryList/21/Text,0,"또 한 번 더 특별한 은혜를 베풀어 드리겠습니다. 당신은 제 반려동물 중 하나, 거대한 거미를 하루에 한 번 불러내어 악한 표면 거주자들을 상대하는 데 도움을 받을 수 있습니다."
 lolth_1,dlg,ReplyList/0/Text,0,"인정하건대, 내 기준을 스스로 뛰어넘기까지 했지."
 lolth_1,dlg,ReplyList/1/Text,0,"미안합니다, 거미의 여왕님."
-lolth_1,dlg,ReplyList/2/Text,0,<StartAction>[마지못해]</Start> 제 숭배를 받도록 제게 무슨 짓을 한 것입니까?
+lolth_1,dlg,ReplyList/2/Text,0,<StartAction>[마지못해]</Start> 제 숭배를 받을 만한 무슨 일을 제게 해주셨습니까?
 lolth_1,dlg,ReplyList/4/Text,0,"우리는 거의 당신의 호의를 잃은 것 같았습니다, 거미의 위대한 여왕님."
 lolth_1,dlg,ReplyList/5/Text,0,왜 내게 당신의 동물들이 공격을 가했나?
 lolth_1,dlg,ReplyList/6/Text,0,난 거미들에게 비난의 대상이 되어버렸어.
@@ -670,7 +670,7 @@ nelad_1,dlg,EntryList/4/Text,0,"""그러나 네가 성공한 동안, 롤스의 �
 nelad_1,dlg,EntryList/5/Text,0,"""이번 시험은 승천을 위한 것이었고 나는 실패했다..."""
 nelad_1,dlg,EntryList/6/Text,0,"""맞아. 어차피 내 영혼은 이미 잃었다. 자비를 베풀어 지금 여기서 내 고통을 끝내 줘."""
 nelad_1,dlg,EntryList/7/Text,0,"<StartAction>[눈물이 그의 눈에 고여]</Start>""자비를 베풀고 저를 죽여!"""
-nelad_1,dlg,EntryList/8/Text,0,"""롤스가 내 영혼을 삼키고 영원히 끝없는 고통 속에서 고문당할 거라는 걸 알고 있잖아."""
+nelad_1,dlg,EntryList/8/Text,0,"""롤스가 내 영혼을 삼키고 내가 영원히 끝없는 고통 속에서 고문당할 거라는 걸 알고 있잖아."""
 nelad_1,dlg,EntryList/9/Text,0,"""모든 사람이 이렇게 받을거야. 너도 그러하잖아. 어느 날 네가 그녀의 시험 중 하나를 통과하지 못해 내 끝없는 고통에 나랑 같이 갈 거야""."
 nelad_1,dlg,EntryList/10/Text,0,"<StartAction>[피를 뱉는 동안 웃음]</Start> ""나도 그녀의 편이었다. 얼마나 오랫동안 당신은 이 끝없는 음모와 계획을 살아남을 수 있을 것인가?"""
 nelad_1,dlg,EntryList/11/Text,0,"""기다리는 것은 고문과 고통뿐이다. 심지어 대모들조차 그런 식으로 최후를 맞이하지. 은총을 잃고 소멸하는 것이다."""
@@ -690,7 +690,7 @@ nelad_1,dlg,ReplyList/15/Text,0,"""이건 참 끔찍해!"""
 nelad_1,dlg,ReplyList/17/Text,0,"<StartAction>[사악한 미소]</Start> ""너는 위대한 거미 여왕님의 경이 중 하나가 될 것이다. 어쩌면 그 뒤에 내가 널 죽일지도 모르지..."""
 nelad_1,dlg,ReplyList/18/Text,0,"""하지만 당신도 저와 함께 거미 동굴에 있었잖아요. 우리에게는 선택의 여지가 없었어요."""
 piwiewien_1,dlg,EntryList/0/Text,0,"""공격에 준비되셨습니까?"""
-piwiewien_1,dlg,EntryList/1/Text,0,"""이것이 우리의 유일한 기회다! 병사들은 이미 지상의 피를 맛보고 싶어 안달이 났다. 너희가 그들과 합류하든, 아니면 그들의 칼이 먼저 너희의 피를 보게 될 것이다!"""
+piwiewien_1,dlg,EntryList/1/Text,0,"""이것이 우리의 유일한 기회다! 병사들은 이미 지상의 피를 맛보고 싶어 안달이 났다. 너희가 그들과 합류하지 않으면 그들의 칼이 먼저 너희의 피를 보게 될 것이다!"""
 piwiewien_1,dlg,EntryList/2/Text,0,"""좋아요. 오른쪽 측면을 지휘하고 동쪽을 따라 마을에 도착할 때까지 북쪽을 따라가세요""."
 piwiewien_1,dlg,EntryList/3/Text,0,"""그들이 실개천과 관련이 있을 것 같군. 이쪽으로는 아무도 도망치지 못하게 확실히 지키게."""
 piwiewien_1,dlg,EntryList/4/Text,0,"""로미르는 길을 따라 남쪽에서 공격할 것이다. 너희 두 부대는 마을 중앙에서 합류하게 될 것이다."""
@@ -705,7 +705,7 @@ piwiewien_1,dlg,EntryList/12/Text,0,"""내가... 내가 널 때릴 때까지""..
 piwiewien_1,dlg,EntryList/13/Text,0,<StartAction>[오랫동안 잠묵히 너를 쳐다본다]</Start>
 piwiewien_1,dlg,EntryList/15/Text,0,<StartAction>[가난]</Start>############################################
 piwiewien_1,dlg,EntryList/16/Text,0,"""어찌 그 가치 없는 쓰레기들이 감히 내 유물을 가져갈 용기를 낸단 말인가? 말해라! 어떻게 그들이 감히 그럴 수 있단 말이냐?????"""
-piwiewien_1,dlg,EntryList/18/Text,0,"<StartAction>[놀라며 당신을 쳐다보고]</Start> ""잠깐! 해임된 게 아니야!"""
+piwiewien_1,dlg,EntryList/18/Text,0,"<StartAction>[놀라며 당신을 쳐다보고]</Start> ""잠깐! 아직 물러가도 좋다고 하지 않았어!"""
 piwiewien_1,dlg,EntryList/20/Text,0,"<StartAction>[공포]</Start>""너... 너는..."""
 piwiewien_1,dlg,EntryList/21/Text,0,"<StartAction>[두려움에 떨며]</Start>""우리는 지상 엘프들의 고대 유물인 미살 석을 차지하러 왔습니다."""
 piwiewien_1,dlg,EntryList/22/Text,0,"""내 기대는 이 신화적 돌을 그 적절한 장소에서 발견하는 것 - 이 단지의 방어의 일부분""이었습니다."
@@ -746,7 +746,7 @@ piwiewien_1,dlg,ReplyList/24/Text,0,"""왜 이 신화석을 여기서 찾길 기
 piwiewien_1,dlg,ReplyList/25/Text,0,"""하지만 미살 돌이 여기에 있었다면 지상으로 나가려던 우리 모두는 죽었을 것입니다."""
 piwiewien_1,dlg,ReplyList/26/Text,0,"""이제 어떻게 해야 할까요?"""
 piwiewien_1,dlg,ReplyList/27/Text,0,"""이곳은 언더다크보다 훨씬 거대한 새로운 세상이야. 어쩌면 모든..."""
-piwiewien_1,dlg,ReplyList/29/Text,0,"""이 미살라 돌에 대해 좀 더 말해줘."""
+piwiewien_1,dlg,ReplyList/29/Text,0,"""이 미살 돌에 대해 좀 더 말해줘."""
 piwiewien_1,dlg,ReplyList/30/Text,0,"""어떻게 작동시키거나 사용하나요?"""
 piwiewien_1,dlg,ReplyList/31/Text,0,"""진정하시는 게 좋을 겁니다, 안주인님. 수수께끼 같은 소리를 하고 계십니다."""
 piwiewien_1,dlg,ReplyList/32/Text,0,"""누구에게도 무릎을 꿇지 않는다."""
@@ -773,7 +773,7 @@ pleading,dlg,ReplyList/4/Text,0,"""우리는 마법의 보석, 신화 돌을 찾
 pleading,dlg,ReplyList/5/Text,0,"""숲에 있는 기념물이 있다..."""
 pleading,dlg,ReplyList/6/Text,0,"""진실을 말해! 더 이상 묻지 않을 거야!"""
 pleading,dlg,ReplyList/7/Text,0,"""나는 당신을 믿어요. 동료들이 떠나기 전까지는 여기 조용히 있어요."""
-sage,dlg,EntryList/0/Text,0,"""어둠 속의 사냥 시리즈""에 오신 것을 환영합니다. 제4부: 코르마토르를 플레이하고 계십니다."
+sage,dlg,EntryList/0/Text,0,"""""어둠 속의 사냥 시리즈""에 오신 것을 환영합니다. 제4부: 코르마토르를 플레이하고 계십니다."""
 sage,dlg,EntryList/1/Text,0,"""이 시리즈는 종족으로 엘프를, 하위 종족으로 드로우를 선택해야 합니다. 1장부터 시작하시기를 강력히 권합니다."""
 sage,dlg,EntryList/2/Text,0,"""미안하지만 11레벨 정도의 엘프 캐릭터가 필요해요. 준비되면 다시 오세요."""
 sage,dlg,EntryList/3/Text,0,"""이미 엘프 종족을 선택하셨군요. 4장은 대략 11레벨의 캐릭터가 필요합니다. 플레이할 준비가 되셨습니까?"""
@@ -818,7 +818,7 @@ sl5_nooble,dlg,EntryList/23/Text,0,숨기는 게 잘 안되지만 노력하겠�
 sl5_nooble,dlg,EntryList/24/Text,0,알았어. 벌써 둘러보고 있다고.
 sl5_nooble,dlg,EntryList/25/Text,0,- 맞아요
 sl5_nooble,dlg,EntryList/29/Text,0,괜찮아요
-sl5_nooble,dlg,EntryList/31/Text,0,찰싹 달라붙어 있을게. 그리고 뭐... 그 외에 다른 것도.
+sl5_nooble,dlg,EntryList/31/Text,0,"풀처럼 찰싹 달라붙어 있을게. 그리고, 어, 그 다른 게 뭐였더라."
 sl5_nooble,dlg,EntryList/37/Text,0,잘 됐다. 가능할 때 돌아와.
 sl5_nooble,dlg,ReplyList/0/Text,0,어떻게 지내나 노블?
 sl5_nooble,dlg,ReplyList/1/Text,0,지금은 아니죠
@@ -846,7 +846,7 @@ tarnes_1,dlg,EntryList/9/Text,0,난쟁이들은 기계적으로 잠그고 말았
 tarnes_1,dlg,EntryList/10/Text,0,"동쪽의 해시계로 가서 통행어 ""멜론""을 말하라. 엘프 방언으로, 당신들 말로 '친구'라는 뜻이다."
 tarnes_1,dlg,EntryList/11/Text,0,마침내 이 고통은 끝났다....
 tarnes_1,dlg,EntryList/12/Text,0,"난 타네스 타네, 한때 녹색 타네스라고 불렸어."
-tarnes_1,dlg,EntryList/13/Text,0,"이 빛은 낮의 빛이고, 저는 평평한 돌과 바위에서 지상 식물들을 길러냈습니다. 아름답지 않나요?"
+tarnes_1,dlg,EntryList/13/Text,0,"이 빛은 낮의 빛이고, 저는 평범한 돌과 바위에서 지상 식물들을 길러냈습니다. 아름답지 않나요?"
 tarnes_1,dlg,EntryList/14/Text,0,이 동굴은 수 세기 동안 내 집이었다.
 tarnes_1,dlg,EntryList/15/Text,0,"여러 년 동안 태양을 볼 수 없었지만, 이는 긴 이야기입니다."
 tarnes_1,dlg,EntryList/16/Text,0,"수백 년 전, 당신 종족이 지상을 향해 마지막으로 습격해 왔을 때 드워프, 스버프네블린, 하이 엘프 그리고 인간들이 동맹을 맺었습니다."
@@ -868,7 +868,7 @@ tarnes_1,dlg,EntryList/32/Text,0,모든 설치와 종속자들은 영원을 위�
 tarnes_1,dlg,EntryList/33/Text,0,완공 후 아무도 들어가지 않았습니다.
 tarnes_1,dlg,EntryList/34/Text,0,"이 전지대는 아래에서 오는 독수리 공격에 대한 첫 번째 방어선이었지만, 그 지역에서 미스트랄 광물을 발견하면서"
 tarnes_1,dlg,EntryList/35/Text,0,<StartAction>[웃음]</Start> 시도해 보세요. 당신이 죽는 것을 보는 것은 꽤 재미있을 것입니다.
-tarnes_1,dlg,EntryList/36/Text,0,난 인간가지만 지난 200년 동안 언더다크에 대해 더 깊게 알게 되었어. 정말로 내 집에서 나를 죽일 수 있다고 생각하나?
+tarnes_1,dlg,EntryList/36/Text,0,난 인간이지만 지난 200년 동안 언더다크에 대해 더 깊게 알게 되었어. 정말로 내 집에서 나를 죽일 수 있다고 생각하나?
 tarnes_1,dlg,EntryList/37/Text,0,보통은 그렇지 않아요.
 tarnes_1,dlg,EntryList/38/Text,0,어떻게 알아차렸어?
 tarnes_1,dlg,ReplyList/0/Text,0,물품이 필요합니다.
@@ -881,7 +881,7 @@ tarnes_1,dlg,ReplyList/7/Text,0,미로의 경호자들은 매우 튼튼해. 도�
 tarnes_1,dlg,ReplyList/8/Text,0,"아니, 지금은 아무것도 필요 없어."
 tarnes_1,dlg,ReplyList/9/Text,0,물론입니다.
 tarnes_1,dlg,ReplyList/10/Text,0,공룡 안에 잠겨있는 문들이 있습니다.
-tarnes_1,dlg,ReplyList/11/Text,0,다크 드워프 미로에는 어떻게 들어갈 수 있나?
+tarnes_1,dlg,ReplyList/11/Text,0,드워프 미로에는 어떻게 들어갈 수 있나?
 tarnes_1,dlg,ReplyList/12/Text,0,누구십니까 그리고 무엇을 말씀하시는 것이오?
 tarnes_1,dlg,ReplyList/13/Text,0,이 이상한 빛과 물체들이 뭐죠?
 tarnes_1,dlg,ReplyList/14/Text,0,여기서 뭘 하러 왔나?
@@ -898,7 +898,7 @@ tarnes_1,dlg,ReplyList/26/Text,0,이제 이것만으로 충분해.
 tarnes_1,dlg,ReplyList/28/Text,0,비밀번호가 필요한가요?
 tarnes_1,dlg,ReplyList/29/Text,0,이 텔레포트 장치들에 대해 말해봐.
 tarnes_1,dlg,ReplyList/31/Text,0,미로 안에서 무엇을 찾게 될까?
-tarnes_1,dlg,ReplyList/32/Text,0,다크 드워프 미로에는 어떻게 들어갈 수 있나?
+tarnes_1,dlg,ReplyList/32/Text,0,드워프 미로에는 어떻게 들어갈 수 있나?
 tarnes_1,dlg,ReplyList/33/Text,0,"이 곳을 떠날 수 없고, 당신의 임무는 미로의 마법을 유지하는 거야?"
 tarnes_1,dlg,ReplyList/34/Text,0,하이 엘프들의 역할은 무엇이었죠?
 tarnes_1,dlg,ReplyList/35/Text,0,더 많은 드워프 미로에 대해 말해줘
@@ -1035,7 +1035,7 @@ thriandir_4,dlg,ReplyList/48/Text,0,"""미엘리키의 드루이드를 찾았지
 thriandir_4,dlg,ReplyList/49/Text,0,"""아니, 이 지역은 무한하고 피우비엔은 마을이 발견된 후 계속하도록 강요했습니다""."
 thriandir_4,dlg,ReplyList/50/Text,0,"""그분들이 이미 말하지 않은 어떤 것을 말해줄 거라고 정말로 생각하십니까?"""
 thriandir_4,dlg,ReplyList/52/Text,0,"""이것은 신성모독이야! 롤스의 진노가 끔찍할 것이다!"""
-thriandir_4,dlg,ReplyList/53/Text,0,"""당장 썩 물러나라! 드로우는 햇빛 아래서 살아남을 수 없다!"""
+thriandir_4,dlg,ReplyList/53/Text,0,"""너희는 곧 쫓겨날 것이다! 드로우는 햇빛 아래서 살아남을 수 없다!"""
 thriandir_4,dlg,ReplyList/54/Text,0,"""당신은 미친 사람이다!"""
 thriandir_4,dlg,ReplyList/55/Text,0,"""너의 말투가 마음에 들지 않아, 트리안디르."""
 thriandir_4,dlg,ReplyList/56/Text,0,"""태양이 뜨고 밖은 눈부시게 밝습니다."""
@@ -1051,7 +1051,7 @@ use_rope_2,dlg,EntryList/2/Text,0,계단을 올라가는 건 어렵지만 잘 �
 use_rope_2,dlg,EntryList/3/Text,0,당신은 사다리를 쉽게 올라갑니다.
 use_rope_2,dlg,EntryList/4/Text,0,트래프 문까지 떠오른다.
 use_rope_2,dlg,ReplyList/1/Text,0,<StartAction>[오르기 시도]</Start>
-use_rope_3,dlg,EntryList/0/Text,0,낡은 사다리가 위쪽의 크레이팅으로 이어져 있습니다.
+use_rope_3,dlg,EntryList/0/Text,0,낡은 사다리가 위쪽의 나무 상자 더미로 이어져 있습니다.
 use_rope_3,dlg,EntryList/1/Text,0,한 장을 놓치고 바닥에 떨어집니다.
 use_rope_3,dlg,EntryList/2/Text,0,계단을 올라가는 건 어렵지만 잘 해낼 수 있어
 use_rope_3,dlg,EntryList/3/Text,0,당신은 사다리를 쉽게 올라갑니다.
@@ -1157,11 +1157,11 @@ usestone_6,dlg,EntryList/1/Text,0,여기서 아무것도 읽을 수 없습니다
 usestone_6,dlg,EntryList/2/Text,0,하지만 미살의 창조는 길렌딜을 과거 모습의 단순한 그림자로 만들어 버렸다.
 usestone_6,dlg,EntryList/3/Text,0,그의 능력의 너무 많은 부분이 창조 과정에서 사용해야 하는 마법에 의해 소비되었습니다.
 usestone_6,dlg,EntryList/4/Text,0,그리고 그가 사라지면서 그의 사람들이 이 무덤을 만들어 그의 기억을 보존하기로 했습니다.
-usestone_6,dlg,EntryList/5/Text,0,"모닝셰이드의 고위 성직자가자 지혜로운 지도자이며 현자, 그리고 친구이자 조언자였던 길렌딜이여, 조화와 평화 속에 잠드소서."
+usestone_6,dlg,EntryList/5/Text,0,"모닝셰이드의 고위 성직자이자 지혜로운 지도자이며 현자, 그리고 친구이자 조언자였던 길렌딜이여, 조화와 평화 속에 잠드소서."
 usestone_6,dlg,EntryList/6/Text,0,하지만 미살의 창조는 길렌딜을 과거 모습의 단순한 그림자로 만들어 버렸다.
 usestone_6,dlg,EntryList/7/Text,0,그의 능력의 너무 많은 부분이 창조 과정에서 사용해야 하는 마법에 의해 소비되었습니다.
 usestone_6,dlg,EntryList/8/Text,0,그리고 그가 사라지면서 그의 사람들이 이 무덤을 만들어 그의 기억을 보존하기로 했습니다.
-usestone_6,dlg,EntryList/9/Text,0,"모닝셰이드의 고위 성직자가자 지혜로운 지도자이며 현자, 그리고 친구이자 조언자였던 길렌딜이여, 조화와 평화 속에 잠드소서."
+usestone_6,dlg,EntryList/9/Text,0,"모닝셰이드의 고위 성직자이자 지혜로운 지도자이며 현자, 그리고 친구이자 조언자였던 길렌딜이여, 조화와 평화 속에 잠드소서."
 usestone_6,dlg,ReplyList/1/Text,0,<StartAction>[지식]</Start> 룬 문자를 해독해 보십시오.
 westin,dlg,EntryList/0/Text,0,"""가자!"""
 westin,dlg,EntryList/1/Text,0,"""어째서 그렇게 괴물이여, 고문해대는가?"""
@@ -1972,7 +1972,7 @@ area003,git,Creature List/7/Equip_ItemList/2/LocalizedName,0,라이트닝 볼트
 area003,git,Creature List/7/Equip_ItemList/2/DescIdentified,0,번개가 충돌에 번쩍이며 폭발하여 목표물에 전기적 손상을 입히게 됩니다.
 area003,git,Creature List/8/FirstName,0,인간 명사수
 area003,git,Creature List/8/Equip_ItemList/2/LocalizedName,0,동상의 빙결화살
-area003,git,Creature List/8/Equip_ItemList/2/DescIdentified,0,"촉각에 서리로 차는 이 볼트는 샤프트에 ""경고: 서리의 접촉""이라는 메시지가 새겨져 있습니다."""
+area003,git,Creature List/8/Equip_ItemList/2/DescIdentified,0,"만지면 얼음처럼 차가운 이 볼트는 샤프트에 ""경고: 서리의 접촉""이라는 메시지가 새겨져 있습니다."
 area003,git,Creature List/9/FirstName,0,인간 명사수
 area003,git,Creature List/9/Equip_ItemList/2/LocalizedName,0,화염의 쇠뇌화살
 area003,git,Creature List/9/Equip_ItemList/2/DescIdentified,0,"불의 볼트는 불에 불타게 되는데, 거의 마법이 아닌 불에 기름이 담겨서 불타게 되는 효과와 비슷합니다."
@@ -2094,7 +2094,7 @@ astrangevisio001,git,WaypointList/1/LocalizedName,0,이정표
 castle001,git,Creature List/0/FirstName,0,드로우 병사
 castle001,git,Creature List/0/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 castle001,git,Creature List/0/ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/0/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/0/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/0/ItemList/1/LocalizedName,0,경석궁 +1
 castle001,git,Creature List/0/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/0/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -2108,7 +2108,7 @@ castle001,git,Creature List/0/ItemList/5/DescIdentified,0,"이 치료약은 대�
 castle001,git,Creature List/0/ItemList/6/LocalizedName,0,마법적인 능력
 castle001,git,Creature List/0/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 castle001,git,Creature List/0/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/0/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/0/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/0/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 castle001,git,Creature List/0/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 castle001,git,Creature List/0/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -2118,7 +2118,7 @@ castle001,git,Creature List/0/Equip_ItemList/3/DescIdentified,0,미사일 머리
 castle001,git,Creature List/1/FirstName,0,드로우 병사
 castle001,git,Creature List/1/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 castle001,git,Creature List/1/ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/1/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/1/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/1/ItemList/1/LocalizedName,0,경석궁 +1
 castle001,git,Creature List/1/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/1/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -2132,7 +2132,7 @@ castle001,git,Creature List/1/ItemList/5/DescIdentified,0,"이 치료약은 대�
 castle001,git,Creature List/1/ItemList/6/LocalizedName,0,마법적인 능력
 castle001,git,Creature List/1/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 castle001,git,Creature List/1/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/1/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/1/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/1/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 castle001,git,Creature List/1/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 castle001,git,Creature List/1/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -2142,7 +2142,7 @@ castle001,git,Creature List/1/Equip_ItemList/3/DescIdentified,0,미사일 머리
 castle001,git,Creature List/2/FirstName,0,드로우 병사
 castle001,git,Creature List/2/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 castle001,git,Creature List/2/ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/2/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/2/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/2/ItemList/1/LocalizedName,0,경석궁 +1
 castle001,git,Creature List/2/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/2/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -2156,7 +2156,7 @@ castle001,git,Creature List/2/ItemList/5/DescIdentified,0,"이 치료약은 대�
 castle001,git,Creature List/2/ItemList/6/LocalizedName,0,마법적인 능력
 castle001,git,Creature List/2/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 castle001,git,Creature List/2/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/2/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/2/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/2/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 castle001,git,Creature List/2/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 castle001,git,Creature List/2/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -2166,7 +2166,7 @@ castle001,git,Creature List/2/Equip_ItemList/3/DescIdentified,0,미사일 머리
 castle001,git,Creature List/3/FirstName,0,드로우 병사
 castle001,git,Creature List/3/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 castle001,git,Creature List/3/ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/3/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/3/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/3/ItemList/1/LocalizedName,0,경석궁 +1
 castle001,git,Creature List/3/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/3/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -2180,7 +2180,7 @@ castle001,git,Creature List/3/ItemList/5/DescIdentified,0,"이 치료약은 대�
 castle001,git,Creature List/3/ItemList/6/LocalizedName,0,마법적인 능력
 castle001,git,Creature List/3/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 castle001,git,Creature List/3/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/3/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/3/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/3/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 castle001,git,Creature List/3/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 castle001,git,Creature List/3/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -2190,7 +2190,7 @@ castle001,git,Creature List/3/Equip_ItemList/3/DescIdentified,0,미사일 머리
 castle001,git,Creature List/4/FirstName,0,드로우 병사
 castle001,git,Creature List/4/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 castle001,git,Creature List/4/ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/4/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/4/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/4/ItemList/1/LocalizedName,0,경석궁 +1
 castle001,git,Creature List/4/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/4/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -2204,7 +2204,7 @@ castle001,git,Creature List/4/ItemList/5/DescIdentified,0,"이 치료약은 대�
 castle001,git,Creature List/4/ItemList/6/LocalizedName,0,마법적인 능력
 castle001,git,Creature List/4/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 castle001,git,Creature List/4/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/4/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/4/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/4/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 castle001,git,Creature List/4/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 castle001,git,Creature List/4/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -2214,7 +2214,7 @@ castle001,git,Creature List/4/Equip_ItemList/3/DescIdentified,0,미사일 머리
 castle001,git,Creature List/5/FirstName,0,드로우 병사
 castle001,git,Creature List/5/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 castle001,git,Creature List/5/ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/5/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/5/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/5/ItemList/1/LocalizedName,0,경석궁 +1
 castle001,git,Creature List/5/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/5/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -2228,7 +2228,7 @@ castle001,git,Creature List/5/ItemList/5/DescIdentified,0,"이 치료약은 대�
 castle001,git,Creature List/5/ItemList/6/LocalizedName,0,마법적인 능력
 castle001,git,Creature List/5/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 castle001,git,Creature List/5/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/5/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/5/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/5/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 castle001,git,Creature List/5/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 castle001,git,Creature List/5/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -2238,7 +2238,7 @@ castle001,git,Creature List/5/Equip_ItemList/3/DescIdentified,0,미사일 머리
 castle001,git,Creature List/6/FirstName,0,드로우 병사
 castle001,git,Creature List/6/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 castle001,git,Creature List/6/ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/6/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/6/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/6/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 castle001,git,Creature List/6/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 castle001,git,Creature List/6/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -2254,7 +2254,7 @@ castle001,git,Creature List/6/ItemList/6/DescIdentified,0,이 장검은 특별�
 castle001,git,Creature List/6/ItemList/7/LocalizedName,0,단검 + 1
 castle001,git,Creature List/6/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/6/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/6/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/6/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/6/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 castle001,git,Creature List/6/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/6/Equip_ItemList/2/LocalizedName,0,독 화살
@@ -2262,7 +2262,7 @@ castle001,git,Creature List/6/Equip_ItemList/2/DescIdentified,0,미사일 머리
 castle001,git,Creature List/7/FirstName,0,드로우 병사
 castle001,git,Creature List/7/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 castle001,git,Creature List/7/ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/7/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/7/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/7/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 castle001,git,Creature List/7/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 castle001,git,Creature List/7/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -2278,7 +2278,7 @@ castle001,git,Creature List/7/ItemList/6/DescIdentified,0,이 장검은 특별�
 castle001,git,Creature List/7/ItemList/7/LocalizedName,0,단검 + 1
 castle001,git,Creature List/7/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/7/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/7/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/7/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/7/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 castle001,git,Creature List/7/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/7/Equip_ItemList/2/LocalizedName,0,독 화살
@@ -2286,7 +2286,7 @@ castle001,git,Creature List/7/Equip_ItemList/2/DescIdentified,0,미사일 머리
 castle001,git,Creature List/8/FirstName,0,드로우 병사
 castle001,git,Creature List/8/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 castle001,git,Creature List/8/ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/8/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/8/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/8/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 castle001,git,Creature List/8/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 castle001,git,Creature List/8/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -2302,7 +2302,7 @@ castle001,git,Creature List/8/ItemList/6/DescIdentified,0,이 장검은 특별�
 castle001,git,Creature List/8/ItemList/7/LocalizedName,0,단검 + 1
 castle001,git,Creature List/8/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/8/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/8/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/8/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/8/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 castle001,git,Creature List/8/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/8/Equip_ItemList/2/LocalizedName,0,독 화살
@@ -2310,7 +2310,7 @@ castle001,git,Creature List/8/Equip_ItemList/2/DescIdentified,0,미사일 머리
 castle001,git,Creature List/9/FirstName,0,드로우 병사
 castle001,git,Creature List/9/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 castle001,git,Creature List/9/ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/9/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/9/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/9/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 castle001,git,Creature List/9/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 castle001,git,Creature List/9/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -2326,7 +2326,7 @@ castle001,git,Creature List/9/ItemList/6/DescIdentified,0,이 장검은 특별�
 castle001,git,Creature List/9/ItemList/7/LocalizedName,0,단검 + 1
 castle001,git,Creature List/9/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/9/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/9/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/9/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/9/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 castle001,git,Creature List/9/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/9/Equip_ItemList/2/LocalizedName,0,독 화살
@@ -2334,7 +2334,7 @@ castle001,git,Creature List/9/Equip_ItemList/2/DescIdentified,0,미사일 머리
 castle001,git,Creature List/10/FirstName,0,드로우 병사
 castle001,git,Creature List/10/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 castle001,git,Creature List/10/ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/10/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/10/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/10/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 castle001,git,Creature List/10/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 castle001,git,Creature List/10/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -2350,7 +2350,7 @@ castle001,git,Creature List/10/ItemList/6/DescIdentified,0,이 장검은 특별�
 castle001,git,Creature List/10/ItemList/7/LocalizedName,0,단검 + 1
 castle001,git,Creature List/10/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/10/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/10/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/10/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/10/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 castle001,git,Creature List/10/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/10/Equip_ItemList/2/LocalizedName,0,독 화살
@@ -2358,7 +2358,7 @@ castle001,git,Creature List/10/Equip_ItemList/2/DescIdentified,0,미사일 머�
 castle001,git,Creature List/11/FirstName,0,드로우 병사
 castle001,git,Creature List/11/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 castle001,git,Creature List/11/ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/11/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/11/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/11/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 castle001,git,Creature List/11/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 castle001,git,Creature List/11/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -2374,7 +2374,7 @@ castle001,git,Creature List/11/ItemList/6/DescIdentified,0,이 장검은 특별�
 castle001,git,Creature List/11/ItemList/7/LocalizedName,0,단검 + 1
 castle001,git,Creature List/11/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/11/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/11/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/11/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/11/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 castle001,git,Creature List/11/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/11/Equip_ItemList/2/LocalizedName,0,독 화살
@@ -2382,7 +2382,7 @@ castle001,git,Creature List/11/Equip_ItemList/2/DescIdentified,0,미사일 머�
 castle001,git,Creature List/12/FirstName,0,드로우 병사
 castle001,git,Creature List/12/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 castle001,git,Creature List/12/ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/12/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/12/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/12/ItemList/1/LocalizedName,0,경석궁 +1
 castle001,git,Creature List/12/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/12/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -2396,13 +2396,13 @@ castle001,git,Creature List/12/ItemList/5/DescIdentified,0,"이 치료약은 대
 castle001,git,Creature List/12/ItemList/6/LocalizedName,0,마법적인 능력
 castle001,git,Creature List/12/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 castle001,git,Creature List/12/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/12/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/12/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/12/Equip_ItemList/3/LocalizedName,0,독 화살
 castle001,git,Creature List/12/Equip_ItemList/3/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 castle001,git,Creature List/13/FirstName,0,드로우 병사
 castle001,git,Creature List/13/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 castle001,git,Creature List/13/ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/13/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/13/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/13/ItemList/1/LocalizedName,0,경석궁 +1
 castle001,git,Creature List/13/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/13/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -2416,7 +2416,7 @@ castle001,git,Creature List/13/ItemList/5/DescIdentified,0,"이 치료약은 대
 castle001,git,Creature List/13/ItemList/6/LocalizedName,0,마법적인 능력
 castle001,git,Creature List/13/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 castle001,git,Creature List/13/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/13/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/13/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/13/Equip_ItemList/3/LocalizedName,0,독 화살
 castle001,git,Creature List/13/Equip_ItemList/3/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 castle001,git,Creature List/14/FirstName,0,인간 명사수
@@ -2441,9 +2441,9 @@ castle001,git,Creature List/22/ItemList/5/DescIdentified,0,어린 황소 들 의
 castle001,git,Creature List/22/ItemList/6/LocalizedName,0,나무껍질 피부의 물약
 castle001,git,Creature List/22/ItemList/6/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 castle001,git,Creature List/22/ItemList/8/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/22/ItemList/8/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/22/ItemList/8/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/22/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-castle001,git,Creature List/22/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+castle001,git,Creature List/22/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 castle001,git,Creature List/22/Equip_ItemList/1/LocalizedName,0,시미터 +1
 castle001,git,Creature List/22/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 castle001,git,Creature List/22/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -2924,7 +2924,7 @@ easternroad,git,Creature List/14/Description,0,"고블린은 종종 귀찮게 �
 easternroad,git,Creature List/15/FirstName,0,드로우 병사
 easternroad,git,Creature List/15/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad,git,Creature List/15/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/15/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/15/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/15/ItemList/1/LocalizedName,0,경석궁 +1
 easternroad,git,Creature List/15/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/15/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -2938,7 +2938,7 @@ easternroad,git,Creature List/15/ItemList/5/DescIdentified,0,"이 치료약은 �
 easternroad,git,Creature List/15/ItemList/6/LocalizedName,0,마법적인 능력
 easternroad,git,Creature List/15/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 easternroad,git,Creature List/15/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/15/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/15/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/15/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 easternroad,git,Creature List/15/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 easternroad,git,Creature List/15/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -2949,7 +2949,7 @@ easternroad,git,Creature List/15/Equip_ItemList/4/DescIdentified,0,미사일 머
 easternroad,git,Creature List/16/FirstName,0,드로우 병사
 easternroad,git,Creature List/16/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad,git,Creature List/16/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/16/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/16/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/16/ItemList/1/LocalizedName,0,경석궁 +1
 easternroad,git,Creature List/16/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/16/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -2963,7 +2963,7 @@ easternroad,git,Creature List/16/ItemList/5/DescIdentified,0,"이 치료약은 �
 easternroad,git,Creature List/16/ItemList/6/LocalizedName,0,마법적인 능력
 easternroad,git,Creature List/16/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 easternroad,git,Creature List/16/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/16/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/16/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/16/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 easternroad,git,Creature List/16/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 easternroad,git,Creature List/16/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -2974,7 +2974,7 @@ easternroad,git,Creature List/16/Equip_ItemList/4/DescIdentified,0,미사일 머
 easternroad,git,Creature List/17/FirstName,0,드로우 병사
 easternroad,git,Creature List/17/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad,git,Creature List/17/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/17/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/17/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/17/ItemList/1/LocalizedName,0,경석궁 +1
 easternroad,git,Creature List/17/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/17/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -2988,7 +2988,7 @@ easternroad,git,Creature List/17/ItemList/5/DescIdentified,0,"이 치료약은 �
 easternroad,git,Creature List/17/ItemList/6/LocalizedName,0,마법적인 능력
 easternroad,git,Creature List/17/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 easternroad,git,Creature List/17/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/17/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/17/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/17/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 easternroad,git,Creature List/17/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 easternroad,git,Creature List/17/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -2999,7 +2999,7 @@ easternroad,git,Creature List/17/Equip_ItemList/4/DescIdentified,0,미사일 머
 easternroad,git,Creature List/18/FirstName,0,드로우 병사
 easternroad,git,Creature List/18/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad,git,Creature List/18/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/18/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/18/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/18/ItemList/1/LocalizedName,0,경석궁 +1
 easternroad,git,Creature List/18/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/18/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -3013,7 +3013,7 @@ easternroad,git,Creature List/18/ItemList/5/DescIdentified,0,"이 치료약은 �
 easternroad,git,Creature List/18/ItemList/6/LocalizedName,0,마법적인 능력
 easternroad,git,Creature List/18/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 easternroad,git,Creature List/18/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/18/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/18/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/18/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 easternroad,git,Creature List/18/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 easternroad,git,Creature List/18/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -3024,7 +3024,7 @@ easternroad,git,Creature List/18/Equip_ItemList/4/DescIdentified,0,미사일 머
 easternroad,git,Creature List/19/FirstName,0,드로우 병사
 easternroad,git,Creature List/19/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad,git,Creature List/19/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/19/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/19/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/19/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 easternroad,git,Creature List/19/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 easternroad,git,Creature List/19/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -3040,7 +3040,7 @@ easternroad,git,Creature List/19/ItemList/6/DescIdentified,0,이 장검은 특�
 easternroad,git,Creature List/19/ItemList/7/LocalizedName,0,단검 + 1
 easternroad,git,Creature List/19/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/19/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/19/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/19/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/19/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 easternroad,git,Creature List/19/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/19/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -3050,7 +3050,7 @@ easternroad,git,Creature List/20/FirstName,0,롤미어
 easternroad,git,Creature List/20/LastName,0,일프키어
 easternroad,git,Creature List/20/Description,0,드로우는 위험한 언더더크에서 깊은 지하에 살고 있는 악령들의 악성 하위종이다. 로미르는 피우위엔의 새로운 중위원 중 한 명이다. 그는 최근의 어려움에도 불구하고 테트'네스를 충실히 수용하는 등 계급을 얻었다.
 easternroad,git,Creature List/20/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/20/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/20/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/20/Equip_ItemList/4/LocalizedName,0,드로우 레벨 20 속성
 easternroad,git,Creature List/21/FirstName,0,칼루리트
 easternroad,git,Creature List/21/LastName,0,테레쉬
@@ -3064,9 +3064,9 @@ easternroad,git,Creature List/21/ItemList/5/DescIdentified,0,어린 황소 들 �
 easternroad,git,Creature List/21/ItemList/6/LocalizedName,0,나무껍질 피부의 물약
 easternroad,git,Creature List/21/ItemList/6/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 easternroad,git,Creature List/21/ItemList/8/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/21/ItemList/8/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/21/ItemList/8/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/21/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/21/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/21/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/21/Equip_ItemList/1/LocalizedName,0,시미터 +1
 easternroad,git,Creature List/21/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/21/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -3093,7 +3093,7 @@ easternroad,git,Creature List/40/FirstName,0,경비병장
 easternroad,git,Creature List/41/FirstName,0,드로우 병사
 easternroad,git,Creature List/41/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad,git,Creature List/41/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/41/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/41/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/41/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 easternroad,git,Creature List/41/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 easternroad,git,Creature List/41/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -3109,7 +3109,7 @@ easternroad,git,Creature List/41/ItemList/6/DescIdentified,0,이 장검은 특�
 easternroad,git,Creature List/41/ItemList/7/LocalizedName,0,단검 + 1
 easternroad,git,Creature List/41/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/41/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/41/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/41/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/41/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 easternroad,git,Creature List/41/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/41/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -3118,7 +3118,7 @@ easternroad,git,Creature List/41/Equip_ItemList/3/DescIdentified,0,미사일 머
 easternroad,git,Creature List/42/FirstName,0,드로우 병사
 easternroad,git,Creature List/42/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad,git,Creature List/42/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/42/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/42/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/42/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 easternroad,git,Creature List/42/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 easternroad,git,Creature List/42/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -3134,7 +3134,7 @@ easternroad,git,Creature List/42/ItemList/6/DescIdentified,0,이 장검은 특�
 easternroad,git,Creature List/42/ItemList/7/LocalizedName,0,단검 + 1
 easternroad,git,Creature List/42/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/42/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/42/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/42/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/42/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 easternroad,git,Creature List/42/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/42/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -3143,7 +3143,7 @@ easternroad,git,Creature List/42/Equip_ItemList/3/DescIdentified,0,미사일 머
 easternroad,git,Creature List/43/FirstName,0,드로우 병사
 easternroad,git,Creature List/43/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad,git,Creature List/43/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/43/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/43/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/43/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 easternroad,git,Creature List/43/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 easternroad,git,Creature List/43/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -3159,7 +3159,7 @@ easternroad,git,Creature List/43/ItemList/6/DescIdentified,0,이 장검은 특�
 easternroad,git,Creature List/43/ItemList/7/LocalizedName,0,단검 + 1
 easternroad,git,Creature List/43/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/43/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/43/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/43/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/43/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 easternroad,git,Creature List/43/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/43/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -3168,7 +3168,7 @@ easternroad,git,Creature List/43/Equip_ItemList/3/DescIdentified,0,미사일 머
 easternroad,git,Creature List/44/FirstName,0,드로우 병사
 easternroad,git,Creature List/44/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad,git,Creature List/44/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/44/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/44/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/44/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 easternroad,git,Creature List/44/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 easternroad,git,Creature List/44/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -3184,7 +3184,7 @@ easternroad,git,Creature List/44/ItemList/6/DescIdentified,0,이 장검은 특�
 easternroad,git,Creature List/44/ItemList/7/LocalizedName,0,단검 + 1
 easternroad,git,Creature List/44/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/44/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/44/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/44/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/44/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 easternroad,git,Creature List/44/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/44/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -3193,7 +3193,7 @@ easternroad,git,Creature List/44/Equip_ItemList/3/DescIdentified,0,미사일 머
 easternroad,git,Creature List/45/FirstName,0,드로우 병사
 easternroad,git,Creature List/45/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad,git,Creature List/45/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/45/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/45/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/45/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 easternroad,git,Creature List/45/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 easternroad,git,Creature List/45/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -3209,7 +3209,7 @@ easternroad,git,Creature List/45/ItemList/6/DescIdentified,0,이 장검은 특�
 easternroad,git,Creature List/45/ItemList/7/LocalizedName,0,단검 + 1
 easternroad,git,Creature List/45/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/45/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/45/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/45/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/45/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 easternroad,git,Creature List/45/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/45/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -3218,7 +3218,7 @@ easternroad,git,Creature List/45/Equip_ItemList/3/DescIdentified,0,미사일 머
 easternroad,git,Creature List/46/FirstName,0,드로우 병사
 easternroad,git,Creature List/46/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad,git,Creature List/46/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/46/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/46/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/46/ItemList/1/LocalizedName,0,경석궁 +1
 easternroad,git,Creature List/46/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad,git,Creature List/46/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -3232,7 +3232,7 @@ easternroad,git,Creature List/46/ItemList/5/DescIdentified,0,"이 치료약은 �
 easternroad,git,Creature List/46/ItemList/6/LocalizedName,0,마법적인 능력
 easternroad,git,Creature List/46/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 easternroad,git,Creature List/46/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad,git,Creature List/46/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad,git,Creature List/46/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad,git,Creature List/46/Equip_ItemList/3/LocalizedName,0,마법 저항 16
 easternroad,git,Creature List/46/Equip_ItemList/4/LocalizedName,0,독 화살
 easternroad,git,Creature List/46/Equip_ItemList/4/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
@@ -3464,7 +3464,7 @@ easternroad,git,Placeable List/147/LocName,0,TN_Flower_Yellow
 easternroad002,git,Creature List/0/FirstName,0,드로우 병사
 easternroad002,git,Creature List/0/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad002,git,Creature List/0/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/0/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/0/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/0/ItemList/1/LocalizedName,0,경석궁 +1
 easternroad002,git,Creature List/0/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/0/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -3478,7 +3478,7 @@ easternroad002,git,Creature List/0/ItemList/5/DescIdentified,0,"이 치료약은
 easternroad002,git,Creature List/0/ItemList/6/LocalizedName,0,마법적인 능력
 easternroad002,git,Creature List/0/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 easternroad002,git,Creature List/0/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/0/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/0/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/0/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 easternroad002,git,Creature List/0/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 easternroad002,git,Creature List/0/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -3489,7 +3489,7 @@ easternroad002,git,Creature List/0/Equip_ItemList/4/DescIdentified,0,미사일 �
 easternroad002,git,Creature List/1/FirstName,0,드로우 병사
 easternroad002,git,Creature List/1/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad002,git,Creature List/1/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/1/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/1/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/1/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 easternroad002,git,Creature List/1/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 easternroad002,git,Creature List/1/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -3505,7 +3505,7 @@ easternroad002,git,Creature List/1/ItemList/6/DescIdentified,0,이 장검은 특
 easternroad002,git,Creature List/1/ItemList/7/LocalizedName,0,단검 + 1
 easternroad002,git,Creature List/1/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/1/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/1/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/1/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/1/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 easternroad002,git,Creature List/1/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/1/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -3514,7 +3514,7 @@ easternroad002,git,Creature List/1/Equip_ItemList/3/DescIdentified,0,미사일 �
 easternroad002,git,Creature List/2/FirstName,0,드로우 병사
 easternroad002,git,Creature List/2/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad002,git,Creature List/2/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/2/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/2/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/2/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 easternroad002,git,Creature List/2/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 easternroad002,git,Creature List/2/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -3530,7 +3530,7 @@ easternroad002,git,Creature List/2/ItemList/6/DescIdentified,0,이 장검은 특
 easternroad002,git,Creature List/2/ItemList/7/LocalizedName,0,단검 + 1
 easternroad002,git,Creature List/2/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/2/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/2/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/2/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/2/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 easternroad002,git,Creature List/2/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/2/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -3539,7 +3539,7 @@ easternroad002,git,Creature List/2/Equip_ItemList/3/DescIdentified,0,미사일 �
 easternroad002,git,Creature List/3/FirstName,0,드로우 병사
 easternroad002,git,Creature List/3/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad002,git,Creature List/3/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/3/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/3/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/3/ItemList/1/LocalizedName,0,경석궁 +1
 easternroad002,git,Creature List/3/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/3/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -3553,7 +3553,7 @@ easternroad002,git,Creature List/3/ItemList/5/DescIdentified,0,"이 치료약은
 easternroad002,git,Creature List/3/ItemList/6/LocalizedName,0,마법적인 능력
 easternroad002,git,Creature List/3/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 easternroad002,git,Creature List/3/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/3/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/3/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/3/Equip_ItemList/3/LocalizedName,0,마법 저항 16
 easternroad002,git,Creature List/3/Equip_ItemList/4/LocalizedName,0,독 화살
 easternroad002,git,Creature List/3/Equip_ItemList/4/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
@@ -3563,7 +3563,7 @@ easternroad002,git,Creature List/4/Description,0,트리안다르 티르에나는
 easternroad002,git,Creature List/5/FirstName,0,드로우 병사
 easternroad002,git,Creature List/5/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad002,git,Creature List/5/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/5/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/5/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/5/ItemList/1/LocalizedName,0,경석궁 +1
 easternroad002,git,Creature List/5/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/5/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -3577,7 +3577,7 @@ easternroad002,git,Creature List/5/ItemList/5/DescIdentified,0,"이 치료약은
 easternroad002,git,Creature List/5/ItemList/6/LocalizedName,0,마법적인 능력
 easternroad002,git,Creature List/5/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 easternroad002,git,Creature List/5/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/5/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/5/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/5/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 easternroad002,git,Creature List/5/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 easternroad002,git,Creature List/5/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -3588,7 +3588,7 @@ easternroad002,git,Creature List/5/Equip_ItemList/4/DescIdentified,0,미사일 �
 easternroad002,git,Creature List/6/FirstName,0,드로우 병사
 easternroad002,git,Creature List/6/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad002,git,Creature List/6/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/6/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/6/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/6/ItemList/1/LocalizedName,0,경석궁 +1
 easternroad002,git,Creature List/6/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/6/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -3602,7 +3602,7 @@ easternroad002,git,Creature List/6/ItemList/5/DescIdentified,0,"이 치료약은
 easternroad002,git,Creature List/6/ItemList/6/LocalizedName,0,마법적인 능력
 easternroad002,git,Creature List/6/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 easternroad002,git,Creature List/6/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/6/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/6/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/6/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 easternroad002,git,Creature List/6/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 easternroad002,git,Creature List/6/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -3613,7 +3613,7 @@ easternroad002,git,Creature List/6/Equip_ItemList/4/DescIdentified,0,미사일 �
 easternroad002,git,Creature List/7/FirstName,0,드로우 병사
 easternroad002,git,Creature List/7/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad002,git,Creature List/7/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/7/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/7/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/7/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 easternroad002,git,Creature List/7/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 easternroad002,git,Creature List/7/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -3629,7 +3629,7 @@ easternroad002,git,Creature List/7/ItemList/6/DescIdentified,0,이 장검은 특
 easternroad002,git,Creature List/7/ItemList/7/LocalizedName,0,단검 + 1
 easternroad002,git,Creature List/7/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/7/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/7/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/7/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/7/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 easternroad002,git,Creature List/7/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/7/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -3638,7 +3638,7 @@ easternroad002,git,Creature List/7/Equip_ItemList/3/DescIdentified,0,미사일 �
 easternroad002,git,Creature List/8/FirstName,0,드로우 병사
 easternroad002,git,Creature List/8/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad002,git,Creature List/8/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/8/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/8/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/8/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 easternroad002,git,Creature List/8/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 easternroad002,git,Creature List/8/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -3654,7 +3654,7 @@ easternroad002,git,Creature List/8/ItemList/6/DescIdentified,0,이 장검은 특
 easternroad002,git,Creature List/8/ItemList/7/LocalizedName,0,단검 + 1
 easternroad002,git,Creature List/8/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/8/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/8/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/8/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/8/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 easternroad002,git,Creature List/8/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/8/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -3663,7 +3663,7 @@ easternroad002,git,Creature List/8/Equip_ItemList/3/DescIdentified,0,미사일 �
 easternroad002,git,Creature List/9/FirstName,0,드로우 병사
 easternroad002,git,Creature List/9/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad002,git,Creature List/9/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/9/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/9/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/9/ItemList/1/LocalizedName,0,경석궁 +1
 easternroad002,git,Creature List/9/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/9/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -3677,7 +3677,7 @@ easternroad002,git,Creature List/9/ItemList/5/DescIdentified,0,"이 치료약은
 easternroad002,git,Creature List/9/ItemList/6/LocalizedName,0,마법적인 능력
 easternroad002,git,Creature List/9/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 easternroad002,git,Creature List/9/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/9/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/9/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/9/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 easternroad002,git,Creature List/9/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 easternroad002,git,Creature List/9/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -3688,7 +3688,7 @@ easternroad002,git,Creature List/9/Equip_ItemList/4/DescIdentified,0,미사일 �
 easternroad002,git,Creature List/10/FirstName,0,드로우 병사
 easternroad002,git,Creature List/10/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad002,git,Creature List/10/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/10/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/10/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/10/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 easternroad002,git,Creature List/10/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 easternroad002,git,Creature List/10/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -3704,7 +3704,7 @@ easternroad002,git,Creature List/10/ItemList/6/DescIdentified,0,이 장검은 �
 easternroad002,git,Creature List/10/ItemList/7/LocalizedName,0,단검 + 1
 easternroad002,git,Creature List/10/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/10/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/10/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/10/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/10/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 easternroad002,git,Creature List/10/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/10/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -3713,7 +3713,7 @@ easternroad002,git,Creature List/10/Equip_ItemList/3/DescIdentified,0,미사일 
 easternroad002,git,Creature List/11/FirstName,0,드로우 병사
 easternroad002,git,Creature List/11/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 easternroad002,git,Creature List/11/ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/11/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/11/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/11/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 easternroad002,git,Creature List/11/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 easternroad002,git,Creature List/11/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -3729,7 +3729,7 @@ easternroad002,git,Creature List/11/ItemList/6/DescIdentified,0,이 장검은 �
 easternroad002,git,Creature List/11/ItemList/7/LocalizedName,0,단검 + 1
 easternroad002,git,Creature List/11/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/11/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-easternroad002,git,Creature List/11/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+easternroad002,git,Creature List/11/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 easternroad002,git,Creature List/11/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 easternroad002,git,Creature List/11/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 easternroad002,git,Creature List/11/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -4344,7 +4344,7 @@ farmhouse,git,Creature List/5/Description,0,드로우는 위험한 언더더크�
 farmhouse,git,Creature List/5/ItemList/1/LocalizedName,0,단검 + 1
 farmhouse,git,Creature List/5/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 farmhouse,git,Creature List/5/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-farmhouse,git,Creature List/5/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+farmhouse,git,Creature List/5/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 farmhouse,git,Creature List/5/Equip_ItemList/1/LocalizedName,0,드림다리일
 farmhouse,git,Creature List/5/Equip_ItemList/1/Description,0,이 검은 완벽하게 균형이 잡혀 있고 한눈에 걸작임을 알 수 있다. 분명 드로우 무기 장인의 작품이다.
 farmhouse,git,Creature List/5/Equip_ItemList/1/DescIdentified,0,드림다릴은 한때 테샤네벨의 가장 선호하는 무기였다. 테샤네벨은 스비르프네블린 세력에 대한 습격 중에 실종되기 전까지 용기와 뛰어난 전투 기술을 가진 그들의 군대를 이끌었다.
@@ -6986,7 +6986,7 @@ greathall,git,Creature List/5/ItemList/1/DescIdentified,0,이 장검은 특별�
 greathall,git,Creature List/5/ItemList/2/LocalizedName,0,단검 + 1
 greathall,git,Creature List/5/ItemList/2/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall,git,Creature List/5/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall,git,Creature List/5/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall,git,Creature List/5/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall,git,Creature List/5/Equip_ItemList/1/LocalizedName,0,마법 저항 14
 greathall,git,Creature List/5/Equip_ItemList/2/LocalizedName,0,약한 독 화살
 greathall,git,Creature List/5/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
@@ -6999,7 +6999,7 @@ greathall,git,Creature List/6/ItemList/1/DescIdentified,0,이 장검은 특별�
 greathall,git,Creature List/6/ItemList/2/LocalizedName,0,단검 + 1
 greathall,git,Creature List/6/ItemList/2/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall,git,Creature List/6/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall,git,Creature List/6/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall,git,Creature List/6/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall,git,Creature List/6/Equip_ItemList/1/LocalizedName,0,마법 저항 14
 greathall,git,Creature List/6/Equip_ItemList/2/LocalizedName,0,약한 독 화살
 greathall,git,Creature List/6/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
@@ -7012,7 +7012,7 @@ greathall,git,Creature List/7/ItemList/1/DescIdentified,0,이 장검은 특별�
 greathall,git,Creature List/7/ItemList/2/LocalizedName,0,단검 + 1
 greathall,git,Creature List/7/ItemList/2/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall,git,Creature List/7/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall,git,Creature List/7/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall,git,Creature List/7/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall,git,Creature List/7/Equip_ItemList/1/LocalizedName,0,마법 저항 14
 greathall,git,Creature List/7/Equip_ItemList/2/LocalizedName,0,약한 독 화살
 greathall,git,Creature List/7/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
@@ -7025,7 +7025,7 @@ greathall,git,Creature List/8/ItemList/1/DescIdentified,0,이 장검은 특별�
 greathall,git,Creature List/8/ItemList/2/LocalizedName,0,단검 + 1
 greathall,git,Creature List/8/ItemList/2/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall,git,Creature List/8/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall,git,Creature List/8/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall,git,Creature List/8/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall,git,Creature List/8/Equip_ItemList/1/LocalizedName,0,마법 저항 14
 greathall,git,Creature List/8/Equip_ItemList/2/LocalizedName,0,약한 독 화살
 greathall,git,Creature List/8/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
@@ -7094,7 +7094,7 @@ greathall,git,Creature List/14/Description,0,드로우는 위험한 언더더크
 greathall,git,Creature List/14/ItemList/1/LocalizedName,0,단검 + 1
 greathall,git,Creature List/14/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall,git,Creature List/14/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall,git,Creature List/14/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall,git,Creature List/14/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall,git,Creature List/14/Equip_ItemList/1/LocalizedName,0,드림다리일
 greathall,git,Creature List/14/Equip_ItemList/1/Description,0,이 검은 완벽하게 균형이 잡혀 있고 한눈에 걸작임을 알 수 있다. 분명 드로우 무기 장인의 작품이다.
 greathall,git,Creature List/14/Equip_ItemList/1/DescIdentified,0,드림다릴은 한때 테샤네벨의 가장 선호하는 무기였다. 테샤네벨은 스비르프네블린 세력에 대한 습격 중에 실종되기 전까지 용기와 뛰어난 전투 기술을 가진 그들의 군대를 이끌었다.
@@ -7119,7 +7119,7 @@ greathall,git,Creature List/16/ItemList/4/LocalizedName,0,경석궁 +1
 greathall,git,Creature List/16/ItemList/4/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall,git,Creature List/16/ItemList/6/LocalizedName,0,독침 검
 greathall,git,Creature List/16/ItemList/6/Description,0,"이 짧은 칼은 뛰어난 작품이고, 칼날은 이상한 녹색으로 빛난다."
-greathall,git,Creature List/16/ItemList/6/DescIdentified,0,"이 마스터워크 숏소드에는 강력한 마법의 독이 스며들어 있습니다. 이 검날에 맞은 생명체는 잠시 동안 현기증을 일으킬 가능성이 높습니다. 그다지 위험해 보이지 않을 수도 있지만, 근접전에서는 생과 사를 가르는 결정적인 차이가 될 수 있습니다."
+greathall,git,Creature List/16/ItemList/6/DescIdentified,0,"이 마스터워크 숏소드에는 강력한 마법의 독이 스며들어 있습니다. 이 검날에 맞은 생명체는 잠시 동안 멍해질 가능성이 높습니다. 그다지 위험해 보이지 않을 수도 있지만, 근접전에서는 생과 사를 가르는 결정적인 차이가 될 수 있습니다."
 greathall,git,Creature List/16/Equip_ItemList/1/LocalizedName,0,가죽 갑옷 +3
 greathall,git,Creature List/16/Equip_ItemList/1/DescIdentified,0,"아멘의 그림자 도둑들은 깊은 주머니를 가지고 있는 것으로 알려져 있으며, 수많은 배역범들과 작은 사기꾼들을 고용할 수 있지만 그들의 엘리트 핵심 구성원들은 실제로 매우 잘 장비를 갖추고 있습니다. 그림자 군단 갑옷과 같은 아이템은 때때로 이들의 관여가 의심되는 사건에서 복구되어 왔지만 길드 리더는 결코 소유권을 제한하거나 부인하지 않았습니다."
 greathall,git,Creature List/16/Equip_ItemList/3/LocalizedName,0,마법 저항 16
@@ -7204,7 +7204,7 @@ greathall,git,Placeable List/63/Description,0,바빌론 스피어맨 모자이�
 greathall2,git,Creature List/0/FirstName,0,드로우 병사
 greathall2,git,Creature List/0/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/0/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/0/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/0/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/0/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/0/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/0/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7222,14 +7222,14 @@ greathall2,git,Creature List/0/ItemList/7/DescIdentified,0,"이 마법 무기는
 greathall2,git,Creature List/0/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/0/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/0/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/0/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/0/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/0/Equip_ItemList/1/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/0/Equip_ItemList/2/LocalizedName,0,독 화살
 greathall2,git,Creature List/0/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 greathall2,git,Creature List/1/FirstName,0,드로우 병사
 greathall2,git,Creature List/1/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/1/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/1/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/1/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/1/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/1/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/1/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7247,14 +7247,14 @@ greathall2,git,Creature List/1/ItemList/7/DescIdentified,0,이 장검은 특별�
 greathall2,git,Creature List/1/ItemList/8/LocalizedName,0,단검 + 1
 greathall2,git,Creature List/1/ItemList/8/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/1/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/1/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/1/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/1/Equip_ItemList/1/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/1/Equip_ItemList/2/LocalizedName,0,독 화살
 greathall2,git,Creature List/1/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 greathall2,git,Creature List/2/FirstName,0,드로우 병사
 greathall2,git,Creature List/2/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/2/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/2/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/2/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/2/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/2/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/2/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7272,14 +7272,14 @@ greathall2,git,Creature List/2/ItemList/7/DescIdentified,0,"이 마법 무기는
 greathall2,git,Creature List/2/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/2/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/2/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/2/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/2/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/2/Equip_ItemList/1/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/2/Equip_ItemList/2/LocalizedName,0,독 화살
 greathall2,git,Creature List/2/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 greathall2,git,Creature List/3/FirstName,0,드로우 병사
 greathall2,git,Creature List/3/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/3/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/3/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/3/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/3/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/3/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/3/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7297,14 +7297,14 @@ greathall2,git,Creature List/3/ItemList/7/DescIdentified,0,"이 마법 무기는
 greathall2,git,Creature List/3/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/3/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/3/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/3/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/3/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/3/Equip_ItemList/1/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/3/Equip_ItemList/2/LocalizedName,0,독 화살
 greathall2,git,Creature List/3/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 greathall2,git,Creature List/4/FirstName,0,드로우 병사
 greathall2,git,Creature List/4/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/4/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/4/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/4/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/4/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/4/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/4/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7322,14 +7322,14 @@ greathall2,git,Creature List/4/ItemList/7/DescIdentified,0,"이 마법 무기는
 greathall2,git,Creature List/4/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/4/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/4/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/4/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/4/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/4/Equip_ItemList/1/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/4/Equip_ItemList/2/LocalizedName,0,독 화살
 greathall2,git,Creature List/4/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 greathall2,git,Creature List/5/FirstName,0,드로우 병사
 greathall2,git,Creature List/5/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/5/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/5/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/5/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/5/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/5/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/5/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7347,7 +7347,7 @@ greathall2,git,Creature List/5/ItemList/7/DescIdentified,0,"이 마법 무기는
 greathall2,git,Creature List/5/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/5/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/5/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/5/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/5/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/5/Equip_ItemList/1/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/5/Equip_ItemList/2/LocalizedName,0,독 화살
 greathall2,git,Creature List/5/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
@@ -7358,7 +7358,7 @@ greathall2,git,Creature List/7/FirstName,0,늦은 시간
 greathall2,git,Creature List/7/LastName,0,마'페인
 greathall2,git,Creature List/7/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/7/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/7/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/7/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/7/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/7/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/7/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7374,7 +7374,7 @@ greathall2,git,Creature List/7/ItemList/6/Description,0,이것은 하루에 한 
 greathall2,git,Creature List/7/ItemList/8/LocalizedName,0,단검 + 1
 greathall2,git,Creature List/7/ItemList/8/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/7/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/7/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/7/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/7/Equip_ItemList/1/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/7/Equip_ItemList/2/LocalizedName,0,독 화살
 greathall2,git,Creature List/7/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
@@ -7382,7 +7382,7 @@ greathall2,git,Creature List/8/FirstName,0,가리오
 greathall2,git,Creature List/8/LastName,0,위프탈린
 greathall2,git,Creature List/8/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/8/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/8/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/8/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/8/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/8/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/8/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7396,14 +7396,14 @@ greathall2,git,Creature List/8/ItemList/5/DescIdentified,0,"이 치료약은 대
 greathall2,git,Creature List/8/ItemList/6/LocalizedName,0,마법적인 능력
 greathall2,git,Creature List/8/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 greathall2,git,Creature List/8/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/8/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/8/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/8/Equip_ItemList/1/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/8/Equip_ItemList/2/LocalizedName,0,독 화살
 greathall2,git,Creature List/8/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 greathall2,git,Creature List/9/FirstName,0,드로우 병사
 greathall2,git,Creature List/9/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/9/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/9/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/9/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/9/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/9/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/9/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7421,14 +7421,14 @@ greathall2,git,Creature List/9/ItemList/7/DescIdentified,0,"이 마법 무기는
 greathall2,git,Creature List/9/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/9/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/9/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/9/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/9/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/9/Equip_ItemList/2/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/9/Equip_ItemList/3/LocalizedName,0,독 화살
 greathall2,git,Creature List/9/Equip_ItemList/3/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 greathall2,git,Creature List/10/FirstName,0,드로우 병사
 greathall2,git,Creature List/10/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/10/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/10/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/10/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/10/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/10/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/10/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7446,14 +7446,14 @@ greathall2,git,Creature List/10/ItemList/7/DescIdentified,0,"이 마법 무기�
 greathall2,git,Creature List/10/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/10/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/10/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/10/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/10/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/10/Equip_ItemList/2/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/10/Equip_ItemList/3/LocalizedName,0,독 화살
 greathall2,git,Creature List/10/Equip_ItemList/3/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 greathall2,git,Creature List/11/FirstName,0,드로우 병사
 greathall2,git,Creature List/11/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/11/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/11/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/11/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/11/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/11/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/11/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7471,14 +7471,14 @@ greathall2,git,Creature List/11/ItemList/7/DescIdentified,0,"이 마법 무기�
 greathall2,git,Creature List/11/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/11/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/11/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/11/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/11/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/11/Equip_ItemList/2/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/11/Equip_ItemList/3/LocalizedName,0,독 화살
 greathall2,git,Creature List/11/Equip_ItemList/3/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 greathall2,git,Creature List/12/FirstName,0,드로우 병사
 greathall2,git,Creature List/12/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/12/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/12/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/12/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/12/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/12/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/12/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7496,14 +7496,14 @@ greathall2,git,Creature List/12/ItemList/7/DescIdentified,0,"이 마법 무기�
 greathall2,git,Creature List/12/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/12/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/12/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/12/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/12/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/12/Equip_ItemList/1/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/12/Equip_ItemList/2/LocalizedName,0,독 화살
 greathall2,git,Creature List/12/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 greathall2,git,Creature List/13/FirstName,0,드로우 병사
 greathall2,git,Creature List/13/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/13/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/13/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/13/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/13/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/13/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/13/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7521,14 +7521,14 @@ greathall2,git,Creature List/13/ItemList/7/DescIdentified,0,"이 마법 무기�
 greathall2,git,Creature List/13/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/13/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/13/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/13/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/13/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/13/Equip_ItemList/1/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/13/Equip_ItemList/2/LocalizedName,0,독 화살
 greathall2,git,Creature List/13/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 greathall2,git,Creature List/14/FirstName,0,드로우 병사
 greathall2,git,Creature List/14/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/14/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/14/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/14/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/14/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/14/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/14/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7546,14 +7546,14 @@ greathall2,git,Creature List/14/ItemList/7/DescIdentified,0,"이 마법 무기�
 greathall2,git,Creature List/14/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/14/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/14/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/14/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/14/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/14/Equip_ItemList/1/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/14/Equip_ItemList/2/LocalizedName,0,독 화살
 greathall2,git,Creature List/14/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 greathall2,git,Creature List/15/FirstName,0,드로우 병사
 greathall2,git,Creature List/15/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/15/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/15/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/15/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/15/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/15/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/15/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7571,14 +7571,14 @@ greathall2,git,Creature List/15/ItemList/7/DescIdentified,0,"이 마법 무기�
 greathall2,git,Creature List/15/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/15/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/15/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/15/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/15/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/15/Equip_ItemList/2/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/15/Equip_ItemList/3/LocalizedName,0,독 화살
 greathall2,git,Creature List/15/Equip_ItemList/3/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 greathall2,git,Creature List/16/FirstName,0,드로우 병사
 greathall2,git,Creature List/16/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/16/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/16/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/16/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/16/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/16/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/16/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7596,7 +7596,7 @@ greathall2,git,Creature List/16/ItemList/7/DescIdentified,0,"이 마법 무기�
 greathall2,git,Creature List/16/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/16/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/16/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/16/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/16/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/16/Equip_ItemList/2/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/16/Equip_ItemList/3/LocalizedName,0,독 화살
 greathall2,git,Creature List/16/Equip_ItemList/3/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
@@ -7627,7 +7627,7 @@ greathall2,git,Creature List/17/Equip_ItemList/2/DescIdentified,0,미사일 머�
 greathall2,git,Creature List/18/FirstName,0,드로우 병사
 greathall2,git,Creature List/18/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/18/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/18/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/18/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/18/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/18/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/18/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7645,14 +7645,14 @@ greathall2,git,Creature List/18/ItemList/7/DescIdentified,0,"이 마법 무기�
 greathall2,git,Creature List/18/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/18/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/18/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/18/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/18/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/18/Equip_ItemList/1/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/18/Equip_ItemList/2/LocalizedName,0,독 화살
 greathall2,git,Creature List/18/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 greathall2,git,Creature List/19/FirstName,0,드로우 병사
 greathall2,git,Creature List/19/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/19/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/19/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/19/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/19/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/19/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/19/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7670,14 +7670,14 @@ greathall2,git,Creature List/19/ItemList/7/DescIdentified,0,"이 마법 무기�
 greathall2,git,Creature List/19/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/19/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/19/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/19/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/19/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/19/Equip_ItemList/1/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/19/Equip_ItemList/2/LocalizedName,0,독 화살
 greathall2,git,Creature List/19/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 greathall2,git,Creature List/20/FirstName,0,드로우 병사
 greathall2,git,Creature List/20/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 greathall2,git,Creature List/20/ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/20/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/20/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/20/ItemList/1/LocalizedName,0,경석궁 +1
 greathall2,git,Creature List/20/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 greathall2,git,Creature List/20/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -7695,7 +7695,7 @@ greathall2,git,Creature List/20/ItemList/7/DescIdentified,0,"이 마법 무기�
 greathall2,git,Creature List/20/ItemList/8/LocalizedName,0,장인제작 장검
 greathall2,git,Creature List/20/ItemList/8/DescIdentified,0,이 장검은 특별한 품질입니다.
 greathall2,git,Creature List/20/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/20/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/20/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/20/Equip_ItemList/1/LocalizedName,0,마법 저항 16
 greathall2,git,Creature List/20/Equip_ItemList/2/LocalizedName,0,독 화살
 greathall2,git,Creature List/20/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
@@ -7713,7 +7713,7 @@ greathall2,git,Creature List/29/FirstName,0,롤미어
 greathall2,git,Creature List/29/LastName,0,일프키어
 greathall2,git,Creature List/29/Description,0,드로우는 위험한 언더더크에서 깊은 지하에 살고 있는 악령들의 악성 하위종이다. 로미르는 피우위엔의 새로운 중위원 중 한 명이다. 그는 최근의 어려움에도 불구하고 테트'네스를 충실히 수용하는 등 계급을 얻었다.
 greathall2,git,Creature List/29/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-greathall2,git,Creature List/29/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,Creature List/29/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,Creature List/29/Equip_ItemList/2/LocalizedName,0,장방패 +1
 greathall2,git,Creature List/29/Equip_ItemList/2/DescIdentified,0,이 마법 방패는 착용자에게 추가적인 보호를 제공하지만 특별한 제작자의 특징을 나타내고 있지 않습니다.
 greathall2,git,Creature List/29/Equip_ItemList/6/LocalizedName,0,드로우 레벨 20 속성
@@ -7746,7 +7746,7 @@ greathall2,git,StoreList/2/StoreList/0/ItemList/2/DescIdentified,0,이 마법 �
 greathall2,git,StoreList/2/StoreList/0/ItemList/3/LocalizedName,0,사슬 상의 +1
 greathall2,git,StoreList/2/StoreList/0/ItemList/3/DescIdentified,0,이 마법 갑옷은 착용자에게 추가적인 보호를 제공하지만 특별한 제작자의 표식을 가지고 있지 않습니다.
 greathall2,git,StoreList/2/StoreList/0/ItemList/4/LocalizedName,0,Drow 체인메일
-greathall2,git,StoreList/2/StoreList/0/ItemList/4/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+greathall2,git,StoreList/2/StoreList/0/ItemList/4/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 greathall2,git,StoreList/2/StoreList/0/ItemList/5/LocalizedName,0,속도의 사슬갑옷
 greathall2,git,StoreList/2/StoreList/0/ItemList/5/DescIdentified,0,"알크라날은 신중함이 용기의 가장 좋은 부분이라고 굳게 믿었고, 그는 그의 체인메일의 도움으로 수십 번의 전투에서 그것을 증명했습니다. 비행의 예술이 익사 사회에서 가장 무시되는 기술 중 하나이기 때문에 알크라날은 익사자의 순위에 결코 멀리 도달하지 못했습니다."
 greathall2,git,StoreList/2/StoreList/1/ItemList/0/LocalizedName,0,루비 쇠뇌
@@ -7853,7 +7853,7 @@ largemanor,git,Creature List/0/Description,0,"드로우는 엘프의 사악한 �
 largemanor,git,Creature List/0/ItemList/0/LocalizedName,0,경석궁
 largemanor,git,Creature List/0/ItemList/0/DescIdentified,0,이 경쇠뇌는 특별히 우수한 품질을 가지고 있습니다.
 largemanor,git,Creature List/0/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-largemanor,git,Creature List/0/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+largemanor,git,Creature List/0/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 largemanor,git,Creature List/0/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 largemanor,git,Creature List/0/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 largemanor,git,Creature List/0/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -7865,7 +7865,7 @@ largemanor,git,Creature List/1/Description,0,"드로우는 엘프의 사악한 �
 largemanor,git,Creature List/1/ItemList/0/LocalizedName,0,경석궁
 largemanor,git,Creature List/1/ItemList/0/DescIdentified,0,이 경쇠뇌는 특별히 우수한 품질을 가지고 있습니다.
 largemanor,git,Creature List/1/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-largemanor,git,Creature List/1/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+largemanor,git,Creature List/1/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 largemanor,git,Creature List/1/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 largemanor,git,Creature List/1/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 largemanor,git,Creature List/1/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -7877,7 +7877,7 @@ largemanor,git,Creature List/2/Description,0,"드로우는 엘프의 사악한 �
 largemanor,git,Creature List/2/ItemList/0/LocalizedName,0,경석궁
 largemanor,git,Creature List/2/ItemList/0/DescIdentified,0,이 경쇠뇌는 특별히 우수한 품질을 가지고 있습니다.
 largemanor,git,Creature List/2/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-largemanor,git,Creature List/2/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+largemanor,git,Creature List/2/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 largemanor,git,Creature List/2/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 largemanor,git,Creature List/2/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 largemanor,git,Creature List/2/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -7896,7 +7896,7 @@ largemanor,git,Creature List/9/Description,0,드로우는 위험한 언더더크
 largemanor,git,Creature List/9/ItemList/1/LocalizedName,0,단검 + 1
 largemanor,git,Creature List/9/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 largemanor,git,Creature List/9/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-largemanor,git,Creature List/9/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+largemanor,git,Creature List/9/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 largemanor,git,Creature List/9/Equip_ItemList/1/LocalizedName,0,드림다리일
 largemanor,git,Creature List/9/Equip_ItemList/1/Description,0,이 검은 완벽하게 균형이 잡혀 있고 한눈에 걸작임을 알 수 있다. 분명 드로우 무기 장인의 작품이다.
 largemanor,git,Creature List/9/Equip_ItemList/1/DescIdentified,0,드림다릴은 한때 테샤네벨의 가장 선호하는 무기였다. 테샤네벨은 스비르프네블린 세력에 대한 습격 중에 실종되기 전까지 용기와 뛰어난 전투 기술을 가진 그들의 군대를 이끌었다.
@@ -8137,7 +8137,7 @@ maintowerbasemen,git,Placeable List/101/Description,0,이 벤치의 탄탄한 �
 maintowerfirs001,git,Creature List/0/FirstName,0,드로우 병사
 maintowerfirs001,git,Creature List/0/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 maintowerfirs001,git,Creature List/0/ItemList/0/LocalizedName,0,Drow 체인메일
-maintowerfirs001,git,Creature List/0/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+maintowerfirs001,git,Creature List/0/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 maintowerfirs001,git,Creature List/0/ItemList/1/LocalizedName,0,경석궁 +1
 maintowerfirs001,git,Creature List/0/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 maintowerfirs001,git,Creature List/0/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -8151,7 +8151,7 @@ maintowerfirs001,git,Creature List/0/ItemList/5/DescIdentified,0,"이 치료약�
 maintowerfirs001,git,Creature List/0/ItemList/6/LocalizedName,0,마법적인 능력
 maintowerfirs001,git,Creature List/0/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 maintowerfirs001,git,Creature List/0/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-maintowerfirs001,git,Creature List/0/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+maintowerfirs001,git,Creature List/0/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 maintowerfirs001,git,Creature List/0/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 maintowerfirs001,git,Creature List/0/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 maintowerfirs001,git,Creature List/0/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -8162,7 +8162,7 @@ maintowerfirs001,git,Creature List/0/Equip_ItemList/4/DescIdentified,0,미사일
 maintowerfirs001,git,Creature List/1/FirstName,0,드로우 병사
 maintowerfirs001,git,Creature List/1/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 maintowerfirs001,git,Creature List/1/ItemList/0/LocalizedName,0,Drow 체인메일
-maintowerfirs001,git,Creature List/1/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+maintowerfirs001,git,Creature List/1/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 maintowerfirs001,git,Creature List/1/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 maintowerfirs001,git,Creature List/1/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 maintowerfirs001,git,Creature List/1/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -8178,7 +8178,7 @@ maintowerfirs001,git,Creature List/1/ItemList/6/DescIdentified,0,이 장검은 �
 maintowerfirs001,git,Creature List/1/ItemList/7/LocalizedName,0,단검 + 1
 maintowerfirs001,git,Creature List/1/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 maintowerfirs001,git,Creature List/1/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-maintowerfirs001,git,Creature List/1/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+maintowerfirs001,git,Creature List/1/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 maintowerfirs001,git,Creature List/1/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 maintowerfirs001,git,Creature List/1/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 maintowerfirs001,git,Creature List/1/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -8187,7 +8187,7 @@ maintowerfirs001,git,Creature List/1/Equip_ItemList/3/DescIdentified,0,미사일
 maintowerfirs001,git,Creature List/2/FirstName,0,드로우 병사
 maintowerfirs001,git,Creature List/2/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 maintowerfirs001,git,Creature List/2/ItemList/0/LocalizedName,0,Drow 체인메일
-maintowerfirs001,git,Creature List/2/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+maintowerfirs001,git,Creature List/2/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 maintowerfirs001,git,Creature List/2/ItemList/1/LocalizedName,0,경석궁 +1
 maintowerfirs001,git,Creature List/2/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 maintowerfirs001,git,Creature List/2/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -8201,7 +8201,7 @@ maintowerfirs001,git,Creature List/2/ItemList/5/DescIdentified,0,"이 치료약�
 maintowerfirs001,git,Creature List/2/ItemList/6/LocalizedName,0,마법적인 능력
 maintowerfirs001,git,Creature List/2/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 maintowerfirs001,git,Creature List/2/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-maintowerfirs001,git,Creature List/2/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+maintowerfirs001,git,Creature List/2/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 maintowerfirs001,git,Creature List/2/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 maintowerfirs001,git,Creature List/2/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 maintowerfirs001,git,Creature List/2/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -8212,7 +8212,7 @@ maintowerfirs001,git,Creature List/2/Equip_ItemList/4/DescIdentified,0,미사일
 maintowerfirs001,git,Creature List/3/FirstName,0,드로우 병사
 maintowerfirs001,git,Creature List/3/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 maintowerfirs001,git,Creature List/3/ItemList/0/LocalizedName,0,Drow 체인메일
-maintowerfirs001,git,Creature List/3/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+maintowerfirs001,git,Creature List/3/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 maintowerfirs001,git,Creature List/3/ItemList/1/LocalizedName,0,경석궁 +1
 maintowerfirs001,git,Creature List/3/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 maintowerfirs001,git,Creature List/3/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -8226,7 +8226,7 @@ maintowerfirs001,git,Creature List/3/ItemList/5/DescIdentified,0,"이 치료약�
 maintowerfirs001,git,Creature List/3/ItemList/6/LocalizedName,0,마법적인 능력
 maintowerfirs001,git,Creature List/3/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 maintowerfirs001,git,Creature List/3/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-maintowerfirs001,git,Creature List/3/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+maintowerfirs001,git,Creature List/3/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 maintowerfirs001,git,Creature List/3/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 maintowerfirs001,git,Creature List/3/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 maintowerfirs001,git,Creature List/3/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -8237,7 +8237,7 @@ maintowerfirs001,git,Creature List/3/Equip_ItemList/4/DescIdentified,0,미사일
 maintowerfirs001,git,Creature List/4/FirstName,0,드로우 병사
 maintowerfirs001,git,Creature List/4/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 maintowerfirs001,git,Creature List/4/ItemList/0/LocalizedName,0,Drow 체인메일
-maintowerfirs001,git,Creature List/4/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+maintowerfirs001,git,Creature List/4/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 maintowerfirs001,git,Creature List/4/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 maintowerfirs001,git,Creature List/4/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 maintowerfirs001,git,Creature List/4/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -8253,7 +8253,7 @@ maintowerfirs001,git,Creature List/4/ItemList/6/DescIdentified,0,이 장검은 �
 maintowerfirs001,git,Creature List/4/ItemList/7/LocalizedName,0,단검 + 1
 maintowerfirs001,git,Creature List/4/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 maintowerfirs001,git,Creature List/4/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-maintowerfirs001,git,Creature List/4/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+maintowerfirs001,git,Creature List/4/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 maintowerfirs001,git,Creature List/4/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 maintowerfirs001,git,Creature List/4/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 maintowerfirs001,git,Creature List/4/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -8327,7 +8327,7 @@ maintowerfirs001,git,Placeable List/2/ItemList/0/DescIdentified,0,"이 마법 �
 maintowerfirs001,git,Placeable List/2/ItemList/1/LocalizedName,0,화염의 쇠뇌화살
 maintowerfirs001,git,Placeable List/2/ItemList/1/DescIdentified,0,"불의 볼트는 불에 불타게 되는데, 거의 마법이 아닌 불에 기름이 담겨서 불타게 되는 효과와 비슷합니다."
 maintowerfirs001,git,Placeable List/2/ItemList/2/LocalizedName,0,동상의 빙결화살
-maintowerfirs001,git,Placeable List/2/ItemList/2/DescIdentified,0,"촉각에 서리로 차는 이 볼트는 샤프트에 ""경고: 서리의 접촉""이라는 메시지가 새겨져 있습니다."""
+maintowerfirs001,git,Placeable List/2/ItemList/2/DescIdentified,0,"만지면 얼음처럼 차가운 이 볼트는 샤프트에 ""경고: 서리의 접촉""이라는 메시지가 새겨져 있습니다."
 maintowerfirs001,git,Placeable List/3/LocName,0,무기 거치대
 maintowerfirs001,git,Placeable List/3/Description,0,무기들이 나무 거치대에 기대어 주인의 손길을 기다리고 있다.
 maintowerfirs001,git,Placeable List/3/ItemList/0/LocalizedName,0,볼트 +2
@@ -9950,9 +9950,9 @@ smallbarn,git,TriggerList/1/LocalizedName,0,새 일반
 smallbarn,git,TriggerList/2/LocalizedName,0,새 일반
 smallbarn,git,WaypointList/0/LocalizedName,0,이정표
 smallbarn001,git,Creature List/0/FirstName,0,황소
-smallbarn001,git,Creature List/0/Description,0,이 무거운 짐승들은 모든 농부들이 가질 수 있는 귀중한 재산입니다. 소는 쟁기를 끌고 곡식을 빻는 일에 아주 적합합니다.
+smallbarn001,git,Creature List/0/Description,0,이 덩치 큰 부림짐승들은 모든 농부가 살 수 있는 것은 아닌 귀중한 재산입니다. 소는 쟁기를 끌고 곡식을 빻는 일에 아주 적합합니다.
 smallbarn001,git,Creature List/1/FirstName,0,황소
-smallbarn001,git,Creature List/1/Description,0,이 무거운 짐승들은 모든 농부들이 가질 수 있는 귀중한 재산입니다. 소는 쟁기를 끌고 곡식을 빻는 일에 아주 적합합니다.
+smallbarn001,git,Creature List/1/Description,0,이 덩치 큰 부림짐승들은 모든 농부가 살 수 있는 것은 아닌 귀중한 재산입니다. 소는 쟁기를 끌고 곡식을 빻는 일에 아주 적합합니다.
 smallbarn001,git,Creature List/2/FirstName,0,암소
 smallbarn001,git,Creature List/2/Description,0,"이 큰 초식 동물은 고기와 영양을 주는 우유를 위해 양육되는데, 농촌 농장의 주거인류입니다."
 smallbarn001,git,Door List/2/LocName,0,창고2문2
@@ -10409,7 +10409,7 @@ village001,git,Creature List/0/Description,0,"고블린은 종종 귀찮게 여�
 village001,git,Creature List/1/FirstName,0,드로우 병사
 village001,git,Creature List/1/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/1/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/1/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/1/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/1/ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/1/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/1/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -10423,7 +10423,7 @@ village001,git,Creature List/1/ItemList/5/DescIdentified,0,"이 치료약은 대
 village001,git,Creature List/1/ItemList/6/LocalizedName,0,마법적인 능력
 village001,git,Creature List/1/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 village001,git,Creature List/1/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/1/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/1/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/1/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 village001,git,Creature List/1/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 village001,git,Creature List/1/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -10434,7 +10434,7 @@ village001,git,Creature List/1/Equip_ItemList/4/DescIdentified,0,미사일 머�
 village001,git,Creature List/2/FirstName,0,드로우 병사
 village001,git,Creature List/2/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/2/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/2/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/2/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/2/ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/2/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/2/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -10448,7 +10448,7 @@ village001,git,Creature List/2/ItemList/5/DescIdentified,0,"이 치료약은 대
 village001,git,Creature List/2/ItemList/6/LocalizedName,0,마법적인 능력
 village001,git,Creature List/2/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 village001,git,Creature List/2/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/2/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/2/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/2/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 village001,git,Creature List/2/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 village001,git,Creature List/2/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -10459,7 +10459,7 @@ village001,git,Creature List/2/Equip_ItemList/4/DescIdentified,0,미사일 머�
 village001,git,Creature List/3/FirstName,0,드로우 병사
 village001,git,Creature List/3/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/3/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/3/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/3/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/3/ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/3/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/3/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -10473,7 +10473,7 @@ village001,git,Creature List/3/ItemList/5/DescIdentified,0,"이 치료약은 대
 village001,git,Creature List/3/ItemList/6/LocalizedName,0,마법적인 능력
 village001,git,Creature List/3/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 village001,git,Creature List/3/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/3/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/3/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/3/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 village001,git,Creature List/3/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 village001,git,Creature List/3/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -10484,7 +10484,7 @@ village001,git,Creature List/3/Equip_ItemList/4/DescIdentified,0,미사일 머�
 village001,git,Creature List/4/FirstName,0,드로우 병사
 village001,git,Creature List/4/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/4/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/4/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/4/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/4/ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/4/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/4/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -10498,7 +10498,7 @@ village001,git,Creature List/4/ItemList/5/DescIdentified,0,"이 치료약은 대
 village001,git,Creature List/4/ItemList/6/LocalizedName,0,마법적인 능력
 village001,git,Creature List/4/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 village001,git,Creature List/4/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/4/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/4/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/4/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 village001,git,Creature List/4/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 village001,git,Creature List/4/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -10509,7 +10509,7 @@ village001,git,Creature List/4/Equip_ItemList/4/DescIdentified,0,미사일 머�
 village001,git,Creature List/5/FirstName,0,드로우 병사
 village001,git,Creature List/5/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/5/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/5/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/5/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/5/ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/5/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/5/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -10523,7 +10523,7 @@ village001,git,Creature List/5/ItemList/5/DescIdentified,0,"이 치료약은 대
 village001,git,Creature List/5/ItemList/6/LocalizedName,0,마법적인 능력
 village001,git,Creature List/5/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 village001,git,Creature List/5/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/5/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/5/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/5/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 village001,git,Creature List/5/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 village001,git,Creature List/5/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -10534,7 +10534,7 @@ village001,git,Creature List/5/Equip_ItemList/4/DescIdentified,0,미사일 머�
 village001,git,Creature List/6/FirstName,0,드로우 병사
 village001,git,Creature List/6/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/6/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/6/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/6/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/6/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 village001,git,Creature List/6/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 village001,git,Creature List/6/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -10550,7 +10550,7 @@ village001,git,Creature List/6/ItemList/6/DescIdentified,0,이 장검은 특별�
 village001,git,Creature List/6/ItemList/7/LocalizedName,0,단검 + 1
 village001,git,Creature List/6/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/6/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/6/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/6/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/6/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/6/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/6/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -10559,7 +10559,7 @@ village001,git,Creature List/6/Equip_ItemList/3/DescIdentified,0,미사일 머�
 village001,git,Creature List/7/FirstName,0,드로우 병사
 village001,git,Creature List/7/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/7/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/7/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/7/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/7/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 village001,git,Creature List/7/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 village001,git,Creature List/7/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -10575,7 +10575,7 @@ village001,git,Creature List/7/ItemList/6/DescIdentified,0,이 장검은 특별�
 village001,git,Creature List/7/ItemList/7/LocalizedName,0,단검 + 1
 village001,git,Creature List/7/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/7/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/7/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/7/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/7/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/7/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/7/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -10584,7 +10584,7 @@ village001,git,Creature List/7/Equip_ItemList/3/DescIdentified,0,미사일 머�
 village001,git,Creature List/8/FirstName,0,드로우 병사
 village001,git,Creature List/8/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/8/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/8/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/8/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/8/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 village001,git,Creature List/8/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 village001,git,Creature List/8/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -10600,7 +10600,7 @@ village001,git,Creature List/8/ItemList/6/DescIdentified,0,이 장검은 특별�
 village001,git,Creature List/8/ItemList/7/LocalizedName,0,단검 + 1
 village001,git,Creature List/8/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/8/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/8/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/8/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/8/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/8/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/8/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -10609,7 +10609,7 @@ village001,git,Creature List/8/Equip_ItemList/3/DescIdentified,0,미사일 머�
 village001,git,Creature List/9/FirstName,0,드로우 병사
 village001,git,Creature List/9/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/9/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/9/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/9/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/9/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 village001,git,Creature List/9/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 village001,git,Creature List/9/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -10625,7 +10625,7 @@ village001,git,Creature List/9/ItemList/6/DescIdentified,0,이 장검은 특별�
 village001,git,Creature List/9/ItemList/7/LocalizedName,0,단검 + 1
 village001,git,Creature List/9/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/9/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/9/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/9/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/9/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/9/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/9/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -10634,7 +10634,7 @@ village001,git,Creature List/9/Equip_ItemList/3/DescIdentified,0,미사일 머�
 village001,git,Creature List/10/FirstName,0,드로우 병사
 village001,git,Creature List/10/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/10/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/10/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/10/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/10/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 village001,git,Creature List/10/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 village001,git,Creature List/10/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -10650,7 +10650,7 @@ village001,git,Creature List/10/ItemList/6/DescIdentified,0,이 장검은 특별
 village001,git,Creature List/10/ItemList/7/LocalizedName,0,단검 + 1
 village001,git,Creature List/10/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/10/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/10/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/10/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/10/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/10/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/10/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -10659,7 +10659,7 @@ village001,git,Creature List/10/Equip_ItemList/3/DescIdentified,0,미사일 머�
 village001,git,Creature List/11/FirstName,0,드로우 병사
 village001,git,Creature List/11/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/11/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/11/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/11/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/11/ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/11/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/11/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -10673,7 +10673,7 @@ village001,git,Creature List/11/ItemList/5/DescIdentified,0,"이 치료약은 �
 village001,git,Creature List/11/ItemList/6/LocalizedName,0,마법적인 능력
 village001,git,Creature List/11/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 village001,git,Creature List/11/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/11/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/11/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/11/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 village001,git,Creature List/11/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 village001,git,Creature List/11/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -10684,7 +10684,7 @@ village001,git,Creature List/11/Equip_ItemList/4/DescIdentified,0,미사일 머�
 village001,git,Creature List/12/FirstName,0,드로우 병사
 village001,git,Creature List/12/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/12/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/12/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/12/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/12/ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/12/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/12/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -10700,14 +10700,14 @@ village001,git,Creature List/12/ItemList/6/Description,0,이것은 하루에 한
 village001,git,Creature List/12/ItemList/7/LocalizedName,0,장인제작 장검
 village001,git,Creature List/12/ItemList/7/DescIdentified,0,이 장검은 특별한 품질입니다.
 village001,git,Creature List/12/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/12/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/12/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/12/Equip_ItemList/2/LocalizedName,0,마법 저항 16
 village001,git,Creature List/12/Equip_ItemList/3/LocalizedName,0,독 화살
 village001,git,Creature List/12/Equip_ItemList/3/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 village001,git,Creature List/13/FirstName,0,드로우 병사
 village001,git,Creature List/13/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/13/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/13/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/13/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/13/ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/13/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/13/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -10721,7 +10721,7 @@ village001,git,Creature List/13/ItemList/5/DescIdentified,0,"이 치료약은 �
 village001,git,Creature List/13/ItemList/6/LocalizedName,0,마법적인 능력
 village001,git,Creature List/13/ItemList/6/Description,0,이것은 하루에 한 번 어둠의 구를 생성하는 마법 같은 능력입니다.
 village001,git,Creature List/13/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/13/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/13/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/13/Equip_ItemList/1/LocalizedName,0,장인제작 장검
 village001,git,Creature List/13/Equip_ItemList/1/DescIdentified,0,이 장검은 특별한 품질입니다.
 village001,git,Creature List/13/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -10732,7 +10732,7 @@ village001,git,Creature List/13/Equip_ItemList/4/DescIdentified,0,미사일 머�
 village001,git,Creature List/14/FirstName,0,드로우 병사
 village001,git,Creature List/14/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/14/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/14/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/14/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/14/ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/14/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/14/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -10748,14 +10748,14 @@ village001,git,Creature List/14/ItemList/6/Description,0,이것은 하루에 한
 village001,git,Creature List/14/ItemList/7/LocalizedName,0,장인제작 장검
 village001,git,Creature List/14/ItemList/7/DescIdentified,0,이 장검은 특별한 품질입니다.
 village001,git,Creature List/14/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/14/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/14/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/14/Equip_ItemList/2/LocalizedName,0,마법 저항 16
 village001,git,Creature List/14/Equip_ItemList/3/LocalizedName,0,독 화살
 village001,git,Creature List/14/Equip_ItemList/3/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 village001,git,Creature List/15/FirstName,0,드로우 병사
 village001,git,Creature List/15/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/15/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/15/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/15/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/15/ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/15/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/15/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -10771,14 +10771,14 @@ village001,git,Creature List/15/ItemList/6/Description,0,이것은 하루에 한
 village001,git,Creature List/15/ItemList/7/LocalizedName,0,장인제작 장검
 village001,git,Creature List/15/ItemList/7/DescIdentified,0,이 장검은 특별한 품질입니다.
 village001,git,Creature List/15/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/15/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/15/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/15/Equip_ItemList/2/LocalizedName,0,마법 저항 16
 village001,git,Creature List/15/Equip_ItemList/3/LocalizedName,0,독 화살
 village001,git,Creature List/15/Equip_ItemList/3/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 village001,git,Creature List/16/FirstName,0,드로우 병사
 village001,git,Creature List/16/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/16/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/16/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/16/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/16/ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/16/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/16/ItemList/2/LocalizedName,0,나무껍질 피부의 물약
@@ -10794,14 +10794,14 @@ village001,git,Creature List/16/ItemList/6/Description,0,이것은 하루에 한
 village001,git,Creature List/16/ItemList/7/LocalizedName,0,장인제작 장검
 village001,git,Creature List/16/ItemList/7/DescIdentified,0,이 장검은 특별한 품질입니다.
 village001,git,Creature List/16/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/16/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/16/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/16/Equip_ItemList/2/LocalizedName,0,마법 저항 16
 village001,git,Creature List/16/Equip_ItemList/3/LocalizedName,0,독 화살
 village001,git,Creature List/16/Equip_ItemList/3/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
 village001,git,Creature List/17/FirstName,0,드로우 병사
 village001,git,Creature List/17/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/17/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/17/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/17/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/17/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 village001,git,Creature List/17/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 village001,git,Creature List/17/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -10817,7 +10817,7 @@ village001,git,Creature List/17/ItemList/6/DescIdentified,0,이 장검은 특별
 village001,git,Creature List/17/ItemList/7/LocalizedName,0,단검 + 1
 village001,git,Creature List/17/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/17/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/17/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/17/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/17/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/17/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/17/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -10826,7 +10826,7 @@ village001,git,Creature List/17/Equip_ItemList/3/DescIdentified,0,미사일 머�
 village001,git,Creature List/18/FirstName,0,드로우 병사
 village001,git,Creature List/18/Description,0,"드로우는 엘프의 사악한 아종으로, 위험한 언더다크의 깊은 지하에 살고 있습니다."
 village001,git,Creature List/18/ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/18/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/18/ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/18/ItemList/1/LocalizedName,0,나무껍질 피부의 물약
 village001,git,Creature List/18/ItemList/1/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 village001,git,Creature List/18/ItemList/2/LocalizedName,0,황소의 근력 물약
@@ -10842,7 +10842,7 @@ village001,git,Creature List/18/ItemList/6/DescIdentified,0,이 장검은 특별
 village001,git,Creature List/18/ItemList/7/LocalizedName,0,단검 + 1
 village001,git,Creature List/18/ItemList/7/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/18/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/18/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/18/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/18/Equip_ItemList/1/LocalizedName,0,경석궁 +1
 village001,git,Creature List/18/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/18/Equip_ItemList/2/LocalizedName,0,마법 저항 16
@@ -10854,7 +10854,7 @@ village001,git,Creature List/19/Description,0,드로우는 위험한 언더더�
 village001,git,Creature List/19/ItemList/1/LocalizedName,0,단검 + 1
 village001,git,Creature List/19/ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/19/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/19/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/19/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/19/Equip_ItemList/1/LocalizedName,0,드림다리일
 village001,git,Creature List/19/Equip_ItemList/1/Description,0,이 검은 완벽하게 균형이 잡혀 있고 한눈에 걸작임을 알 수 있다. 분명 드로우 무기 장인의 작품이다.
 village001,git,Creature List/19/Equip_ItemList/1/DescIdentified,0,드림다릴은 한때 테샤네벨의 가장 선호하는 무기였다. 테샤네벨은 스비르프네블린 세력에 대한 습격 중에 실종되기 전까지 용기와 뛰어난 전투 기술을 가진 그들의 군대를 이끌었다.
@@ -10871,9 +10871,9 @@ village001,git,Creature List/20/ItemList/5/DescIdentified,0,어린 황소 들 �
 village001,git,Creature List/20/ItemList/6/LocalizedName,0,나무껍질 피부의 물약
 village001,git,Creature List/20/ItemList/6/DescIdentified,0,이 걸쭉한 혼합물에서는 폭우가 내린 뒤의 숲처럼 눅눅하고 어두운 냄새가 납니다.
 village001,git,Creature List/20/ItemList/8/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/20/ItemList/8/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/20/ItemList/8/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/20/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/20/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/20/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/20/Equip_ItemList/1/LocalizedName,0,시미터 +1
 village001,git,Creature List/20/Equip_ItemList/1/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/20/Equip_ItemList/2/LocalizedName,0,단검 + 1
@@ -10887,7 +10887,7 @@ village001,git,Creature List/21/ItemList/1/DescIdentified,0,이 장검은 특별
 village001,git,Creature List/21/ItemList/2/LocalizedName,0,단검 + 1
 village001,git,Creature List/21/ItemList/2/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/21/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/21/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/21/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/21/Equip_ItemList/1/LocalizedName,0,마법 저항 14
 village001,git,Creature List/21/Equip_ItemList/2/LocalizedName,0,약한 독 화살
 village001,git,Creature List/21/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
@@ -10900,7 +10900,7 @@ village001,git,Creature List/22/ItemList/1/DescIdentified,0,이 장검은 특별
 village001,git,Creature List/22/ItemList/2/LocalizedName,0,단검 + 1
 village001,git,Creature List/22/ItemList/2/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/22/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/22/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/22/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/22/Equip_ItemList/1/LocalizedName,0,마법 저항 14
 village001,git,Creature List/22/Equip_ItemList/2/LocalizedName,0,약한 독 화살
 village001,git,Creature List/22/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
@@ -10913,7 +10913,7 @@ village001,git,Creature List/23/ItemList/1/DescIdentified,0,이 장검은 특별
 village001,git,Creature List/23/ItemList/2/LocalizedName,0,단검 + 1
 village001,git,Creature List/23/ItemList/2/DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 village001,git,Creature List/23/Equip_ItemList/0/LocalizedName,0,Drow 체인메일
-village001,git,Creature List/23/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+village001,git,Creature List/23/Equip_ItemList/0/DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 village001,git,Creature List/23/Equip_ItemList/1/LocalizedName,0,마법 저항 14
 village001,git,Creature List/23/Equip_ItemList/2/LocalizedName,0,약한 독 화살
 village001,git,Creature List/23/Equip_ItemList/2/DescIdentified,0,미사일 머리 에는 은 노란색 물질 이 니다. 이 미사일 들 과 같은 미사일 들 은 그 미사일 을 타격 하는 사람 들 의 근육 의 힘 을 다고 한다.
@@ -12266,7 +12266,7 @@ module,jrl,Categories/7/EntryList/0/Text,0,"스파이더 여왕은 우리가 표
 module,jrl,Categories/7/EntryList/1/Text,0,이 지역의 엘프 수호자들은 신화 돌을 가지고 갔습니다. 그들의 목적지는 알려지지 않았습니다. 이것은 나쁜 소식입니다.
 module,jrl,Categories/8/Name,0,마을
 module,jrl,Categories/8/EntryList/0/Text,0,나무를 베는 노동자들을 발견했어요. 그들은 길을 따라 북쪽으로 도망쳤어요.
-module,jrl,Categories/8/EntryList/1/Text,0,작은 마을을 하나 찾았어. 벌목꾼들이 거기에 자리 잡고 있으니 곧 우리의 존재를 알아차릴 거야.
+module,jrl,Categories/8/EntryList/1/Text,0,작은 마을을 하나 찾았어. 벌목꾼 몇이 거기에 도착했으니 곧 우리의 존재를 알아차릴 거야.
 module,jrl,Categories/8/EntryList/2/Text,0,작은 마을을 찾았어. 지금은 우리 존재를 모르는 사람들이야.
 module,jrl,Categories/8/EntryList/3/Text,0,"피위비엔은 마을을 점령하고 싶어하며, 공격은 내가 준비되면 시작될 것이다. 어쩌면 우리는 마을로 진출하기 전에 이 지역의 나머지 부분을 탐험할 수도 있다. 이것은 피위비엔의 어리석은 계획 중 하나일 것이다. 그녀의 희망은 잃어버린 신화 돌에 대한 정보를 찾는 것이지만, 그것은 우리에게 표면 주민들의 관심을 끌 것이다."
 module,jrl,Categories/8/EntryList/4/Text,0,피우비엔은 마을 공격에 우리 군대의 오른쪽 측면을 이끌고 싶어합니다. 이것은 제가 마을에 도착할 때까지 강을 북쪽으로 따라갈 것을 의미합니다.
@@ -12581,20 +12581,20 @@ maarcl006,uti,DescIdentified,0,"아멘의 그림자 도둑들은 깊은 주머�
 maarcl036,uti,LocalizedName,0,노움 사슬갑옷
 maarcl036,uti,DescIdentified,0,이 마법 갑옷은 착용자에게 추가적인 보호를 제공하지만 특별한 제작자의 표식을 가지고 있지 않습니다.
 maarcl039,uti,LocalizedName,0,Drow 체인메일
-maarcl039,uti,DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+maarcl039,uti,DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 maarcl040,uti,LocalizedName,0,사슬갑옷 +1
 maarcl040,uti,DescIdentified,0,이 마법 갑옷은 착용자에게 추가적인 보호를 제공하지만 특별한 제작자의 표식을 가지고 있지 않습니다.
 maarcl041,uti,LocalizedName,0,Drow 체인메일
-maarcl041,uti,DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+maarcl041,uti,DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 maarcl042,uti,LocalizedName,0,팔린의 갑옷
 maarcl042,uti,Description,0,이 갑옷은 매우 가볍게 보입니다.
 maarcl042,uti,DescIdentified,0,파를린 리븐스톤은 스비르프네블린 마을 블링덴스톤의 숙련된 전쟁 지도자였다. 미트랄 홀의 대웅전에서 그를 보호하는 미트랄 스플링트 메일의 특별한 의복을 착용하고 수없이 많은 소규모 전투와 익사 순찰을 할 수 있었다.
 maarcl043,uti,LocalizedName,0,Drow 체인메일
-maarcl043,uti,DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+maarcl043,uti,DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 maarcl044,uti,LocalizedName,0,Drow 체인메일
-maarcl044,uti,DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+maarcl044,uti,DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 maarcl045,uti,LocalizedName,0,Drow 체인메일
-maarcl045,uti,DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 가문의 임무를 수행하는 하급 드로우 전사들의 표준 갑옷입니다.
+maarcl045,uti,DescIdentified,0,드로우 무기 장인들은 숙련된 솜씨로 잘 알려져 있습니다. 이 갑옷은 귀족 가문을 섬기는 하급 드로우 전사들의 표준 갑옷입니다.
 maarcl047,uti,LocalizedName,0,사슬 상의 +1
 maarcl047,uti,DescIdentified,0,이 마법 갑옷은 착용자에게 추가적인 보호를 제공하지만 특별한 제작자의 표식을 가지고 있지 않습니다.
 maarcl064,uti,LocalizedName,0,헬름의 성직자식 갑옷
@@ -12712,7 +12712,7 @@ wbwxl005,uti,DescIdentified,0,이 경쇠뇌는 특별히 우수한 품질을 가
 wdbmax007,uti,LocalizedName,0,아스코리아산 쌍날도끼
 wdbmax007,uti,DescIdentified,0,"셰어 근처에서 주장하는 신흥 강도 왕의 유배 피해자들에게 아스코리아산 쌍날도끼는 단순한 원주민 독재자가 몇 십 개의 조상 해적 금 상자, 새로 고용된 용병 군대, 그리고 그림자의 매개체로 교육받은 몇몇 인형 마법사들을 통해 무엇을 이룰 수 있는지 상징적으로 보여주는 물건이다. 그리고 사람 한 명이 더 이상 차이를 만들 수 없다고 말하는 사람들이 있다."
 wmgst004,uti,LocalizedName,0,마법 학자의 지팡이
-wmgst004,uti,DescIdentified,0,"이러한 종류의 지팡이는 장인의 기술이 빚어낸 정점이며, 각각은 숙련된 마법사가 수십 년 동안 연구한 결실을 나타냅니다. 제작 비밀이 거의 잊혀진 지금, 이러한 지팡이는 살아있는 마법사의 손에서보다 고대 드래곤의 보물 덤더미에서 더 많이 발견됩니다."
+wmgst004,uti,DescIdentified,0,"이러한 종류의 지팡이는 장인의 기술이 빚어낸 정점이며, 각각은 숙련된 마법사가 수십 년 동안 연구한 결실을 나타냅니다. 제작 비밀이 거의 잊혀진 지금, 이러한 지팡이는 살아있는 마법사의 손에서보다 고대 드래곤의 보물 더미에서 더 많이 발견됩니다."
 wswls003,uti,LocalizedName,0,장인제작 장검
 wswls003,uti,DescIdentified,0,이 장검은 특별한 품질입니다.
 wswls004,uti,LocalizedName,0,장인제작 장검
@@ -12739,7 +12739,7 @@ wswmsc005,uti,LocalizedName,0,얼음
 wswmsc005,uti,DescIdentified,0,"이 무기의 기원은 알려져 있지 않으며, 그 목적은 따뜻한 사랑을 느끼는 존재들을 대상으로 하는 것이 분명하다."
 wswmss004,uti,LocalizedName,0,독침 검
 wswmss004,uti,Description,0,"이 짧은 칼은 뛰어난 작품이고, 칼날은 이상한 녹색으로 빛난다."
-wswmss004,uti,DescIdentified,0,"이 마스터워크 숏소드에는 강력한 마법의 독이 스며들어 있습니다. 이 검날에 맞은 생명체는 잠시 동안 현기증을 일으킬 가능성이 높습니다. 그다지 위험해 보이지 않을 수도 있지만, 근접전에서는 생과 사를 가르는 결정적인 차이가 될 수 있습니다."
+wswmss004,uti,DescIdentified,0,"이 마스터워크 숏소드에는 강력한 마법의 독이 스며들어 있습니다. 이 검날에 맞은 생명체는 잠시 동안 멍해질 가능성이 높습니다. 그다지 위험해 보이지 않을 수도 있지만, 근접전에서는 생과 사를 가르는 결정적인 차이가 될 수 있습니다."
 wthmdt011,uti,LocalizedName,0,다트+1
 wthmdt011,uti,DescIdentified,0,"이 마법 무기는 공격과 피해를 위한 보너스를 가지고 있지만, 특정 제작자의 특징을 나타내지 않습니다."
 wthmdt012,uti,LocalizedName,0,산성 표창
@@ -12951,7 +12951,7 @@ tirnanog_treepac,utp,LocName,0,TN_Tree_Spruce_A_Lrg
 vampire_shad001,utp,LocName,0,관
 vampire_shad001,utp,Description,0,사코파그스의 무거운 덮개는 장식이 없는 돌로 만들어졌습니다.
 vibrantpurplepri,utp,LocName,0,비브란트 보라색 프리즘 이온 스톤
-vibrantpurplepri,utp,Description,0,선명한 보라색 프리즘 아이언 스톤
+vibrantpurplepri,utp,Description,0,선명한 보라색 프리즘 이온 스톤
 sewergloops001,uts,LocName,0,하수구 소리
 0weak001,utt,LocalizedName,0,실명 함정
 backtothecamp,utt,LocalizedName,0,캠프로 돌아가
@@ -12966,7 +12966,7 @@ blockedtoright,utt,LocalizedName,0,오른쪽으로 차단
 bugbearstoblocke,utt,LocalizedName,0,버그베어 막힌
 camp_driders,utt,LocalizedName,0,캠프_드라이더
 camptomaze,utt,LocalizedName,0,캄포마지
-camptospiders,utt,LocalizedName,0,거미들의 야영지
+camptospiders,utt,LocalizedName,0,야영지에서 거미 쪽으로
 cavedintunnel,utt,LocalizedName,0,터널에 구멍이 뚫려
 cavemaze,utt,LocalizedName,0,동굴 미로
 cavernstoblocked,utt,LocalizedName,0,동굴가 막힌
@@ -12975,13 +12975,13 @@ destroyparty,utt,LocalizedName,0,파티 파괴
 dgastrap002,utt,LocalizedName,0,살인적인 기체 함정
 driders_camp,utt,LocalizedName,0,driders_camp
 enter_nelad,utt,LocalizedName,0,엔터_네라드
-magetocamp2,utt,LocalizedName,0,마법사가 캠프 2로 가라
+magetocamp2,utt,LocalizedName,0,마법사 쪽에서 캠프 2로
 mazetocamp,utt,LocalizedName,0,마세토캠프
 newgeneric001,utt,LocalizedName,0,시움사르코파고스
 openstonedoorsho,utt,LocalizedName,0,돌문을 열어 공포를 풀어놓기
 resurrection,utt,LocalizedName,0,부활
 set_maze_2,utt,LocalizedName,0,set_maze_2
-spiderstocamp,utt,LocalizedName,0,거미들을 야영지로
+spiderstocamp,utt,LocalizedName,0,거미 쪽에서 야영지로
 start_gas,utt,LocalizedName,0,시작_가스
 start_gas001,utt,LocalizedName,0,start_fire
 teleport_to_star,utt,LocalizedName,0,텔레포트_투_start
