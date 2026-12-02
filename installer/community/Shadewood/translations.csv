@@ -59,7 +59,7 @@ area053,are,Name,0,미르 숲 - 죽은 나무
 area054,are,Name,0,미르 숲 - 죽은 나무 - 지하 폐허: [웃는 두개골]
 area055,are,Name,0,미르 숲 - 죽은 나무 - 지하 폐허: [웃는 두개골]
 area056,are,Name,0,미르 숲 - 데드우드 - 지하 유적: [동굴 지역]
-area057,are,Name,0,행진하는 산 - 신화 우노히르: [커다란 동굴]
+area057,are,Name,0,행군 산맥 - 미스 언노히르: [커다란 동굴]
 area058,are,Name,0,... 생생한 꿈
 area059,are,Name,0,미르의 숲 - 볼로템프 - 머드베리 맨션: [도서관]
 area060,are,Name,0,마칭 산맥 - 미스 언오히르: [건물]
@@ -79,7 +79,7 @@ area073,are,Name,0,미르의 숲 - 볼로템프 - 머드베리 맨션: [식당]
 area074,are,Name,0,미르의 숲 - 볼로템프 - 무더비 맨션: [판트리]
 area075,are,Name,0,미르의 숲 - 볼로템프 - 머드베리 맨션: [공무원실]
 area076,are,Name,0,미르의 숲 - 볼로템프 - 무더비 맨션: [창고 방]
-area077,are,Name,0,미르의숲 - 볼로템프 - 머드베리 맨션: [다락방]
+area077,are,Name,0,미르 숲 - 볼로탬프 - 머드베리 맨션: [다락방]
 area078,are,Name,0,미르의 숲 - 볼로템프 - 머드베리 맨션: [구매실]
 area079,are,Name,0,미르의 숲 - 볼로템프 - 머드베리 맨션: [덴]
 area080,are,Name,0,미르 숲 - 볼로템프 - 머드베리 맨션: [연수]
@@ -220,7 +220,7 @@ _1ci_crdesca1,dlg,ReplyList/11/Text,0,앉으러 가자
 _1ci_crdesca1,dlg,ReplyList/12/Text,0,계속해.
 _1ci_crdesca1,dlg,ReplyList/13/Text,0,계속해.
 _1ci_crdesca1,dlg,ReplyList/14/Text,0,계속해.
-_1ci_crdesca1,dlg,ReplyList/15/Text,0,"저 매혹적인 미소를 보게, 어넥스."
+_1ci_crdesca1,dlg,ReplyList/15/Text,0,"저 매혹적인 미소를 보게, 애넥스."
 _1ci_crdesca1,dlg,ReplyList/16/Text,0,이번엔 그럴 것 같네요
 _1ci_crdesca1,dlg,ReplyList/17/Text,0,앉으러 가자
 _1ci_crdesca1,dlg,ReplyList/18/Text,0,계속해.
@@ -251,7 +251,7 @@ _1ci_lib_desc,dlg,ReplyList/4/Text,0,계속해.
 _1ci_lib_desc,dlg,ReplyList/5/Text,0,계속해.
 _1ci_lib_desc,dlg,ReplyList/6/Text,0,계속해.
 _1ci_mainhall,dlg,EntryList/0/Text,0,"<CUSTOM1004> 당신은 문을 통과하고, 당신이 왔던 일반적인 방보다 훨씬 더 좋은 작은 복도에 있습니다."
-_1ci_mainhall,dlg,EntryList/1/Text,0,<CUSTOM1004>먼지 쌓인 커다란 창문들 사이 벽면에 차가운 벽난로가 놓여 있다. 앞쪽 복도로 이어지는 또 다른 문도 보인다.
+_1ci_mainhall,dlg,EntryList/1/Text,0,<CUSTOM1004>먼지 쌓인 커다란 창문들 사이 벽면에 차가운 벽난로가 놓여 있다. 앞쪽 복도에는 다른 곳으로 통하는 또 다른 문도 보인다.
 _1ci_mainhall,dlg,ReplyList/0/Text,0,계속해.
 _1ci_mainhall,dlg,ReplyList/1/Text,0,계속 가라.
 _1ci_pantry,dlg,EntryList/1/Text,0,"<CUSTOM1004>방 안에는 과일 단지, 통조림, 그리고 에일과 와인으로 가득 찬 나무 선반 옆으로 자루에서 쏟아져 나온 씨앗들이 가득하다."
@@ -440,9 +440,9 @@ _annex,dlg,EntryList/105/Text,0,"""나 자신도 내 주변에서 안전하다�
 _annex,dlg,EntryList/107/Text,0,"<CUSTOM1004> 놀들은 돼지처럼 보이는 것을 먹고 있으며, 남은 뼈를 강인한 치아로 갈라 뼈에 묻은 피를 빠르게 닦아내고 있다."
 _annex,dlg,EntryList/108/Text,0,"<CUSTOM1004> 당신은 빨리 케일라가 한 사람이 당신을 지켜보고 있는 테이블에 앉아있는 것을 알 수 있습니다. 그는 머리를 약간 굽히고, 당신의 눈을 채우고 있습니다. 테이블에 와인의 병이 그의 앞에 있습니다."
 _annex,dlg,EntryList/109/Text,0,"""그 딱정벌레 들 은 그 이전 에 발견 한 것 보다 훨씬 더 공격적 인 것 이다. 그 개체 들 의 수 는 조직적 인 것 같았는데, 그러한 곤충 들 은 그렇게 할 수 있다""."
-_annex,dlg,EntryList/110/Text,0,"""나도 별다른 도리가 없었어. 그 딱정벌레들은 평소보다 두 배나 컸다고."" <CUSTOM1004>그녀는 옷에서 진액을 떼어내며 꿰맨다. <CUSTOM1001>""좋은 일은 아니지,"" <CUSTOM1004>그녀가 덧붙인다."
+_annex,dlg,EntryList/110/Text,0,"""나도 별다른 도리가 없었어. 그 딱정벌레들은 평소보다 두 배나 컸다고."" <CUSTOM1004>그녀는 옷에 묻은 점액을 떼어낸다. <CUSTOM1001>""좋은 일은 아니지,"" <CUSTOM1004>그녀가 덧붙인다."
 _annex,dlg,EntryList/111/Text,0,"""그게 나쁘지 않은 생각이다. 딱정벌레가 보통보다 두 배 크다면, 우리는 어떤 이상한 것들을 만날지도 모르겠다."""
-_annex,dlg,EntryList/115/Text,0,"""유플 태양폭발 꽃은 옛 스파이더 패스가 있던 곳에서 자란다고 한다. 그 길은 한때 이 지역을 가로지르던 잊혀진 수풀 우거진 길이였다. 그 길은 남쪽으로 바다를 향하고 북쪽으로 서쪽 통행로를 향해 이어져 있었다."""
+_annex,dlg,EntryList/115/Text,0,"""노란 태양꽃은 옛 스파이더 패스가 있던 곳에서 자란다고 한다. 그 길은 한때 이 지역을 가로지르던 잊혀진 수풀 우거진 길이었다. 그 길은 남쪽으로 바다를 향하고 북쪽으로 서쪽 통행로를 향해 이어져 있었다."""
 _annex,dlg,EntryList/116/Text,0,"""그렇기도 하고 아니기도 하지요. 예전에 스파이더 패스가 있던 자리, 즉 이 지역을 가로지르던 잊혀지고 수풀이 우거진 길가에 노란 태양꽃이 자란다고 합니다. 그 길은 남쪽으로는 바다로, 북쪽으로는 서쪽 통로로 이어졌지요."""
 _annex,dlg,EntryList/118/Text,0,"""만약 우리가 계속 노란 태양폭발 꽃을 따라가면 결국 리드마이어라는 작은 마을에 도착할 것입니다. 최근 들어 예전만큼 친절하지는 않지만, 늪지의 야생을 돌아다니는 것보다는 낫습니다."""
 _annex,dlg,EntryList/120/Text,0,"""기기치 않네. 폐허 를 돌아다니는 영 들 이 그 안 에 있는 영 을 어떻게 피하는지, 아니면 그 안 에 있는 영 들 이 다른 색 을 띠는 것 인가?"""
@@ -461,7 +461,7 @@ _annex,dlg,EntryList/152/Text,0,"""나는... 그들이 너무 큰 소리를 내�
 _annex,dlg,EntryList/153/Text,0,<CUSTOM1004>애넥스는 주위를 둘러보고는 목소리를 낮춘다.
 _annex,dlg,EntryList/155/Text,0,"""늪은 치명적이지. 늪 속의 폐허라면 더더욱 그렇고. 정말로 그쪽으로 갈 예정이라면 출발하기 전에 장비부터 좀 챙겨야 할 거야. 그게 아니라면 숲으로 가는 게 훨씬 나은 선택일 테고."""
 _annex,dlg,EntryList/157/Text,0,"""나는 습지를 탐험하고 싶다고 말했었음을 압니다. 그리고 우리는 그렇게 했습니다. 여기서 발생하는 물로 인한 피해는 여전히 막을 수 있습니다. 우리가 나무가 그 불쾌한 티를 방출하는 것을 막기 위해 시간을 할애한다면."""
-_annex,dlg,EntryList/160/Text,0,"""우리가 그 어린아이들의 시신을 수습해 다시 묻어준 후에도 숲의 적대감은 더욱 심해졌습니다."""
+_annex,dlg,EntryList/160/Text,0,"""그 어린아이들의 시신을 찾는 동안 숲은 우리에게 한층 더 적대적이었고, 아이들을 다시 묻어 준 뒤에도 그랬습니다."""
 _annex,dlg,EntryList/162/Text,0,아니면 그들이 너희를 약케 하 고 마지막 공격이 되기 전에 보내졌으니 우리는 앞으로 다가올 것을 위하여 쉬고 마음을 안심케 하여라
 _annex,dlg,EntryList/163/Text,0,"""바리어를 넘어서? 바깥쪽은 이미 매우 끔찍한 곳이지만, 안쪽은 더 나빠질 것이다."""
 _annex,dlg,EntryList/164/Text,0,"이미 나무는... 다른 느낌이고, 더 더러워진 것 같아."
@@ -1242,7 +1242,7 @@ _annex,dlg,ReplyList/673/Text,0,그럼 가자
 _annex,dlg,ReplyList/674/Text,0,계속해.
 _annex,dlg,ReplyList/675/Text,0,계속해.
 _annex,dlg,ReplyList/676/Text,0,계속해.
-_annex,dlg,ReplyList/677/Text,0,"그 회의는 사적인 것이었다네, 앤넥."
+_annex,dlg,ReplyList/677/Text,0,"그건 비공개 회의였네, 애넥스."
 _annex,dlg,ReplyList/678/Text,0,계속해.
 _annex,dlg,ReplyList/679/Text,0,바카다는 많은 정보를 나누려 했습니다.
 _annex,dlg,ReplyList/680/Text,0,계속해.
@@ -2865,7 +2865,7 @@ _colir,dlg,EntryList/491/Text,0,<CUSTOM1004> 그놈들이 공격한다!
 _colir,dlg,EntryList/492/Text,0,<CUSTOM1004> 당신은 이 특별한 주문을 엮을 수 없습니다 왜냐하면 당신은 당신의 마음에서 그것을 알지 못합니다.
 _colir,dlg,EntryList/493/Text,0,"""내 인내심은 점점 줄어들고 있다,"" <CUSTOM1004>콜리르가 짜증나게 덧붙인다."
 _colir,dlg,EntryList/494/Text,0,"""내 인내심은 점점 줄어들고 있다,"" <CUSTOM1004>콜리르가 짜증나게 덧붙인다."
-_colir,dlg,EntryList/495/Text,0,"<CUSTOM1004>당신의 손가락 끝에서 뿜어져 나온 냉기가 콜리르의 가슴을 가로지르며 반짝이고, 단추를 얼리며 천과 바느질을 얼어붙게 만든다. 그의 얼굴은 누런 이빨을 드러낸 채 찡그려져 있다!"
+_colir,dlg,EntryList/495/Text,0,"<CUSTOM1004>당신의 손가락 끝에서 뿜어져 나온 냉기가 콜리르의 가슴을 가로지르며 반짝이고, 단추를 얼리며 천과 솔기를 얼어붙게 만든다. 그의 얼굴은 누런 이빨을 드러낸 채 찡그려져 있다!"
 _colir,dlg,EntryList/496/Text,0,<CUSTOM1004> 당신은 이 특별한 주문을 엮을 수 없습니다 왜냐하면 당신은 당신의 마음에서 그것을 알지 못합니다.
 _colir,dlg,EntryList/497/Text,0,"""내 인내심은 점점 줄어들고 있다,"" <CUSTOM1004>콜리르가 짜증나게 덧붙인다."
 _colir,dlg,EntryList/498/Text,0,"<CUSTOM1004> 당신의 손가락이 노출된 피부를 스치자 콜리르는 딱딱해졌고, 그의 눈은 분노로 넓혀졌다."
@@ -3634,7 +3634,7 @@ _drift2,dlg,EntryList/6/Text,0,"<CUSTOM1004> 어두운 균열이 형성되기 �
 _drift2,dlg,EntryList/7/Text,0,"""그게 끝났다."""
 _drift2,dlg,EntryList/8/Text,0,"""비밀 유지는 자네 특기가 아니었지. 이 영혼은 돌아와서 우리가 무슨 짓을 저질렀는지 기억하고 알게 될 거야. 자기가 무엇을 보았는지 기억해낼 거라고!"""
 _drift2,dlg,EntryList/9/Text,0,"""그건 중요하지 않습니다. 고위 위원회가 설정한 봉쇄가 약화되면, 우리는 이 위협을 한 번에 제거할 수 있습니다."""
-_drift2,dlg,EntryList/10/Text,0,"""그럼 시간문제겠군,"" <CUSTOM1004>기어가는 듯한 목소리가 덧붙인다. <CUSTOM1001>""나의 마력 추적자들이 이곳에 엮인 결속을 찾아내고 살아남은 남은 아우런들을 모두 처리할 것이다. 특히 저 녀석을 말이지."""
+_drift2,dlg,EntryList/10/Text,0,"""그럼 시간문제겠군,"" <CUSTOM1004>기어가는 듯한 목소리가 덧붙인다. <CUSTOM1001>""나의 마력 추적자들이 이곳에 엮인 결속을 찾아내고 살아남은 아우렌들을 모두 처리할 것이다. 특히 저 녀석을 말이지."""
 _drift2,dlg,EntryList/11/Text,0,"<CUSTOM1004> 어둠 에서 나오는 저주 는 앞으로 어, 네 가지 떠 있는 엮인 자 들 을 삼키지만 고통 이나 고통 의 외침 을 듣지 못 합니다. 당신 의 정신 은 다시 떠다니기 시작 합니다. . ."
 _drift2,dlg,ReplyList/0/Text,0,계속해.
 _drift2,dlg,ReplyList/1/Text,0,계속해.
@@ -3736,7 +3736,7 @@ _falis,dlg,EntryList/110/Text,0,<CUSTOM1004>팔리스가 단단하고 힘찬 손
 _falis,dlg,EntryList/113/Text,0,"""우리들의 최우선 과제 <FirstName>가 되도록 노력하자. 적어도 그들의 눈에는 빛을 가져다주도록 노력하자. 그들은 나무의 이 공포 속에서 충분히 고통받았어""."
 _falis,dlg,EntryList/114/Text,0,"""우리가 이미 둘러보는 것처럼 숲을 산책하는 것인가?"" <CUSTOM1004>Falis는 미소로 덧붙인다."
 _falis,dlg,EntryList/115/Text,0,"""부모님을 주시하면서 살펴보는 것은 나쁘지 않아. 만일 만나게 된다면, 그분들로부터 몇 가지 배울 수도 있을 거야."""
-_falis,dlg,EntryList/116/Text,0,"""무슨 소리야?"" <CUSTOM1004>팔리스가 목소리를 높이며 덧붙인다. <CUSTOM1001>""저 아이들에게는 엄마와 아빠가 필요하다고. 직접 찾아나설 만큼 나이도 어리지 않고 말이야. 어차피 이 근처를 탐험할 거니까, 그냥 눈여겨봐 두기나 해."""
+_falis,dlg,EntryList/116/Text,0,"""무슨 소리야?"" <CUSTOM1004>팔리스가 목소리를 높이며 덧붙인다. <CUSTOM1001>""저 아이들에게는 엄마와 아빠가 필요하다고. 직접 찾아나서기에는 너무 어리고 말이야. 어차피 이 근처를 탐험할 거니까, 그냥 눈여겨봐 두기나 해."""
 _falis,dlg,EntryList/117/Text,0,"""그다지 어려운 부탁은 아니야."""
 _falis,dlg,EntryList/119/Text,0,"""선생님, 먼저 절벽을 탐험해 보겠습니다. 적어도 그 경관이 달라질 것 같습니다""."
 _falis,dlg,EntryList/122/Text,0,"""이 <FirstName> 씨를 제대로 붙잡아둘 수 있을지 잘 모르겠군. 숲에서 예전에 들었던 것과 같은 속삭임들이 여기서도 들려."""
@@ -3760,7 +3760,7 @@ _falis,dlg,EntryList/163/Text,0,"""내 진단이 틀렸을지도 모르니, 탑�
 _falis,dlg,EntryList/164/Text,0,"""젠장, 빌어먹을, 입에 담기도 힘든 일이군! 말하는 나무라니. 내 상상 속에서조차 한 그루도 존재한다고 생각한 적 없는데, 몇 피트 앞에 두 그루나 서 있잖아."""
 _falis,dlg,EntryList/166/Text,0,"""네가 그 곡을 연주한 후에 얼마나 많은 이들이 여전히 잠들어 있는지, 또 얼마나 많은 이들이 깨어났는지 궁금하군요."""
 _falis,dlg,EntryList/170/Text,0,"<CUSTOM1004> 그의 목소리가 속삭이듯이 낮아집니다. <CUSTOM1001>""아마도 저기 있는 사람에게 가서 말을 나누는 게 좋을 것 같아."""
-_falis,dlg,EntryList/172/Text,0,"""우리가 그 어린아이들의 시신을 수습해 다시 묻어준 후에도 숲의 적대감은 더욱 심해졌습니다."""
+_falis,dlg,EntryList/172/Text,0,"""그 어린아이들의 시신을 찾는 동안 숲은 우리에게 한층 더 적대적이었고, 아이들을 다시 묻어 준 뒤에도 그랬습니다."""
 _falis,dlg,EntryList/173/Text,0,"""이 숲에서 처음 몇 밤 동안, 나는 다시는 다른 숲에 발을 내딛지 않을 것이라고 생각했다. 이 모든 일이 일어난 후, 숲이 다시는 나를 두렵게 할 것 같지 않습니다""."
 _falis,dlg,EntryList/174/Text,0,"""우리는 계속 움직일 수 있습니다. 나는 그 짐승의 죽음이 당신을 사냥하는 사람들을 이미 경고 한 확신합니다. 그들은 다음 번에 훨씬 더 강력하고 더 빨리 올 것입니다""."
 _falis,dlg,EntryList/177/Text,0,"""그럼에도 불구하고, 주인님은 그 뼈를 사용하는 방법을 가르쳐주지 않았습니다. 이 여행의 가장 즐거운 부분이 될 것 같지 않아요."""
@@ -3883,7 +3883,7 @@ _falis,dlg,ReplyList/72/Text,0,안녕하세요
 _falis,dlg,ReplyList/73/Text,0,계속해.
 _falis,dlg,ReplyList/74/Text,0,계속해.
 _falis,dlg,ReplyList/75/Text,0,계속해.
-_falis,dlg,ReplyList/76/Text,0,"너무 서두르지 마라, 팔리스."
+_falis,dlg,ReplyList/76/Text,0,"팔리스, 아직 휘두르지 마."
 _falis,dlg,ReplyList/77/Text,0,"그들은 반사일 뿐, 팔리스."
 _falis,dlg,ReplyList/78/Text,0,계속해.
 _falis,dlg,ReplyList/79/Text,0,계속해.
@@ -4190,7 +4190,7 @@ _fcave2desc1,dlg,ReplyList/4/Text,0,아니면 누군가 뭔가를 피하여 도�
 _fcave2desc1,dlg,ReplyList/5/Text,0,계속해.
 _fcave2desc1,dlg,ReplyList/6/Text,0,그리고 우리는 바로 그 일을 할 것이다.
 _fcave2desc1,dlg,ReplyList/7/Text,0,"가자, 계속 움직이자."
-_fcave2desc1,dlg,ReplyList/8/Text,0,"더 많은 피가 나오는지 잘 살펴봐, 팔리스."
+_fcave2desc1,dlg,ReplyList/8/Text,0,"팔리스, 핏자국이 더 있는지 잘 살펴봐."
 _fcave2desc1,dlg,ReplyList/9/Text,0,계속해.
 _fcave2desc1,dlg,ReplyList/10/Text,0,"뱉지 마, 그들은 비가 내리는 웅덩이 아냐!"
 _fcave2desc1,dlg,ReplyList/11/Text,0,계속해.
@@ -4567,7 +4567,7 @@ _fom2temp,dlg,EntryList/2/Text,0,<CUSTOM1004> 이 곳은 안전해 보인다.
 _fom2temp,dlg,EntryList/3/Text,0,"<CUSTOM1004> 나라는 갑자기 포도나무를 풀고, 샤일의 무기를 선택하게 만드는 건강한 나무 형태를 드러내죠."
 _fom2temp,dlg,EntryList/5/Text,0,나라와 저는 동의합니다. 이곳은 따뜻하고 건조해서 마법을 새로워지게 해줍니다.
 _fom2temp,dlg,EntryList/9/Text,0,"""오, 그래요. 나라는 그렇게 일하고 있어요. 그녀는 내 마음 속에 엮여있어요. 그래서 내가 느끼는 것은, 그녀가 느끼는 것과 내가 느끼는 것과 같습니다""."
-_fom2temp,dlg,EntryList/10/Text,0,"""나도 살아오면서 웬만한 숲은 다 봐왔지만 이런 곳은 처음이오. 내 지팡이를 이렇게까지 겁먹게 만드는 숲은 더더욱 본 적이 없고."""
+_fom2temp,dlg,EntryList/10/Text,0,"""나도 살면서 숲을 꽤 많이 봤지만 이런 곳은 처음이오. 내 직원들을 이렇게 겁먹게 한 숲은 더더욱 본 적이 없소."""
 _fom2temp,dlg,EntryList/11/Text,0,"""날라가 통제를 벗어날 때, 그녀는 내 마음을 터뜨리고 이런 상황에 대한 훈련도 없다."
 _fom2temp,dlg,EntryList/13/Text,0,"""어릴 적엔 무언가를 하곤 했지. 가벼운 바람을 일으키거나, 구슬 몇 개를 의도한 것보다 더 멀리 굴리기도 했어. 심지어 번쩍이는 빛을 만들어내기도 했지."""
 _fom2temp,dlg,EntryList/15/Text,0,"""사고가 있었다, 다행히 아무도 다치지 않았지만 그 사건은 내 땅에서 야생인 것처럼 저를 표시했습니다."
@@ -4581,7 +4581,7 @@ _fom2temp,dlg,EntryList/30/Text,0,"""물론이죠. 안전해 보이고, 따뜻�
 _fom2temp,dlg,EntryList/32/Text,0,"""음, 목욕하고 나무가 우리에게 칠한 더러운 것을 씻고 싶다면, 저는 밖에서 기다릴 수 있습니다""."
 _fom2temp,dlg,EntryList/33/Text,0,"""좋아요, 저쪽 짚마트가 환영해 보이네요. 가슴에 뭐가 있나요?"""
 _fom2temp,dlg,EntryList/35/Text,0,"""그것도 며칠이나 지난 상처들이야. 아마 벌써 딱지가 생기고 있겠지. 하지만 연못에서 잘 씻어내면 딱지가 부드러워져서, 나중에 마를 때 피부를 단단하게 만드는 데 도움이 될 거야."""
-_fom2temp,dlg,EntryList/38/Text,0,"""그리고 봐라, 저곳에 연못도 있어."" <CUSTOM1004>Falis가 평온한 목소리로 말한다. 그의 쿼터스태프가 그의 앞에서 회전하며 얼굴을 간지럽히는 가벼운 산바람을 만들어 낸다."
+_fom2temp,dlg,EntryList/38/Text,0,"""그리고 봐라, 저곳에 연못도 있어."" <CUSTOM1004>팔리스가 평온한 목소리로 말한다. 그의 쿼터스태프가 그의 앞에서 회전하며 얼굴을 간지럽히는 가벼운 산바람을 만들어 낸다."
 _fom2temp,dlg,EntryList/39/Text,0,"""지팡이를 쥐고 있다고 해서 또 다른 지팡이를 원하는 건 아니거든."" <CUSTOM1004>그의 발이 판석 바닥 위를 부드럽고 빠르게 미끄러졌다. 그의 균형은 흐트러짐이 전혀 없었다."
 _fom2temp,dlg,EntryList/42/Text,0,<CUSTOM1004> 얼룩진 깃털이 서서히 바닥으로 굴러오면서 새우가 당신 앞에서 공기를 날아다닌다.
 _fom2temp,dlg,ReplyList/0/Text,0,계속해.
@@ -4837,7 +4837,7 @@ _fom8_npc3,dlg,ReplyList/34/Text,0,계속해.
 _fom8_npc3,dlg,ReplyList/35/Text,0,계속해.
 _fom8_npc3,dlg,ReplyList/36/Text,0,계속해.
 _fom8_npc3,dlg,ReplyList/37/Text,0,안녕하세요
-_fom8desc1,dlg,EntryList/1/Text,0,"<CUSTOM1004>어린아이의 잃어버린 시선이 다가오는 당신을 응시합니다. 그의 얼굴은 두려움으로 일그러져 있고, 안간힘을 다해 작은 단검을 앞으로 겨눕니다. 작은 손가락들이 자루를 쥐고 덜덜 떨립니다."
+_fom8desc1,dlg,EntryList/1/Text,0,"<CUSTOM1004>어찌할 바를 모르는 어린아이가 다가오는 당신을 응시합니다. 그의 얼굴은 두려움으로 일그러져 있고, 안간힘을 다해 작은 단검을 앞으로 겨눕니다. 작은 손가락들이 자루를 쥐고 덜덜 떨립니다."
 _fom8desc1,dlg,EntryList/2/Text,0,"<CUSTOM1004> 강아지 뒤에 어린 소녀의 시선이 당신의 시선을 사로잡습니다. 그녀의 눈은 빛나고 그녀의 앞의 불의 반사처럼 춤을 추고 있습니다. 그녀의 얼굴은 더러운, 귀여운 행동을 숨기고 있습니다. 그녀는 더 이상 움직이지 않습니다."
 _fom8desc1,dlg,EntryList/3/Text,0,"""그림자에서 나오고, 팔을 옆에 두고 나서 보이게 하십시오."""
 _fom8desc1,dlg,EntryList/4/Text,0,"""그건 아직 잘 모르겠어."" <CUSTOM1004>소년은 떨리는 손가락으로 손바닥에서 단검을 핑글핑글 돌린다. 꽤 솜씨가 있다."
@@ -4908,7 +4908,7 @@ _fom8desc1,dlg,ReplyList/39/Text,0,무기는 필요 없어.
 _fom8desc1,dlg,ReplyList/40/Text,0,계속해.
 _fom8desc1,dlg,ReplyList/41/Text,0,계속해.
 _fom8desc1,dlg,ReplyList/42/Text,0,계속해.
-_fom8desc1a,dlg,EntryList/1/Text,0,"<CUSTOM1004>어린아이의 잃어버린 시선이 다가오는 당신을 응시합니다. 그의 얼굴은 두려움으로 일그러져 있고, 안간힘을 다해 작은 단검을 앞으로 겨눕니다. 작은 손가락들이 자루를 쥐고 덜덜 떨립니다."
+_fom8desc1a,dlg,EntryList/1/Text,0,"<CUSTOM1004>어찌할 바를 모르는 어린아이가 다가오는 당신을 응시합니다. 그의 얼굴은 두려움으로 일그러져 있고, 안간힘을 다해 작은 단검을 앞으로 겨눕니다. 작은 손가락들이 자루를 쥐고 덜덜 떨립니다."
 _fom8desc1a,dlg,EntryList/2/Text,0,"<CUSTOM1004> 강아지 뒤에 어린 소녀의 시선이 당신의 시선을 사로잡습니다. 그녀의 눈은 빛나고 그녀의 앞의 불의 반사처럼 춤을 추고 있습니다. 그녀의 얼굴은 더러운, 귀여운 행동을 숨기고 있습니다. 그녀는 더 이상 움직이지 않습니다."
 _fom8desc1a,dlg,EntryList/3/Text,0,"""그림자에서 나오고, 팔을 옆에 두고 나서 보이게 하십시오."""
 _fom8desc1a,dlg,EntryList/4/Text,0,"""그건 아직 잘 모르겠어."" <CUSTOM1004>소년은 떨리는 손가락으로 손바닥에서 단검을 핑글핑글 돌린다. 꽤 솜씨가 있다."
@@ -5724,7 +5724,7 @@ _gs_madman,dlg,EntryList/95/Text,0,"<CUSTOM1004>아탈리는 타이너를 안아
 _gs_madman,dlg,EntryList/98/Text,0,"""내 아들은 어디 있어. 타이너는 어디 있어?"" <CUSTOM1004>아탈리는 속삭인다."
 _gs_madman,dlg,EntryList/101/Text,0,<CUSTOM1004>휘몰아치던 그림자가 걷히며 바닥으로 상자가 툭 떨어진다. 아탈리가 횃불에 불을 붙였다.
 _gs_madman,dlg,EntryList/102/Text,0,"""그게 나아졌어."""
-_gs_madman,dlg,EntryList/103/Text,0,"""아빠!"" <CUSTOM1004>카트가 아빠의 모습이 어쩐지랑 상관없이 그를 향해 달려가며 소리쳤다."
+_gs_madman,dlg,EntryList/103/Text,0,"""아빠!"" <CUSTOM1004>카트가 아빠가 어떤 모습을 하고 있든 개의치 않고 그를 향해 달려가며 소리쳤다."
 _gs_madman,dlg,EntryList/104/Text,0,<CUSTOM1004> 깊은 상처와 긴 상처가 그녀의 아버지의 피부를 감싸고 있습니다. 그의 왼쪽 어깨 일부가 없고 두꺼운 머리카락은 흙과 건조한 피로 엉켜 뒤로 박혀 있습니다. 그의 눈에는 야생적인 빛이 깃들어 있습니다.
 _gs_madman,dlg,EntryList/106/Text,0,<CUSTOM1004>아탈리가 카트를 안고 카트도 마찬가지로 안깁니다.
 _gs_madman,dlg,EntryList/107/Text,0,"<CUSTOM1004>다락방의 어두운 벽에 부딪히며 핏빛 웃음소리가 울려 퍼진 뒤, 아탈리의 속삭이는 목소리가 당신을 맞이합니다."
@@ -6283,7 +6283,7 @@ _halav,dlg,EntryList/24/Text,0,"""나의 사막의 꽃 파이마. 내가 안전�
 _halav,dlg,EntryList/25/Text,0,"""그녀는 아줌의 딸이었고 아주 젊었지만 그 날 그녀의 눈에는 큰 힘이 있었다. 전 여자에게서 본 적이 없었던 힘이요""."
 _halav,dlg,EntryList/26/Text,0,"""전투 중에 그녀의 시선이 내 마음에 남아 있었고, 저를 다시 불러냈으며, 그 시선 덕분에 살아서 다시 그녀에게 돌아갈 수 있게 되었습니다."""
 _halav,dlg,EntryList/27/Text,0,"""나 의 비단 의 모든 흔들림 과 밀림 을 볼 때, 그 의 시선이 나 를 강하게 해 주는 것 을 느낄 수 있었다. 그 는 다른 많은 사람 들 이 그렇지 않은 상태 에서 살아남게 된 이유 이다""."
-_halav,dlg,EntryList/28/Text,0,"""깃털 없는 부족 전사의 힘은 그들이 직접 채집하고 하나가 되는 사막의 장미에서 비롯된다. 파이이난은 언제나 그랬듯 나의 사막의 장미다."""
+_halav,dlg,EntryList/28/Text,0,"""깃털 없는 부족 전사의 힘은 그들이 직접 채집하고 하나가 되는 사막의 장미에서 비롯된다. 파이마는 언제나 그랬듯 나의 사막의 장미다."""
 _halav,dlg,EntryList/29/Text,0,"""가니샤가 그만큼 오래 살았다면 지금 211세였을 겁니다. 그녀는 오래전에 이승을 떠났습니다."""
 _halav,dlg,EntryList/30/Text,0,"""그녀의 영혼은 이제 죽은 자들의 땅을 떠돌고 있으며, 나는 실종되었다는 보고가 들어온 후에 의심할 여지 없이 나를 찾고 있을 것이다."""
 _halav,dlg,EntryList/31/Text,0,"""살아있는 자국의 힘은 죽은 자국의 힘으로 사라졌으니 내가 발견될 때까지 그녀는 포기하지 않을 것이며 그녀의 탐구에서 그녀가 기대하는 결과를 얻지 못할까 두렵다""."
@@ -7029,7 +7029,7 @@ _mythal10,dlg,EntryList/2/Text,0,<CUSTOM1004> 버려졌지만 여전히 평화�
 _mythal10,dlg,EntryList/3/Text,0,<CUSTOM1004>샤일라는 마치 긴 잠에서 깨어난 것처럼 천천히 고개를 든다. 나뭇잎들이 미세하게 흔들리고 그녀의 지팡이에서 꽃봉오리가 돋아나기 시작한다.
 _mythal10,dlg,EntryList/5/Text,0,"""아마 리들워스는 여기에 남기로 한 모양입니다. 나뭇가지 높은 곳에서도 마법의 직조가 끊기지 않는다면 특히 그렇겠죠."""
 _mythal10,dlg,EntryList/7/Text,0,"""아마 리들워스는 여기에 살기로 결정했을지도 모릅니다. 사실 우리가 그를 그나마 높은 곳에서 발견한다면."""
-_mythal10,dlg,EntryList/8/Text,0,"""이건... 정말 아름다워,"" <CUSTOM1004>애닉스가 고개를 갸웃거리며 덧붙인다. <CUSTOM1001>""새들이 옛날의 경이로움과 마법에 대해 노래하고 있어. 어쩌면 이 리들워스 엄이라는 자도 여기에 있다면 머물기로 마음먹었을지 몰라."""
+_mythal10,dlg,EntryList/8/Text,0,"""이건... 정말 아름다워,"" <CUSTOM1004>애넥스가 고개를 갸웃거리며 덧붙인다. <CUSTOM1001>""새들이 옛날의 경이로움과 마법에 대해 노래하고 있어. 어쩌면 이 리들워스 엄이라는 자도 여기에 있다면 머물기로 마음먹었을지 몰라."""
 _mythal10,dlg,EntryList/9/Text,0,"""그럴 경우 나는 그를 비난할 수 없다""."
 _mythal10,dlg,ReplyList/0/Text,0,계속해.
 _mythal10,dlg,ReplyList/1/Text,0,계속해.
@@ -7360,7 +7360,7 @@ _orb_house,dlg,ReplyList/29/Text,0,계속해.
 _orb_house,dlg,ReplyList/30/Text,0,연결이 끊겼습니다.
 _orb_house,dlg,ReplyList/31/Text,0,계속해.
 _orb_house,dlg,ReplyList/32/Text,0,계속해.
-_portal_npc1,dlg,EntryList/0/Text,0,"<CUSTOM1004>이 엘프 여성이 차원 주머니로 발을 들놓자, 포털에서 피어오른 오색찬란한 소용돌이가 그녀의 주변을 맴돕니다. 마치 이런 여행이 익숙하다는 듯 그녀의 눈빛은 차분하며, 당신이 자신을 바라보는 것을 눈치채자 미소를 지어 보입니다."
+_portal_npc1,dlg,EntryList/0/Text,0,"<CUSTOM1004>이 엘프 여성이 차원 주머니로 발을 들이자, 포털에서 피어오른 오색찬란한 소용돌이가 그녀의 주변을 맴돕니다. 마치 이런 여행이 익숙하다는 듯 그녀의 눈빛은 차분하며, 당신이 자신을 바라보는 것을 눈치채자 미소를 지어 보입니다."
 _portal_npc1,dlg,EntryList/1/Text,0,"""잘 만났다, 여행자. 최근에 리들워스 우르만을 보셨나?"" <CUSTOM1004>그녀는 살짝 머리를 기울이며 물었다. 파란 머리카락이 가는 어깨에 걸쳐 있다."
 _portal_npc1,dlg,EntryList/2/Text,0,"""그렇습니다, 당신처럼요. 이 차원 주머니를 만든 리들워스 우름은 여러 세계와 그 땅들에 걸쳐 수많은 포털을 흩어 놓았습니다."""
 _portal_npc1,dlg,EntryList/5/Text,0,"""나는 은달의 티르시올 집인 황금 초원의 딸인 라로와데 티르엔톨렌입니다."
@@ -7385,7 +7385,7 @@ _portal_npc1,dlg,EntryList/42/Text,0,"""그건 당신들과 공유하는 일이 
 _portal_npc1,dlg,EntryList/43/Text,0,"""당신의 서비스에 대한 보상을 받게 될 것입니다."""
 _portal_npc1,dlg,EntryList/44/Text,0,"""당신들이 온 곳에서 북쪽으로 아주 멀리 있소. 행군 산맥을 넘고, 코미르를 지나, 발더스 게이트 너머 더 북쪽이오. 라우빈 강둑에 있고, 네버윈터에서 동쪽으로 꽤 떨어져 있소."""
 _portal_npc1,dlg,EntryList/46/Text,0,"""Tir'syol 가문의 사람들은 우리가 평면 주머니에서 만나는 사람들의 데이터를 수집하고 있습니다. 리드마이어에서 사용했던 포털에서 가능한 새로운 포털을 세분화하려고 노력합니다""."
-_portal_npc1,dlg,EntryList/48/Text,0,"""실버문에서 그의 도움이 필요하지만, 그것은 오직 그만이 알아야 할 사업입니다."" <CUSTOM1004>라로웨드가 당신을 똑바로 응시하며 서 있습니다. 그녀는 이 문제에 대해 더 이상 말하지 않을 것입니다."
+_portal_npc1,dlg,EntryList/48/Text,0,"""실버문에서 그의 도움이 필요하지만, 그것은 오직 그만이 알아야 할 사업입니다."" <CUSTOM1004>라로와데가 당신을 똑바로 응시하며 서 있습니다. 그녀는 이 문제에 대해 더 이상 말하지 않을 것입니다."
 _portal_npc1,dlg,EntryList/49/Text,0,"""보아요,"" <CUSTOM1004>그녀는 당신을 살펴보며 말한다. 그녀의 초록색 눈은 평면 주머니의 약간 어두운 빛 속에서 놀라운 빛을 발한다. 평온한 눈빛은 평온한 기운처럼 느껴진다."
 _portal_npc1,dlg,EntryList/50/Text,0,"""당신은 아우렌 섬유사회의 색깔을 꿰매는데, 이 영역에서 엮은 것이 여전히 존재하는지 몰랐습니다. 아니면 다른 시간 시점에서 왔는지요?"""
 _portal_npc1,dlg,EntryList/51/Text,0,"아우렌이라는 말을 할 때, 당신은 죽은 자들의 땅에서 왔는지 궁금합니다. 다른 영역, 다른 시간점. 호기심이 있습니다."
@@ -7587,7 +7587,7 @@ _rcaves_desc1,dlg,ReplyList/17/Text,0,탐험해보는 게 좋을 것 같습니�
 _rcaves_desc1,dlg,ReplyList/18/Text,0,계속해.
 _rcaves_desc1,dlg,ReplyList/19/Text,0,"익숙해져요, 우린 들어가고 있어요"
 _rcaves_desc1,dlg,ReplyList/20/Text,0,계속해.
-_rcaves_desc1,dlg,ReplyList/21/Text,0,오래된 유적은 결코 애넥스를 만족시키지 못한다.
+_rcaves_desc1,dlg,ReplyList/21/Text,0,"오래된 유적은 언제 봐도 기분이 좋지 않아, 애넥스."
 _rcaves_desc1,dlg,ReplyList/22/Text,0,모든 드루이드가 당신처럼 행동하나요?
 _rcaves_desc1,dlg,ReplyList/23/Text,0,그게 탐색의 핵심이에요.
 _rcaves_desc1,dlg,ReplyList/24/Text,0,"어쩌면, 하지만 우리가 탐구해야 합니다."
@@ -7615,7 +7615,7 @@ _rema,dlg,EntryList/16/Text,0,"""옛날에는 스파이더 습지를 지나는 �
 _rema,dlg,EntryList/20/Text,0,"""그렇습니다."" <CUSTOM1004>애넥스가 자신 있게 대답합니다. 전투를 준비하듯 레마와 눈을 맞춥니다."
 _rema,dlg,EntryList/24/Text,0,"<CUSTOM1001>""그러나 질문에 답하기 위해 상처는 실크 허브와 은 오렌지로 치료됩니다""."
 _rema,dlg,EntryList/26/Text,0,"""온한 우유. 어떻게 감염된 식물에서 딱정벌레 벌레를 제거할 수 있습니까?"""
-_rema,dlg,EntryList/27/Text,0,"<CUSTOM1004>레마가 대답하려 입을 열지만 한참 동안 말을 잇지 못합니다. 그녀는 생각에 잠겨 남은 손으로 얼굴을 쓸어내립니다. 1분이 지나고, 또 1분이 지나갑니다. 앤펙의 얼굴에 서서히 미소가 번집니다."
+_rema,dlg,EntryList/27/Text,0,"<CUSTOM1004>레마가 대답하려 입을 열지만 한참 동안 말을 잇지 못합니다. 그녀는 생각에 잠겨 남은 손으로 얼굴을 쓸어내립니다. 1분이 지나고, 또 1분이 지나갑니다. 애넥스의 얼굴에 서서히 미소가 번집니다."
 _rema,dlg,EntryList/28/Text,0,"""사슴파리 배설물이나!"" <CUSTOM1004>레마가 마치 촉박한 시계를 상대하듯 소리치자, 아니스의 미소가 순식간에 일그러진다."
 _rema,dlg,EntryList/29/Text,0,"""스내퍼위드는 어떻게 번식하죠?"" <CUSTOM1004>레마가 망치로 내리치듯 질문하지만, 애넥스는 손을 흔들어 간단히 받아넘깁니다."
 _rema,dlg,EntryList/30/Text,0,"""그들은 토양의 벌레에 달라붙는 효소를 뿌리에서 분비합니다. 그 벌레들이 같은 잡초의 다른 뿌리와 접촉하면 번식이 시작되지요."""
@@ -7660,7 +7660,7 @@ _rema,dlg,EntryList/86/Text,0,"""나는 경험이라는 것을 찾아 집을 떠
 _rema,dlg,EntryList/87/Text,0,"하지만 지금 이 습지는 처음 도착했을 때만큼 좋아 보이지 않아. 다른 살 곳을 찾아야 하는데 그러지 못하게 되었고, 여기서 무슨 일이 벌어지는지도 알아내야 하니까."
 _rema,dlg,EntryList/88/Text,0,"""그래, 이제 별꼴을 다 보는군. 리드마이어의 걸어 다니는 시체들 덕분에 콜리르의 부하들은 긴장을 늦추지 못할 것이고, 코브와 트로그들도 안전한 거리를 유지하겠지."""
 _rema,dlg,EntryList/90/Text,0,<CUSTOM1004> 레마는 당신을 미소로 맞춥니다.
-_rema,dlg,EntryList/92/Text,0,"""거미 늪지 경계에는 보통 볼로섬프 주민들이 두고 간 카누가 한 척 있어. 물론 거기로 가는 것도 결코 쉽지 않겠지만 말이야."""
+_rema,dlg,EntryList/92/Text,0,"""거미 늪지 경계에는 보통 볼로탬프 주민들이 두고 간 카누가 한 척 있어. 물론 거기로 가는 것도 결코 쉽지 않겠지만 말이야."""
 _rema,dlg,EntryList/93/Text,0,"""많은 산성 스포르, 슬림, 그리고 다른 불쾌한 생명체들이 습지를 고향이라고 부르고 있어, 그것을 찾는 것을 계획한다면 조심해야 한다""."
 _rema,dlg,EntryList/94/Text,0,"<CUSTOM1004>레마가 고개를 끄덕인다. <CUSTOM1001>""오래된 등대 근처에 제가 아는 유적들이 있어요. 원형 바닥만 조금 남아있을 뿐이지만요."""
 _rema,dlg,EntryList/95/Text,0,"많은 습지는 폐허 위에 자라서, 찾을 때조차 쉽게 발견하기 어렵습니다."
@@ -8066,7 +8066,7 @@ _riddle_book,dlg,ReplyList/117/Text,0,계속해.
 _riddle_book,dlg,ReplyList/118/Text,0,계속해.
 _riddle_book,dlg,ReplyList/119/Text,0,계속해.
 _riddleworth,dlg,EntryList/0/Text,0,"<CUSTOM1004>이 의 불꽃의 시선은 얼굴 털의 그림자와 일치하며, 머리 꼭대기를 제외한 모든 곳에서 야생적으로 성장하는 것처럼 보입니다. 때때로 그의 눈은 보이지 않는 무언가를 듣는 것처럼 한쪽으로 쏠 것입니다."
-_riddleworth,dlg,EntryList/1/Text,0,"""내가 뭐라고 했더라..."" <CUSTOM1004>노움이 방에 들어온 이후로 들여다보고 있던 종이에서 눈을 떼며 말을 꺼낸다."
+_riddleworth,dlg,EntryList/1/Text,0,"""내가 뭐라고 했더라..."" <CUSTOM1004>노움이 당신이 방에 들어온 뒤로 들여다보고 있던 종이에서 눈을 떼며 말을 꺼낸다."
 _riddleworth,dlg,EntryList/2/Text,0,"<CUSTOM1004> 노움은 말끝을 흐리더니, 대신 당신의 왼쪽 어깨를 쿡 찌른다."
 _riddleworth,dlg,EntryList/10/Text,0,"""좋아, 여기서는 상관없어. 나 자신도 도시에 거주하는 어떤 사회의 일원이 아니니까, 당신과는 싸움이 없겠지, 제 좋은 <Lord/Lady>."""
 _riddleworth,dlg,EntryList/13/Text,0,"""무엇이 더 해야 할까? 버려진, 잊혀진, 그리고 오래된 엘프의 유적지에서."""
@@ -8327,8 +8327,8 @@ _shayla,dlg,EntryList/175/Text,0,"""우리가 죽으면 살아서 알던 이들�
 _shayla,dlg,EntryList/176/Text,0,"""그녀의 목소리가 너무나 아득하게 들려요. 마치 깊은 골짜기 저편에서 귀를 기울이며 이해하려 애쓰는 것만 같아요."" <CUSTOM1004>샤일라가 지팡이를 부드럽게 어루만졌으나 나뭇잎도 돋아나지 않고 덩굴도 꿈틀거리지 않았다."
 _shayla,dlg,EntryList/177/Text,0,"<CUSTOM1004> 샤일라의 영은 조용히 당신을 향해 떠다니며, 다시 한 번 당신을 따라갈 것입니다."
 _shayla,dlg,EntryList/178/Text,0,<CUSTOM1004> 샤일라가 당신을 향해 서서히 떠올라오는 끔찍한 분위기로
-_shayla,dlg,EntryList/180/Text,0,"""나날라와 나는 어디서 쉴까?"" <CUSTOM1004>샤일라가 묻습니다."
-_shayla,dlg,EntryList/182/Text,0,"""나날라와 나는 어디서 쉴까?"" <CUSTOM1004>샤일라가 묻습니다."
+_shayla,dlg,EntryList/180/Text,0,"""날라와 나는 어디서 쉴까?"" <CUSTOM1004>샤일라가 묻습니다."
+_shayla,dlg,EntryList/182/Text,0,"""날라와 나는 어디서 쉴까?"" <CUSTOM1004>샤일라가 묻습니다."
 _shayla,dlg,EntryList/185/Text,0,"""우림에서 여행을 계속할 때가 됐나?"""
 _shayla,dlg,EntryList/186/Text,0,<CUSTOM1004> 샤일라의 영혼이 다시 당신에게 날아옵니다.
 _shayla,dlg,EntryList/187/Text,0,나라는 당신을 보고 기뻐합니다. 떠나면 어떨까요?
@@ -8498,7 +8498,7 @@ _shayla,dlg,ReplyList/15/Text,0,계속해.
 _shayla,dlg,ReplyList/16/Text,0,계속해.
 _shayla,dlg,ReplyList/17/Text,0,안녕하세요
 _shayla,dlg,ReplyList/18/Text,0,어쩌면 해병이 있을지도 몰라
-_shayla,dlg,ReplyList/19/Text,0,나라에서 느껴진 감정이 아니라고 확신해?
+_shayla,dlg,ReplyList/19/Text,0,날라에게서 느껴진 감정은 아닌 게 확실해?
 _shayla,dlg,ReplyList/20/Text,0,계속해.
 _shayla,dlg,ReplyList/21/Text,0,승무원들? 아니면 선장!
 _shayla,dlg,ReplyList/22/Text,0,계속해.
@@ -9425,7 +9425,7 @@ _tynertalk1,dlg,ReplyList/35/Text,0,계속해.
 _tynertalk1,dlg,ReplyList/36/Text,0,계속해.
 _tynertalk1,dlg,ReplyList/37/Text,0,"잘 들어라, 여행에서 살아남으려면."
 _tynertalk1,dlg,ReplyList/38/Text,0,그녀의 말을 듣지 마. 괜찮을 거야.
-_tynertalk1,dlg,ReplyList/39/Text,0,애넥스를 그렇게 놀라게 할 필요는 없었잖아.
+_tynertalk1,dlg,ReplyList/39/Text,0,"애넥스, 그 사람들을 그렇게 겁줄 필요는 없었잖아."
 _tynertalk1,dlg,ReplyList/40/Text,0,계속해.
 _tynertalk1,dlg,ReplyList/41/Text,0,계속해.
 _tynertalk1,dlg,ReplyList/42/Text,0,계속해.
@@ -9520,7 +9520,7 @@ _unuwen,dlg,EntryList/53/Text,0,"<CUSTOM1004>그녀의 의지는 강하지만 �
 _unuwen,dlg,EntryList/54/Text,0,"""내가 너 희를 '일'이 아닌 다른 누구에게도 섬기지 아니하며 내가 너 희를 '주님'이라고 부르는 것은 아니거늘 오늘부터 너 희가 어리석음을 알게 될 것이니 이제 나를 어리석게 풀어 주라""."
 _unuwen,dlg,EntryList/55/Text,0,<CUSTOM1004>Unuwen은 움직이지 않았다. 그녀의 자세는 굳건하지만 눈은 두려움으로 넓혀져 있었다. 그녀의 눈이 깜빡이며 입술이 벌어지면서 익숙한 목소리가 터져 나왔다.
 _unuwen,dlg,EntryList/56/Text,0,"""<FirstName>! 당신 의 조직이 있어야 할 만큼 강하지 않아서 많은 시간이 없습니다. 여기 있는 우리 는 죽은 사람 들 땅 에 대한 당신 의 유대 를 강화 하기 위해 최선을 다했습니다""."
-_unuwen,dlg,EntryList/57/Text,0,"""그것은 경고도 없이, 처음엔 소리 소문 없이 공격해 와서는 많은 대원들을 앗아갔지. 죽음의 땅은 이 어둠에 의해 살해된 직공들로 가득해."""
+_unuwen,dlg,EntryList/57/Text,0,"""그것은 경고도 없이, 처음엔 소리 소문 없이 공격해 와서는 많은 대원들을 앗아갔지. 죽음의 땅은 이 어둠에 의해 살해된 위버들로 가득해."""
 _unuwen,dlg,EntryList/58/Text,0,"""이기에 맞서 싸운 사람들은 미르 숲에 진입하는 게이트가 있다고 믿기에는 충분한 이유가 있습니다."
 _unuwen,dlg,EntryList/59/Text,0,"""이미 언더다크 안에 있는 도시 스컬포트를 삼켰고, 이제 위쪽으로 이동하고 있습니다. 이 차원에서는 포털을 닫을 수 없습니다."""
 _unuwen,dlg,EntryList/60/Text,0,"""너는 미르 숲으로 가서 이 포털을 닫아야 한다. 왜냐하면 이 영역의 깊숙한 곳에는 우리가 갈 수 없는 곳이기 때문이다."""
@@ -9681,7 +9681,7 @@ _urdesc1,dlg,EntryList/2/Text,0,<CUSTOM1004> 그 너머에 무엇이 남아있�
 _urdesc1,dlg,EntryList/5/Text,0,<CUSTOM1004> 그 너머에 무엇이 남아있는지 말하기 어렵다.
 _urdesc1,dlg,EntryList/7/Text,0,"""빌어먹을, 저 소리는 대체 뭐야?"" <CUSTOM1004>팔리스가 지팡이를 빙글 돌리며 몸을 돌려 전투태세를 갖춘다."
 _urdesc1,dlg,EntryList/8/Text,0,<CUSTOM1004> 그 너머에 무엇이 남아있는지 말하기 어렵다.
-_urdesc1,dlg,EntryList/9/Text,0,"""이 거미줄은 아주 커다란 무언가가 친 거로군, 틀림없이 여왕이나 어미 거미일 거야,"" <CUSTOM1004>애닉스가 저 앞의 통로를 응시하며 덧신는다. 그녀는 잠시 멈춰 서서 천장에 매달려 있는 커다란 자루를 가리킨다."
+_urdesc1,dlg,EntryList/9/Text,0,"""이 거미줄은 아주 커다란 무언가가 친 거로군, 틀림없이 여왕이나 어미 거미일 거야,"" <CUSTOM1004>애넥스가 저 앞의 통로를 응시하며 덧붙인다. 그녀는 잠시 멈춰 서서 천장에 매달려 있는 커다란 자루를 가리킨다."
 _urdesc1,dlg,EntryList/10/Text,0,"""그들 중 몇 명이 들어올 예정인 것 같습니다. 이 곳을 탐험하려고 생각하시면, 준비하셔야 합니다. 그 웹은 숙주를 폭발시킬 것 같습니다."""
 _urdesc1,dlg,ReplyList/0/Text,0,계속해.
 _urdesc1,dlg,ReplyList/1/Text,0,계속해.
@@ -9916,7 +9916,7 @@ _volodesc1,dlg,ReplyList/14/Text,0,계속해.
 _volodesc1,dlg,ReplyList/15/Text,0,계속해.
 _volodesc1,dlg,ReplyList/16/Text,0,계속 가라.
 _volodesc1,dlg,ReplyList/17/Text,0,계속해.
-_volodesc1,dlg,ReplyList/18/Text,0,"너무 서두르지 마라, 팔리스."
+_volodesc1,dlg,ReplyList/18/Text,0,"팔리스, 아직 휘두르지 마."
 _volodesc1,dlg,ReplyList/19/Text,0,계속해.
 _volodesc1,dlg,ReplyList/20/Text,0,계속 가라.
 _volodesc1,dlg,ReplyList/21/Text,0,"그들은 반사일 뿐, 팔리스."
@@ -9984,7 +9984,7 @@ _volodesc1a,dlg,ReplyList/14/Text,0,계속해.
 _volodesc1a,dlg,ReplyList/15/Text,0,계속해.
 _volodesc1a,dlg,ReplyList/16/Text,0,계속 가라.
 _volodesc1a,dlg,ReplyList/17/Text,0,계속해.
-_volodesc1a,dlg,ReplyList/18/Text,0,"너무 서두르지 마라, 팔리스."
+_volodesc1a,dlg,ReplyList/18/Text,0,"팔리스, 아직 휘두르지 마."
 _volodesc1a,dlg,ReplyList/19/Text,0,계속해.
 _volodesc1a,dlg,ReplyList/20/Text,0,계속 가라.
 _volodesc1a,dlg,ReplyList/21/Text,0,"그들은 반사일 뿐, 팔리스."
@@ -10052,7 +10052,7 @@ _volodesc1b,dlg,ReplyList/14/Text,0,계속해.
 _volodesc1b,dlg,ReplyList/15/Text,0,계속해.
 _volodesc1b,dlg,ReplyList/16/Text,0,계속 가라.
 _volodesc1b,dlg,ReplyList/17/Text,0,계속해.
-_volodesc1b,dlg,ReplyList/18/Text,0,"너무 서두르지 마라, 팔리스."
+_volodesc1b,dlg,ReplyList/18/Text,0,"팔리스, 아직 휘두르지 마."
 _volodesc1b,dlg,ReplyList/19/Text,0,계속해.
 _volodesc1b,dlg,ReplyList/20/Text,0,계속 가라.
 _volodesc1b,dlg,ReplyList/21/Text,0,"그들은 반사일 뿐, 팔리스."
@@ -10476,7 +10476,7 @@ auntaries,dlg,EntryList/86/Text,0,"""너무 많은 분노. 만약 분노가 퍼�
 auntaries,dlg,EntryList/88/Text,0,"""아무도 없네. 이 곳은 1년째 빈 곳이고, 이전 주인도 오래전 없어졌어요. 마을 주민들은 그것을 경찰로 사용했고, 가끔은 유명 손님들이 숙소 대신 그곳에 머물렀습니다""."
 auntaries,dlg,EntryList/95/Text,0,"""바카다에게 들은 바로는 나도 동의합니다. 볼로탐프에서 벌어진 일들은 아우렌이 형성되기 시작한 사건들과 긴밀하게 엮여 있는 게 분명해요."""
 auntaries,dlg,EntryList/96/Text,0,"""우리들 중 많은 분들은 당신이 이렇게 멀리 왔다는 것을 기쁘게 생각합니다. 그리고 다른 사람들과 이야기할 때, 당신은 살아 있는 나라로 돌아왔다는 것을 알게 될 것입니다."""
-auntaries,dlg,EntryList/98/Text,0,"<CUSTOM1004>아리스의 목소리가 멀어지는 동안, 당신의 정신은 영혼의 우물에 도착한 영혼들이 변하게 되는 수색자에 대해 높이 솟은 탑에서 배웠던 가르침을 떠올린다."
+auntaries,dlg,EntryList/98/Text,0,"<CUSTOM1004>아리스의 목소리가 멀어지는 동안, 당신의 정신은 영혼의 우물에 도착한 영혼들이 변하게 되는 수색자에 대해 하이 타워에서 배웠던 가르침을 떠올린다."
 auntaries,dlg,EntryList/99/Text,0,"<CUSTOM1004> 당신의 연구에서, 당신은 Auren Society of Weavers 의 회원들이 죽은 자들의 땅 에서 가장 좋은 수색자 중 몇 명 이 되는 방법을 기억 합니다. 사회가 그 조직을 모은 조직은 방황하는 영들을 찾기 위해 완벽 합니다."
 auntaries,dlg,EntryList/100/Text,0,"""바카다와 나는 수색자들이 아니기 때문에, 우리가 그렇게 만났을 때는 놀라웠다. 특히 서로의 사연을 들어보았는데도 불구하고."""
 auntaries,dlg,EntryList/102/Text,0,당신의 시간은 바카다와 그렇게 오랫동안 대화한 후로 분명히 제한적일 것입니다. 제가 도와드릴 수 있는 것이 있으신가요?
@@ -11682,7 +11682,7 @@ fom8boy,dlg,EntryList/20/Text,0,"""우리 부모님은 오래 전에 떠났습�
 fom8boy,dlg,EntryList/27/Text,0,"""파파는 도움을 구하러 갔어, 우리는 지금 가서 도와줘야 한다,"" <CUSTOM1004>카트는 동생을 향해 돌아서며 말했다."
 fom8boy,dlg,EntryList/34/Text,0,"""여행 때문에 베이고 멍든 곳이 많았나 봐요. 아빠가 단장할 시간도 없었을 때 어땠는지 아시잖아요,"" <CUSTOM1004>카트가 골똘히 생각한다."
 fom8boy,dlg,EntryList/41/Text,0,"""<FirstName>은 웃기지 않은 타입이야,"" <CUSTOM1004>샤일라는 웃으며 말하고 나와 함께 잎들이 떨리게 떨린다."
-fom8boy,dlg,EntryList/43/Text,0,"""당신의 아버지와의 상황은 다소 당혹스러웠을지도 모르지만, 안심하십시오. <FirstName>님이나 저나 당신에게 해를 끼치지 않을 것입니다. 두 분과 우리가 지나쳐 갈 곳들을 잘 살피기 위해 제가 할 수 있는 모든 다를 다하겠습니다."""
+fom8boy,dlg,EntryList/43/Text,0,"""당신의 아버지와의 상황은 다소 당혹스러웠을지도 모르지만, 안심하십시오. <FirstName>님이나 저나 당신에게 해를 끼치지 않을 것입니다. 두 분과 우리가 지나쳐 갈 곳들을 잘 살피기 위해 제가 할 수 있는 모든 일을 다하겠습니다."""
 fom8boy,dlg,EntryList/44/Text,0,<CUSTOM1004>타이너는 당신이 길을 앞장서자 주의 깊게 지켜본다.
 fom8boy,dlg,EntryList/47/Text,0,"""여기서 많은 소음이 있어. 네가 무사히 돌아온 게 다행이야."" <CUSTOM1004>타이너는 여동생에게 미소를 짓는다."
 fom8boy,dlg,EntryList/48/Text,0,"""내가 말했어 <he/she>가 우리를 위해 해결해 줄 거야 아빠가 우리가 어떻게 안전해졌는지 알게 되면 인상 깊어질 거야!"""
@@ -12530,7 +12530,7 @@ rm_npc2,dlg,EntryList/39/Text,0,<CUSTOM1004> 그는 밝게 색칠된 다이너�
 rm_npc2,dlg,EntryList/40/Text,0,"""형편이 좋지 않아 보이는군. 안빈의 간이침대는 그리 비싸지 않으니 한두 디나르면 버틸 수 있을 거야."""
 rm_npc2,dlg,EntryList/41/Text,0,"""주머니가 비어있나?"""
 rm_npc2,dlg,EntryList/42/Text,0,<CUSTOM1004> 그는 밝게 색칠된 다이너스에 미소를 짓는다.
-rm_npc2,dlg,EntryList/43/Text,0,"""아무런 도움도 되지 않는 채 리드마이어에 갇혀 있다면 멀리 가지 못할 거야. 물론, 자신 있다면 스파이더 늪지대를 통해 가도 좋고."""
+rm_npc2,dlg,EntryList/43/Text,0,"""아무에게도 내놓을 게 없는 채 리드마이어에 갇혀 있다면 멀리 가지 못할 거야. 물론, 자신 있다면 거미 늪을 통해 가도 좋고."""
 rm_npc2,dlg,EntryList/44/Text,0,"""아마 그럴 거야, 다른 곳에 숨긴 것도 있을 거야?"""
 rm_npc2,dlg,EntryList/45/Text,0,<CUSTOM1004> 그는 밝게 색칠된 다이너스에 미소를 짓는다.
 rm_npc2,dlg,EntryList/46/Text,0,"""네, 그들이 당신을 다시 데려가지 않는게 좋네요. 자부심을 가지고 색을 입고 있고 잘 착용하는 색은 나쁘지 않습니다"". <CUSTOM1004> 그는 을 둘러싼 몇 개의 곤충을 찌르며"
@@ -13254,7 +13254,7 @@ spell_convo,dlg,ReplyList/5/Text,0,공포를 주는 마법을 사용하라.
 spell_convo,dlg,ReplyList/6/Text,0,서리 광선 마법을 부르라.
 spell_convo,dlg,ReplyList/7/Text,0,전기 충격 마법을 부여하라
 spell_convo,dlg,ReplyList/8/Text,0,산성 분사 마법을 부리라.
-ss_rnd_m1,dlg,EntryList/0/Text,0,<CUSTOM1004>트로글로다이트가 늪지대를 걸어가면서 앞쪽에서 물 튀기는 소리가 들려온다. 끔찍한 악취를 뿜어내는 몸 주위로 작은 벌레들이 홑니며 날아다닌다.
+ss_rnd_m1,dlg,EntryList/0/Text,0,<CUSTOM1004>트로글로다이트가 늪지대를 걸어가면서 앞쪽에서 물 튀기는 소리가 들려온다. 끔찍한 악취를 뿜어내는 몸 주위로 작은 벌레들이 쏜살같이 날아다닌다.
 ss_rnd_m1,dlg,EntryList/1/Text,0,"<CUSTOM1004>노란 눈이 당신을 지켜보며 당신을 향해 다가오고 있고, 인간형 뒤에서 작은 생물들이 눈을 맞추어 당신을 바라보며 앞으로 나서고 있습니다. 리더가 말합니다."
 ss_rnd_m1,dlg,EntryList/2/Text,0,"""오플랜더가 길을 잃었지, 그렇지?"""
 ss_rnd_m1,dlg,EntryList/9/Text,0,"""우린 길을 잃지 않았다, 동굴 거주자여,"" <CUSTOM1004>애넥스가 무리 너머를 향해 고개를 끄덕이며 덧붙인다. <CUSTOM1001>""저 너머가 우리가 가야 할 곳이다."""
@@ -14647,12 +14647,12 @@ area003,git,Placeable List/196/ItemList/1/LocalizedName,0,노란 액체 한 잔
 area003,git,Placeable List/196/ItemList/1/Description,0,노란색 액체를 조금 마셨다.
 area003,git,Placeable List/196/ItemList/1/DescIdentified,0,이 액체를 빠르게 마시면 상처가 치유되고 피가 멈출 수 있습니다.
 area003,git,Placeable List/196/ItemList/2/LocalizedName,0,조각 된 크로스보
-area003,git,Placeable List/196/ItemList/2/Description,0,"이 크로스보이는 표면에 새겨진 조각이 불에 타고 온갖 크기의 흠집들로 뒤덮인 채 오랜 세월을 견뎌왔다. 다행히도 아직 작동하며, 놀랍게도 꽤 강력하다.
+area003,git,Placeable List/196/ItemList/2/Description,0,"이 석궁은 표면에 새겨진 조각이 불에 타고 온갖 크기의 흠집들로 뒤덮인 채 오랜 세월을 견뎌왔다. 다행히도 아직 작동하며, 놀랍게도 꽤 강력하다.
 
-이 크로스보이는 서부 통로를 따라 미르 숲에서 발견되었다."
-area003,git,Placeable List/196/ItemList/2/DescIdentified,0,"이 크로스보이는 표면에 새겨진 조각이 불에 타고 온갖 크기의 흠집들로 뒤덮인 채 오랜 세월을 견뎌왔다. 다행히도 아직 작동하며, 놀랍게도 꽤 강력하다.
+이 석궁은 서부 통로를 따라 미르 숲에서 발견되었다."
+area003,git,Placeable List/196/ItemList/2/DescIdentified,0,"이 석궁은 표면에 새겨진 조각이 불에 타고 온갖 크기의 흠집들로 뒤덮인 채 오랜 세월을 견뎌왔다. 다행히도 아직 작동하며, 놀랍게도 꽤 강력하다.
 
-이 크로스보이는 서부 통로를 따라 미르 숲에서 발견되었다."
+이 석궁은 서부 통로를 따라 미르 숲에서 발견되었다."
 area003,git,Placeable List/196/ItemList/3/LocalizedName,0,수제 볼트
 area003,git,Placeable List/196/ItemList/3/Description,0,이 볼트는 각각 다르기 때문에 손으로 조각된 자연을 가지고 있습니다. 일부 끝은 다른 것보다 길고 FP 문자로 새겨져 있습니다. 이 볼트는 서부 통로를 따라 미르 숲에서 발견되었습니다.
 area003,git,Placeable List/196/ItemList/3/DescIdentified,0,이 볼트는 각각 다르기 때문에 손으로 조각된 자연을 가지고 있습니다. 일부 끝은 다른 것보다 길고 FP 문자로 새겨져 있습니다. 이 볼트는 서부 통로를 따라 미르 숲에서 발견되었습니다.
@@ -15613,7 +15613,7 @@ area011,git,Placeable List/82/ItemList/2/LocalizedName,0,어깨뼈
 area011,git,Placeable List/82/ItemList/2/Description,0,이쪽은 이상한데도 가벼운 어깨 뼈입니다.
 area011,git,Placeable List/82/ItemList/2/DescIdentified,0,"이 뼈를 두드리면 진동하며 자신을 소환한 이를 보호할 피조물을 불러낸다고 한다. 진동은 사방으로 퍼져 나가 지역 내의 특정 짐승을 찾아내어 그 원점으로 순간 이동시킨다.
 
-이 어깨뼈 마법봉은 미르 숲 깊은 곳의 발굴되지 않은 유적에서 발견되었다."
+이 어깨뼈 마법봉은 미르 숲 깊은 곳의 발굴된 유적에서 발견되었다."
 area011,git,Placeable List/82/ItemList/3/LocalizedName,0,빈 물약병
 area011,git,Placeable List/82/ItemList/3/Description,0,이 빈 물약 병은 실험실에서 제조한 물질을 담기에 완벽합니다.
 area011,git,Placeable List/82/ItemList/3/DescIdentified,0,이 빈 물약 병은 실험실에서 제조한 물질을 담기에 완벽합니다.
@@ -17436,17 +17436,17 @@ area019,git,Creature List/0/ItemList/0/DescIdentified,0,"해부학 지식:
 area019,git,Creature List/0/ItemList/1/LocalizedName,0,디스플레이서 비스트 가죽 조각
 area019,git,Creature List/0/ItemList/1/Description,0,"스파이더 스웜프의 트롤에게서 발견된 물건으로, 최근 사냥을 다녀온 것 같다.
 
-디스플레이서 비스트에게서 얻은 이 가죽은 변위 마법을 부여하려는 마법사에게 필수적인 재료입니다."
+디스플레이서 비스트에게서 얻은 이 가죽은 변위 마법을 부여하려는 위버에게 필수적인 재료입니다."
 area019,git,Creature List/0/ItemList/1/DescIdentified,0,"스파이더 스웜프의 트롤에게서 발견된 물건으로, 최근 사냥을 다녀온 것 같다.
 
-디스플레이서 비스트에게서 얻은 이 가죽은 변위 마법을 부여하려는 마법사에게 필수적인 재료입니다."
+디스플레이서 비스트에게서 얻은 이 가죽은 변위 마법을 부여하려는 위버에게 필수적인 재료입니다."
 area019,git,Creature List/0/ItemList/2/LocalizedName,0,디스플레이서 비스트 가죽 조각
 area019,git,Creature List/0/ItemList/2/Description,0,"스파이더 스웜프의 트롤에게서 발견된 물건으로, 최근 사냥을 다녀온 것 같다.
 
-디스플레이서 비스트에게서 얻은 이 가죽은 변위 마법을 부여하려는 마법사에게 필수적인 재료입니다."
+디스플레이서 비스트에게서 얻은 이 가죽은 변위 마법을 부여하려는 위버에게 필수적인 재료입니다."
 area019,git,Creature List/0/ItemList/2/DescIdentified,0,"스파이더 스웜프의 트롤에게서 발견된 물건으로, 최근 사냥을 다녀온 것 같다.
 
-디스플레이서 비스트에게서 얻은 이 가죽은 변위 마법을 부여하려는 마법사에게 필수적인 재료입니다."
+디스플레이서 비스트에게서 얻은 이 가죽은 변위 마법을 부여하려는 위버에게 필수적인 재료입니다."
 area019,git,Door List/0/LocName,0,SSEXIT
 area019,git,SoundList/4/LocName,0,비행16
 area019,git,SoundList/5/LocName,0,비행20
@@ -19605,8 +19605,8 @@ area029,git,StoreList/0/StoreList/1/ItemList/2/LocalizedName,0,곤봉
 area029,git,StoreList/0/StoreList/1/ItemList/2/Description,0,"""그건 잔인하지 않나요? 그 톱니들은 진짜 피로 염색되어 있습니다. 보그스 워트 근처에서 물 속에 떠 있는 것을 발견했습니다. 나는 그것이 선택의 Kob 또는 Gob 무기라고 생각합니다. 하지만 당신이 그것을 좋아하면 자유롭게 구입할 수 있습니다""."
 area029,git,StoreList/0/StoreList/1/ItemList/2/DescIdentified,0,"""그건 잔인하지 않나요? 그 톱니들은 진짜 피로 얼룩져 있어요. 보그스 워트 근처에서 물 속에 떠 있는 것을 발견했어요."
 area029,git,StoreList/0/StoreList/1/ItemList/3/LocalizedName,0,지팡이
-area029,git,StoreList/0/StoreList/1/ItemList/3/Description,0,"""이것에 대해 별것은 없습니다. 버들 껍질로 직접 깎아 만든 거지요. 길이가 길어서 아주 유용합니다. 앞의 땅을 찔러보며 거사나 함정이 아닌지 확인할 수 있거든요."""
-area029,git,StoreList/0/StoreList/1/ItemList/3/DescIdentified,0,"""이것에 대해 별것은 없습니다. 버들 껍질로 직접 깎아 만든 거지요. 길이가 길어서 아주 유용합니다. 앞의 땅을 찔러보며 거사나 함정이 아닌지 확인할 수 있거든요."""
+area029,git,StoreList/0/StoreList/1/ItemList/3/Description,0,"""이것에 대해 별것은 없습니다. 버들 껍질로 직접 깎아 만든 거지요. 길이가 길어서 아주 유용합니다. 앞의 땅을 찔러보며 유사나 함정이 아닌지 확인할 수 있거든요."""
+area029,git,StoreList/0/StoreList/1/ItemList/3/DescIdentified,0,"""이것에 대해 별것은 없습니다. 버들 껍질로 직접 깎아 만든 거지요. 길이가 길어서 아주 유용합니다. 앞의 땅을 찔러보며 유사나 함정이 아닌지 확인할 수 있거든요."""
 area029,git,StoreList/0/StoreList/1/ItemList/4/Description,0,"""이 곳 에 있는 야생 식물 을 제거 하기 위해 훌륭 합니다. 특히 이 곳 에 있는 곳 에 있어. 하지만 올바른 손 에 있는 것 은 조심 할 수 있는 무기 입니다. 손 에서도 따뜻 하고 잘 잡을 수 있습니다""."
 area029,git,StoreList/0/StoreList/1/ItemList/4/DescIdentified,0,"""이 곳 에 있는 야생 식물 을 제거 하기 위해 훌륭 합니다. 특히 이 곳 에 있는 곳 에 있어. 하지만 올바른 손 에 있는 것 은 조심 할 수 있는 무기 입니다. 손 에서도 따뜻 하고 잘 잡을 수 있습니다""."
 area029,git,StoreList/0/StoreList/1/ItemList/5/Description,0,"""무엇을 흔들고 밀어내는 데 좋은 무기. 두 끝 모두 날카로운데, 전문가가 돌리면 이 창은 심각한 피해를 줄 수 있다""."
@@ -19997,8 +19997,8 @@ area030,git,StoreList/3/StoreList/4/ItemList/8/LocalizedName,0,알로 뿌리
 area030,git,StoreList/3/StoreList/4/ItemList/8/Description,0,뿌리 내부의 부드러운 치유 젤은 단단한 외부 껍질로 보호되어 있습니다.
 area030,git,StoreList/3/StoreList/4/ItemList/8/DescIdentified,0,뿌리 내부의 부드러운 치유 젤은 단단한 외부 껍질로 보호되어 있습니다.
 area030,git,StoreList/3/StoreList/4/ItemList/9/LocalizedName,0,장미꽃잎
-area030,git,StoreList/3/StoreList/4/ItemList/9/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area030,git,StoreList/3/StoreList/4/ItemList/9/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area030,git,StoreList/3/StoreList/4/ItemList/9/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area030,git,StoreList/3/StoreList/4/ItemList/9/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area030,git,StoreList/3/StoreList/4/ItemList/10/LocalizedName,0,베리우드 베리
 area030,git,StoreList/3/StoreList/4/ItemList/10/Description,0,"이 작은 열매 는 가을 일정경기 근처 에 미르 숲 에서 자라는 것으로 알려져 있으며, 식물성 효능 을 제공 합니다. 이 열매 를 섭취 하면 위 안 에 가벼운 찌꺼기 가 발생 하고, 그 다음 에는 강도가 증가 합니다."
 area030,git,StoreList/3/StoreList/4/ItemList/10/DescIdentified,0,"이 작은 열매 는 가을 일정경기 근처 에 미르 숲 에서 자라는 것으로 알려져 있으며, 식물성 효능 을 제공 합니다. 이 열매 를 섭취 하면 위 안 에 가벼운 찌꺼기 가 발생 하고, 그 다음 에는 강도가 증가 합니다."
@@ -25536,10 +25536,10 @@ area067,git,Placeable List/115/ItemList/0/DescIdentified,0,"머드베리 저택�
 
 누군가 부업으로 술을 조금 빚고 있었던 모양이다."
 area067,git,Placeable List/115/ItemList/1/LocalizedName,0,독 중화를 조제한 물약
-area067,git,Placeable List/115/ItemList/1/Description,0,"머드베리 맨션에서 발견한 자제 중화 포션이다.
+area067,git,Placeable List/115/ItemList/1/Description,0,"머드베리 맨션에서 발견한 직접 빚은 독 중화 물약이다.
 
 누군가 몰래 무언가를 빚어내고 있었던 모양이다."
-area067,git,Placeable List/115/ItemList/1/DescIdentified,0,"머드베리 맨션에서 발견한 자제 중화 포션이다.
+area067,git,Placeable List/115/ItemList/1/DescIdentified,0,"머드베리 맨션에서 발견한 직접 빚은 독 중화 물약이다.
 
 누군가 몰래 무언가를 빚어내고 있었던 모양이다."
 area067,git,Placeable List/116/LocName,0,그려진 초상화
@@ -26311,8 +26311,8 @@ area080,git,Placeable List/50/ItemList/5/LocalizedName,0,마드라이크 뿌리
 area080,git,Placeable List/50/ItemList/5/Description,0,만드레이크 뿌리는 이 세상에서 가장 썩어 문드러진 늪지대 일부에서 자라난다. 이 뿌리의 성분은 다른 시약들과 제대로 달여졌을 때 독을 중화하는 데 도움을 준다.
 area080,git,Placeable List/50/ItemList/5/DescIdentified,0,만드레이크 뿌리는 이 세상에서 가장 썩어 문드러진 늪지대 일부에서 자라난다. 이 뿌리의 성분은 다른 시약들과 제대로 달여졌을 때 독을 중화하는 데 도움을 준다.
 area080,git,Placeable List/50/ItemList/6/LocalizedName,0,장미꽃잎
-area080,git,Placeable List/50/ItemList/6/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area080,git,Placeable List/50/ItemList/6/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area080,git,Placeable List/50/ItemList/6/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area080,git,Placeable List/50/ItemList/6/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area080,git,Placeable List/54/LocName,0,부패하는 나무궤짝
 area080,git,Placeable List/54/Description,0,이 나무 상자는 상태가 그리 좋지 않다. 공기 중의 습기 때문에 나무가 썩고 뒤틀리기 시작했다.
 area080,git,Placeable List/57/LocName,0,책상 서랍
@@ -28762,7 +28762,7 @@ module,jrl,Categories/1/EntryList/4/Text,0,"위치: 미르 STATUS의 숲: 업데
 module,jrl,Categories/1/EntryList/5/Text,0,"위치: 미르의 숲
 상태: 갱신됨, 미완료
 
-아즈울다스와 그들이 지배하는 어둠에 맞서 싸우는 이들에게 소식을 빠르게 퍼뜨려 줄 바카다에게 꽤 많은 정보를 모아 공유했다.
+꽤 많은 정보를 모아 바카다에게 전했다. 바카다는 죽은 자들의 땅에서 아즈울다스와 그들이 지배하는 어둠에 맞서 싸우는 이들에게 이 소식을 빠르게 퍼뜨릴 것이다.
 
 바카다는 차원문을 닫아야 한다고 내게 말했다."
 module,jrl,Categories/1/EntryList/6/Text,0,"위치: 미르의 숲: 업데이트, 불완전한 Volothamp의 죽은 사람들을 부활시키고 바카다의 정신을 접한 후, 바카다가 죽은 땅에서 일하는 고등 협의회와 다른 엮어꾼들이 어둠을 파괴하는 것에 대한 답을 찾을 수 없다는 것을 알게되었습니다. 또한 내 자신의 엮기는 고등 협의회가 보호했으며 죽은 땅에서의 엮기를 찾는 것이 매우 어려울 것이라고 알려졌습니다. 적어도 지금은 나를 보고 싶어하는 사람들을 멀리 두는 것이 매우 어려울 것입니다. 포털사이트에 대해서는 바카다가 반드시 닫아야 한다고 말했다. 마지막으로, 나는 탐사를 계속하고 떠있는 엮어꾼의 정체성을 알아보고 발견한 것을 바카다에게 보고해야하며, 포털사이트의 가능한 위치를 찾을 수 있습니다."
@@ -28788,7 +28788,7 @@ module,jrl,Categories/3/EntryList/0/Text,0,"장소: 미르의 숲
 
 블랙 폰드에 마지막 조개를 놓자 마법의 실이 소멸했고, 감옥에 갇혀 있던 기체 형태의 존재가 풀려났다.
 
-바람에 날려 사라지기 전에 그 존재가 남긴 말은 ""지지지르 발룸""이 전부였다.
+바람에 날려 사라지기 전에 그 존재가 남긴 말은 ""지즈지르 발룸""이 전부였다.
 
 그가 한 말이 무슨 뜻인지 몇 시간 정도 시간을 들여 알아보는 것이 좋겠다. 새로 생긴 내 도서관이 조사를 시작하기에 알맞은 장소일 것이다."
 module,jrl,Categories/3/EntryList/1/Text,0,"위치: 미르의 숲
@@ -28899,7 +28899,7 @@ module,jrl,Categories/14/Name,0,미르 숲: 유적 탐사
 module,jrl,Categories/14/EntryList/0/Text,0,"위치: 미르 숲
 상태: 미완료
 
-미르 숲을 탐험하다 보면 많은 땅이 불탄 폐가 하나를 마주치게 된다. 가까운 곳에 인간 남자의 시체가 불에 탄 채 짚더미 속에 숨겨져 있었다.
+미르 숲을 탐험하다 주변이 넓게 불탄 폐가를 발견했다. 가까운 곳에 인간 남자의 시체가 불에 탄 채 짚더미 속에 숨겨져 있었다.
 
 추적자 물약을 양조하면 여기서 무슨 일이 일어났는지 알 수 있을 것이다."
 module,jrl,Categories/14/EntryList/1/Text,0,"위치: 미르 STATUS 의 숲: 완성: 트레이서 술 을 마친 후, 난 폐허 에서 벌어진 사건 들 을 보았고, 잔디 에 누워 있는 인간 남성 의 죽음 을 일으킨 사건 들 을 보았다. 이 남자 는 에프레텀 소모너스 소사이어티 의 일원 인 2 명 의 떠다니는 엮어꾼 들 으로 둘러싸여 있었다. 그 는 그 들 에게 잘 싸웠으며, 그 들 은 한때 같은 사회 의 형제 였다고 외쳤다. 떠다니는 엮어꾼 들 은 결코 에프레텀 소모너스 소모너스 소사이어티 의 일원 이 아니라 아즈울드아트 라는 사회 의 일원 이었다고 맹세 하였다."
@@ -29018,7 +29018,7 @@ module,jrl,Categories/22/Name,0,지식: 언더다크의 안식처
 module,jrl,Categories/22/EntryList/0/Text,0,"위치: 잊혀진 동굴 상태: 완전 미르 숲 내의 잊혀진 동굴을 탐구하던 중, 나는 죽은 동굴의 시체를 발견했다. 그의 시체에 메시지가 있었다. 베엔레 가문의 모터 모인 트리엘 베엔레가 멘조베란잔에서 보낸 메시지는 언더더크의 다른 동굴 집과 도시들에게 경고였습니다. 복제 저널 도적이 제공되었으며 카라반 러닝에서 베젤라를 살해한 존재인 암흑처럼 들리는 것에 대해 이야기했습니다."
 module,jrl,Categories/23/Name,0,지식: 동물 성장
 module,jrl,Categories/23/EntryList/0/Text,0,"위치: 스파이더 매운드 상태: 완전 하지 않은 상태 에서 나는 두 개의 매우 큰 개구리 들 을 만나게 되었는데, 그 개구리 들 은 기대 를 훨씬 뛰어넘어 성장 하였다. 그 개구리 들 은 따뜻 한 육신 과 피 에 굶주려서 성장 하였다."
-module,jrl,Categories/23/EntryList/1/Text,0,"위치: 볼로템프
+module,jrl,Categories/23/EntryList/1/Text,0,"위치: 볼로탬프
 상태: 미완료
 
 나는 예상했던 것보다 훨씬 더 자란 수많은 딱정벌레들과 마주쳤다. 그들은 따뜻한 살과 피에 주린 상태였으며, 내가 하이 타워에 있을 때 연구했던 어떤 딱정벌레와도 달랐다.
@@ -29052,7 +29052,7 @@ module,jrl,Categories/27/EntryList/2/Text,0,"위치: 상태 탐구: 불완전한
 module,jrl,Categories/27/EntryList/3/Text,0,"장소: 고대 신전
 상태: 미완료
 
-아넥스는 전투 중에 쓰러졌지만 그녀의 영혼은 여전히 남아있고, 나는 숲 속의 고대 신전 안을 방영하는 그녀를 발견했다.
+애넥스는 전투 중에 쓰러졌지만 그녀의 영혼은 여전히 남아있고, 나는 숲 속의 고대 신전 안을 배회하는 그녀를 발견했다.
 
 그녀의 목소리가 무덤 너머에서 나를 부르고 있다."
 module,jrl,Categories/27/EntryList/4/Text,0,장소: 고대 사원 상태: 불완전한 팔리스 굿마네가 전투에서 쓰러졌지만 그의 정신은 여전히 남아 있습니다. 그리고 나는 그것을 숲 속의 고대 사원에 방황하는 것을 발견했습니다. 그의 목소리는 무덤 너머에서 나에게 부르고 있습니다.
@@ -29090,9 +29090,9 @@ module,jrl,Categories/30/EntryList/0/Text,0,"위치: 알려지지 않은 상태:
 module,jrl,Categories/30/EntryList/1/Text,0,"위치: 탐색 중
 상태: 완료
 
-최종적인 섬광과 함께, 최고 의회 멤버들이 내 결속 주위에 엮어두었던 보호 장벽이 아즈울다스의 오염된 마력에 의해 소모되었습니다.
+최종적인 섬광과 함께, 최고 의회 멤버들이 내 결속 주위에 엮어두었던 보호 장벽이 아즈울다스의 오염된 위브에 의해 소모되었습니다.
 
-내 마력은 더 이상 보호받지 못합니다."
+내 위브는 더 이상 보호받지 못합니다."
 module,jrl,Categories/30/EntryList/2/Text,0,"위치: 버려진 탑 상태: 불완전한 것 같습니다. 제 연구소 조교가 엮은 띠는 어떤 식으로든 아즈울다스 협회의 회원들이 발견한 것 같습니다. 그러한 띠를 조작함으로써 제 연구소 조교와의 연결이 끊어졌고, 제 자신의 정신이 다른 곳으로 끌려갔다. 도착하자 제 정신은 아즈울다스 협회의 네 명의 회원들이 서있는 한 원의 중심에 나타났습니다. 움직일 수도 있고 말할 수도 없었기 때문에, 제 자신의 마법 띠 중 하나에 노출되었습니다. 제 정신을 보호하기 위해 협의회가 만든 띠는 버블처럼 저를 둘러싸고 있습니다. 아즈울다스가 엮은 이 띠는 바로 이 띠입니다. 아즈울다스 협회에 대해 이야기 할 때, 그리고 보호는 내가 더 이상 훼손되지 않을 것입니다. 아즈울다스 협회에 의해 제공된 보호는 아무것도 더 이상 훼손되지 않을 것입니다. 우리가 할 수 있는 모든 것은 우리가 할 수 있고, 내가 할 수 있는 모든 것을 할 수 있습니다."
 module,jrl,Categories/30/EntryList/3/Text,0,"위치: 데드우드
 상태: 미완료
@@ -29190,7 +29190,7 @@ module,jrl,Categories/38/EntryList/8/Text,0,"장소: 미스 운호이르
 
 엘브윈의 집에서 모든 사람들을 만났고, 나무 파이프를 연주하는 법을 배울 수 있는 새로운 악보도 얻었다. 이걸 스스로 익혀야 한다.
 
-아멜루릴은 밤이 깊고 달이 밝으며 안개가 자욱하게 낀 산길에서 바람이 울부짖을 때 이 곡을 연주해 달라고 부탁했다."
+아멜루릴은 밤이 깊고 보름달이 뜨고 안개가 자욱하게 낀 산길에서 바람이 울부짖을 때 이 곡을 연주해 달라고 부탁했다."
 module,jrl,Categories/38/EntryList/9/Text,0,"위치: 미스 언노히르  
 상태: 미완성
 
@@ -29273,10 +29273,10 @@ module,jrl,Categories/44/EntryList/3/Text,0,"로케이션: 보그'스 워트 상
 module,jrl,Categories/44/EntryList/4/Text,0,로케이션: 보그의 워트 상태: 불완전한 콜리르와의 전투의 혼란 중에 브리의 형제인 팔테인은 스파이더 매운드로 떠났다. 브리가 노예들을 해방시킨 것에 대해 나에게 감사를 표했다. 그러나 그녀의 형제가 옆에 있지 않은 상태에서 그녀는 약간 잃어버린 것처럼 보인다. 나는 그녀에게 관심이 없다고 말했지만 샤일라가 나서 일을 받아들였다.
 module,jrl,Categories/45/Name,0,스파이더 습지: 리들워스 추적
 module,jrl,Categories/45/EntryList/0/Text,0,위치: 리드마이어 상태: 불완전하다 리드마이어 배를 통해 플래너 주머니에 들어갔을 때 리드마이어에서 실버마운의 엘프 라로와이드 티르'엔홀렌을 만났습니다. 이 엘프가 플래너 주머니를 만든 리드리워트 우르미를 찾아왔다. 나는 그녀와 티르시올 가문이 리드리워트 우르미를 찾는데 도움을 주겠다고 제안했습니다. 또는 적어도 그가 어떻게 된 것인지 알아내려고 했습니다. 그녀는 리드마이어에서 만든 마지막 포털사이트는 리드리워트에서 플래너 주머니에 도달하기 위해 사용한 바로 포털 사이트라고 믿습니다. 리드마이어 집을 부르는 사람들은 나에게 계속할 수 있는 것이 있을 것이라고 확신합니다.
-module,jrl,Categories/45/EntryList/1/Text,0,"지역: 스파이더 스위프트
+module,jrl,Categories/45/EntryList/1/Text,0,"지역: 거미 늪
 상태: 미완료
 
-스파이더 스위프트를 탐험하다가 우연히 리들워스 움의 일지를 발견했다. 라로와드 티렌톨렌을 위해 리들워스를 찾는 데 도움이 될 만한 정보가 그 안에 들어 있기를 바란다."
+거미 늪을 탐험하다가 우연히 리들워스 움의 일지를 발견했다. 라로와드 티렌톨렌을 위해 리들워스를 찾는 데 도움이 될 만한 정보가 그 안에 들어 있기를 바란다."
 module,jrl,Categories/45/EntryList/2/Text,0,"위치: 실험실 상태: 실버마운의 Rarowade Tir'entholen이 Riddleworth Urm를 찾을 것을 요청했고, 나는 그녀에게 제 서비스를 제공했다. 스파이더 매운드를 탐구하는 동안 나는 우연히 Riddleworth Urm's Journal에 도착했다. 그리고 지금은 나는 그것을 읽을 시간을 가져왔기 때문에, 나는 약간의 도움이 될 수 있는 몇 가지 정보를 발견했다. 나는 Riddleworth Urm's Journal의 페이지를 표시하는 시간을 가져왔다."
 module,jrl,Categories/45/EntryList/3/Text,0,"위치: Reedmire STATUS: 불완전 한 나는 Reedmire를 자주 방문 하는 몇 명과 이야기 하기 위해 시간을 가져 왔고 Riddleworth Urm 자신의 배에 도착 한 것을 알게 되었습니다. 그는 Almraiven에서 항해. 그는 여행 돌에 대한 환상을 가지고 있었다, 그는 그것을 조사하는 것을 보았다 하지만 아무도 실제로 장치를 사용했는지 아닌지 모른다."
 module,jrl,Categories/45/EntryList/4/Text,0,"위치: 신화 불완전 상태: Riddleworth Urm의 저널에서 발견된 지침을 따르지 않은 상태이며, 그것은 나를 미르 숲의 깊숙한 곳에 데려갔고, 그보다 더 가까운 마싱 마운틴에 가깝게 만들었습니다. 공기는 추워지고 마법이 거의 쓸모없습니다. Riddleworth Urm가 실제로 곤경에 처해 있다면, 그것은 생각보다 더 나쁜 것일 수도 있습니다. 마법이 있는 그는 여기서 위험에 처한 유일한 사람이 아닙니다."
@@ -29303,7 +29303,7 @@ module,jrl,Categories/46/EntryList/1/Text,0,"위치: 스파이더 매운트 상�
 module,jrl,Categories/46/EntryList/2/Text,0,"장소: 거미 늪
 상태: 완료
 
-야영지가 이제 전멸했기 때문에 트로글로다이트에게 머리를 돌려주지 못할 것 같다. 도움을 주려 했으나 그들이 나를 공격해 와서 자위할 수밖에 없었다."
+야영지가 이제 전멸했기 때문에 트로글로다이트에게 머리를 돌려주지 못할 것 같다. 도움을 주려 했으나 그들이 나를 공격해 와서 몸을 지키기 위해 맞설 수밖에 없었다."
 module,jrl,Categories/46/EntryList/3/Text,0,"위치: 보그의 보트 상태: 불완전한 콜리르 루엄스택은 저를 그의 배에 초대하고, 제가 그의 손님이 될 것이라고 확신하고, 배에 있을 때 아무런 해를 끼치지 않을 것이라고 확신합니다. 트로글로다이트에 대한 보너스를 수집하는 것은 더욱 어려워질 것입니다. 특히 이 모든 덩어리들이 주변에 있습니다."
 module,jrl,Categories/46/EntryList/4/Text,0,"위치: 보그 워트
 상태: 거의 완료
@@ -29329,7 +29329,7 @@ module,jrl,Categories/48/EntryList/0/Text,0,위치: 리드마이어 상태: 미�
 module,jrl,Categories/48/EntryList/1/Text,0,"위치: 리드마이어
 상태: 미완료
 
-리드마이어의 '보그스 워트'에서 바텐더와 이야기를 나누었는데, 스파이더 스위프 경계에 마을 사람들이 미르 숲으로 갈 때 타는 작은 배들이 보통 놓여 있다고 했다.
+리드마이어의 '보그스 워트'에서 바텐더와 이야기를 나누었는데, 거미 늪 경계에 마을 사람들이 미르 숲으로 갈 때 타는 작은 배들이 보통 놓여 있다고 했다.
 
 그런 배를 찾으면 숲에 들어가 조사를 시작할 수 있을 것이다."
 module,jrl,Categories/48/EntryList/2/Text,0,"위치: 리드마이어
@@ -29392,7 +29392,7 @@ module,jrl,Categories/52/EntryList/3/Text,0,"위치: 지하 유적 상태: 완�
 module,jrl,Categories/52/EntryList/4/Text,0,"위치: 지하 폐허
 상태: 거의 완료
 
-나는 헤그라가 붙잡힌 본질, 즉 그녀가 내게 말했던 바로 그 본질을 수집했다. 이것은 분명 조에티아가 그녀의 고향을 공격했을 때 빼앗긴 것이 분명하다."
+하그라가 내게 이야기했던 그 정수, 바로 그녀에게서 빼앗겨 갇혀 있던 정수를 주운 것 같다. 조에티아가 그녀의 집을 습격했을 때 빼앗은 것이 틀림없다."
 module,jrl,Categories/52/EntryList/5/Text,0,"위치: 데드우드
 상태: 완료
 
@@ -29543,7 +29543,7 @@ module,jrl,Categories/64/EntryList/4/Text,0,"장소: 연구실
 
 조교에게 뼈를 감정해 달라고 부탁했으니, 이제 돌아가서 바카다와 대화해야 한다."
 module,jrl,Categories/64/EntryList/5/Text,0,위치: Volothamp STATUS: 완전 실험실 보조가 뼈를 만지고 그 뼈를 바카다로 돌려보냈습니다.
-module,jrl,Categories/64/EntryList/6/Text,0,"위치: 볼로템프
+module,jrl,Categories/64/EntryList/6/Text,0,"위치: 볼로탬프
 상태: 미완료
 
 바카다와 대화하여 장벽을 묶은 주박이 실제로 숲에서 살해당한 두 아이의 정기로 만들어졌다는 것을 알게 된 후, 나는 조교에게 그들의 뼈를 만져보도록 지시받았다.
@@ -29912,7 +29912,7 @@ kamikazekobold,utc,Description,0,"코볼트는 작은 인간형으로, 큰 숫�
 king_kid1,utc,FirstName,0,인간 소년
 king_kid1,utc,Description,0,"이 어린 소년 은 어린 소녀 와 타그 게임 을 하면서 당신 에 대한 관심 을 거의 보이지 않습니다. 시선을 만 때, 그 는 긴 발자국 을 얼굴 에서 닦아야 합니다. 목조 항구 를 돌아다니면서 그 의 코 는 때때로 흔들립니다."
 king_kid2,utc,FirstName,0,인간 소녀
-king_kid2,utc,Description,0,"이 어린 소녀의 웃음소리는 저 아래의 물줄기 소리를 뚫고 울려 퍼진다. 멀지 않은 곳에서 소년과 술래잡기를 하는 중이다. 문득 그녀가 당신을 지켜보고 있다는 것을 눈치채고는, 혀를 쏙 내밀고는 이내 다시 쌩하니 달아난다."
+king_kid2,utc,Description,0,"이 어린 소녀의 웃음소리는 저 아래의 물줄기 소리를 뚫고 울려 퍼진다. 멀지 않은 곳에서 소년과 술래잡기를 하는 중이다. 문득 당신이 자기를 지켜보는 것을 알아채면, 혀를 쏙 내밀고는 이내 다시 쌩하니 달아난다."
 kitchen_zombie,utc,FirstName,0,그림자 추적자
 kitchen_zombie,utc,Description,0,길고 검은 팔과 웃는 피부 모양의 얼굴이 먼 그림자 속에서 움직이고 있습니다. 화려한 눈은 천천히 앞으로 나아가는 모든 움직임을 지켜보고 있습니다.
 lib_dukebook,utc,FirstName,0,공작과 저는
@@ -30456,22 +30456,22 @@ bonessling,uti,DescIdentified,0,아나토미 지식: 이 뼈 가운데에서 방
 bonessolid,uti,LocalizedName,0,부호의 뼈
 bonessolid,uti,Description,0,"해부학 지식:
 
-아넥스의 뼈는 거대한 나무 줄기처럼 두껍고 튼튼합니다. 이 단단한 뼈는 부서지기 전까지 엄청난 충격을 견뎌낼 수 있습니다.
+애넥스의 뼈는 거대한 나무 줄기처럼 두껍고 튼튼합니다. 이 단단한 뼈는 부서지기 전까지 엄청난 충격을 견뎌낼 수 있습니다.
 
 결속:
 
-아넥스의 뼈는 그녀의 두개골에 결속되어 있습니다.
+애넥스의 뼈는 그녀의 두개골에 결속되어 있습니다.
 
 효과:
 
 체질 증가."
 bonessolid,uti,DescIdentified,0,"해부학 지식:
 
-아넥스의 뼈는 거대한 나무 줄기처럼 두껍고 튼튼합니다. 이 단단한 뼈는 부서지기 전까지 엄청난 충격을 견뎌낼 수 있습니다.
+애넥스의 뼈는 거대한 나무 줄기처럼 두껍고 튼튼합니다. 이 단단한 뼈는 부서지기 전까지 엄청난 충격을 견뎌낼 수 있습니다.
 
 결속:
 
-아넥스의 뼈는 그녀의 두개골에 결속되어 있습니다.
+애넥스의 뼈는 그녀의 두개골에 결속되어 있습니다.
 
 효과:
 
@@ -30483,7 +30483,7 @@ boneswarded,uti,LocalizedName,0,보호된 뼈
 boneswarded,uti,DescIdentified,0,"죽은 자의 육체를 해코지로부터 보호하기 위해 고안된 오래된 이교도 의식입니다. 보호막이 고대 드루이드의 잔인한 농담에 불과하다고 생각할지도 모릅니다. 뼈가 다시 살아나는 것을 막아주기는커녕, 오히려 보호막 덕분에 언데드가 더 강해지기 때문입니다.
 
 효과:
-방어도(방어도) +4 (굴절 수정치)
+방어도 +4 (굴절 수정치)
 
 참고: 방어도 굴절 수정치는 중첩되지 않습니다. 보호받는 뼈(Warded Bones) 두 세트를 사용하여 하급 하인을 만들 경우, 방어도 보너스는 한 번만 적용됩니다."
 book006,uti,LocalizedName,0,"생명, 죽음과 결속"
@@ -31505,10 +31505,10 @@ robealmraiven004,uti,Description,0,"이 옷은 마니가 만든 손으로 세운
 robealmraiven004,uti,DescIdentified,0,"이 옷은 마니가 만든 손으로 세운 매우 비싼 옷입니다. 이 재료는 부드럽고 가볍고 바람이 통과할 수 있도록 해, 뜨거운 오후에 착용자를 차갑게 유지합니다."
 rodofdispelling,uti,LocalizedName,0,추방 의 막대
 rodofdispelling,uti,Description,0,이 막대기는 팔을 타고 차가운 오한이 올라오게 만듭니다.
-rodofdispelling,uti,DescIdentified,0,부정 에너지 원심분리기로 만들어졌다. 해제의 지팡이가 가진 힘은 마법 에너지를 감쇠시켜 마법을 무효화하는 수준에 이르게 한다. 이 지팡이들은 강력한 마법을 막지는 못하지만 대부분의 캔트립과 하급 마법을 제거해 줄 것이다. 해제의 지팡이는 마법 주문 시전의 효과를 제거하는 데 도움을 줄 것이다.
+rodofdispelling,uti,DescIdentified,0,부정 에너지 원심분리기로 만들어졌다. 해제의 막대가 가진 힘은 마법 에너지를 감쇠시켜 마법을 무효화하는 수준에 이르게 한다. 이 막대들은 강력한 마법을 막지는 못하지만 대부분의 캔트립과 하급 마법을 제거해 줄 것이다. 해제의 막대는 마법 주문 시전의 효과를 제거하는 데 도움을 줄 것이다.
 rosepetals,uti,LocalizedName,0,장미꽃잎
-rosepetals,uti,Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-rosepetals,uti,DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+rosepetals,uti,Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+rosepetals,uti,DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 rotgrass_seed,uti,LocalizedName,0,썩은 곡식씨앗
 rotgrass_seed,uti,Description,0,"이 작은 씨앗은 약초로 쓰이는 야생 식물 썩은풀을 통해 거미 늪에서 나온다. 코볼드와 트로글로다이트 부족은 빨리 먹는 방식 때문에 이것을 ""팝""이라고 부른다."
 rotgrass_seed,uti,DescIdentified,0,"이 작은 씨앗은 약초로 쓰이는 야생 식물 썩은풀을 통해 거미 늪에서 나온다. 코볼드와 트로글로다이트 부족은 빨리 먹는 방식 때문에 이것을 ""팝""이라고 부른다."
@@ -31560,7 +31560,7 @@ shoulder_bone,uti,LocalizedName,0,어깨뼈
 shoulder_bone,uti,Description,0,이쪽은 이상한데도 가벼운 어깨 뼈입니다.
 shoulder_bone,uti,DescIdentified,0,"이 뼈를 두드리면 진동하며 자신을 소환한 이를 보호할 피조물을 불러낸다고 한다. 진동은 사방으로 퍼져 나가 지역 내의 특정 짐승을 찾아내어 그 원점으로 순간 이동시킨다.
 
-이 어깨뼈 마법봉은 미르 숲 깊은 곳의 발굴되지 않은 유적에서 발견되었다."
+이 어깨뼈 마법봉은 미르 숲 깊은 곳의 발굴된 유적에서 발견되었다."
 shutup,uti,LocalizedName,0,닥쳐
 shutup,uti,Description,0,두 단어로 이 물건이 장식됩니다.
 shutup,uti,DescIdentified,0,이 물건의 효과가 발동되면 영향을 받는 지역 내 모든 생물은 소리내어 마법을 사용하는 것을 멈추게 될 것입니다.
@@ -32024,8 +32024,8 @@ unuwenarmor,uti,LocalizedName,0,우누웬의 갑옷
 unuwenarmor,uti,Description,0,"이 갑옷은 유누벤, 당신의 소환된 개인 비서로부터 옵니다. 이 갑옷은 당신에게 도움이 되지 않습니다. 왜냐하면 그것은 유누벤이 살아있는 땅을 떠날 때 입었던 것의 투영일 뿐이기 때문입니다."
 unuwenarmor,uti,DescIdentified,0,"이 갑옷은 유누벤, 당신의 소환된 개인 비서로부터 옵니다. 이 갑옷은 당신에게 도움이 되지 않습니다. 왜냐하면 그것은 유누벤이 살아있는 땅을 떠날 때 입었던 것의 투영일 뿐이기 때문입니다."
 unuwenspear,uti,LocalizedName,0,유우엔의 창
-unuwenspear,uti,Description,0,이것은 우누웬이 생사의 땅을 떠날 때 가지고 있던 창이다. 이것은 진짜 창의 투영일 뿐이므로 당신은 이 창을 사용할 수 없다.
-unuwenspear,uti,DescIdentified,0,이것은 우누웬이 생사의 땅을 떠날 때 가지고 있던 창이다. 이것은 진짜 창의 투영일 뿐이므로 당신은 이 창을 사용할 수 없다.
+unuwenspear,uti,Description,0,이것은 우누웬이 산 자들의 땅을 떠날 때 가지고 있던 창이다. 이것은 진짜 창의 투영일 뿐이므로 당신은 이 창을 사용할 수 없다.
+unuwenspear,uti,DescIdentified,0,이것은 우누웬이 산 자들의 땅을 떠날 때 가지고 있던 창이다. 이것은 진짜 창의 투영일 뿐이므로 당신은 이 창을 사용할 수 없다.
 urmbook,uti,LocalizedName,0,리들워스 우름의 일지
 urmbook,uti,Description,0,"이 책 의 페이지 의 부피 는 방수 면 으로 묶여 있다. 붉은 글자 로 된 척추 아래 에는 ""리들워스 우르름 의 일기""가 있다. 이 책 에는 이상한 암호 글 으로 많은 노트 들 이 있습니다. 이 책 을 해독 하는 데 시간이 걸릴 것 이다."
 urmbook,uti,DescIdentified,0,"이 책 의 페이지 의 부피 는 방수 면 으로 묶여 있다. 붉은 글자 로 된 척추 아래 에는 ""리들워스 우르름 의 일기""가 있다. 이 책 에는 이상한 암호 글 으로 많은 노트 들 이 있습니다. 이 책 을 해독 하는 데 시간이 걸릴 것 이다."
@@ -32060,8 +32060,8 @@ wambu002,uti,LocalizedName,0,돌살대
 wambu002,uti,Description,0,이 돌들은 다양한 모양과 크기의 것들이 모여 있습니다.
 wambu002,uti,DescIdentified,0,이 돌들은 다양한 모양과 크기의 것들이 모여 있습니다.
 wammbo007,uti,LocalizedName,0,담금질된 코볼트 볼트
-wammbo007,uti,Description,0,이 특별한 볼트 묶음은 스파이더 스웜프 일대에 거주하는 코볼트 부족의 것이다. 촉수 끝부분이 끈적한 녹색 점액에 담겨 있어서 만지면 살짝 화상을 입는다.
-wammbo007,uti,DescIdentified,0,이 특별한 볼트 묶음은 스파이더 스웜프 일대에 거주하는 코볼트 부족의 것이다. 촉수 끝부분이 끈적한 녹색 점액에 담겨 있어서 만지면 살짝 화상을 입는다.
+wammbo007,uti,Description,0,이 특별한 석궁살 묶음은 스파이더 스웜프 일대에 거주하는 코볼트 부족의 것이다. 화살촉마다 끈적한 녹색 점액에 담겨 있어서 만지면 살짝 화상을 입는다.
+wammbo007,uti,DescIdentified,0,이 특별한 석궁살 묶음은 스파이더 스웜프 일대에 거주하는 코볼트 부족의 것이다. 화살촉마다 끈적한 녹색 점액에 담겨 있어서 만지면 살짝 화상을 입는다.
 warmliquid,uti,LocalizedName,0,두꺼운 보라색 액체
 warmliquid,uti,Description,0,이 특정 액체 병은 촉각에 매우 따뜻합니다. 병을 옆에서 옆으로 이동하면 내부의 액체가 매우 두꺼워 느리게 움직이는 것을 알 수 있습니다.
 warmliquid,uti,DescIdentified,0,"이 특정 병의 액체는 촉감이 매우 따뜻하다. 병을 옆으로 움직이면 내부의 액체가 매우 두껍고 느리게 흐르는 것을 알 수 있다. 트로글로다이트 샤먼은 이러한 포션을 전투 부대에 분배하기 위해 만든다. 전투에서 사용할 때, 병의 내용물을 마신 단일 트로글로다이트는 훨씬 더 오래 지속될 수 있다. 트로글로다이트 주스는 빠른 치유 효과가 있다."
@@ -32079,10 +32079,10 @@ wbookread,uti,LocalizedName,0,이상한 관습과 속담
 wbookread,uti,Description,0,"이 페이지의 부수는 당신이 본 가장 작은 페이지들 중 일부와 결합되어 있다. 이 책은 손 손바닥에 적혀있는 녹색 황갈색 글자들로 척추 아래로 들어갈 수도 있다. ""이상한 관습과 말이""라고 읽습니다. 당신은 ""지지지르 발룸""는 알려진 마법사, 마녀, 사상가 및 드루이드의 아키텍티프 중 어느 하나보다 오래된 전통의 문장입니다. 그러한 전통은 언급한 것과 많은 유사성을 가지고 있지만, 그들은 또한 몇 가지 차이점을 가지고 있습니다. 문장의 변형이 있습니다. 그것은 누군가에게 감사하거나 죽은 것을 깨는 데도 사용될 수 있습니다. 그것은 언제 발음되었는지에 따라 다릅니다. 알려진 문장은 마녀의 믿음입니다. 마녀는 고대 종교의 추종자, 고대 신들의 고정관념 또는 마녀가 지속되는 것, 또는 마녀가 그들의 삶의 순환을 경멸하는 것, 또는 그 중 가장 일반적인 개념으로 간주됩니다. 마녀와 마녀는 ""마녀와 시계""에 대한 믿음과 같은 것입니다. 마녀와 마녀는 ""마녀와 시계""에 대해 더 가깝습니다. 마녀와 마녀는 ""마녀와 시"
 wbookread,uti,DescIdentified,0,"이 페이지의 부수는 당신이 본 가장 작은 페이지들 중 일부와 결합되어 있다. 이 책은 손 손바닥에 적혀있는 녹색 황갈색 글자들로 척추 아래로 들어갈 수도 있다. ""이상한 관습과 말이""라고 읽습니다. 당신은 ""지지지르 발룸""는 알려진 마법사, 마녀, 사상가 및 드루이드의 아키텍티프 중 어느 하나보다 오래된 전통의 문장입니다. 그러한 전통은 언급한 것과 많은 유사성을 가지고 있지만, 그들은 또한 몇 가지 차이점을 가지고 있습니다. 문장의 변형이 있습니다. 그것은 누군가에게 감사하거나 죽은 것을 깨는 데도 사용될 수 있습니다. 그것은 언제 발음되었는지에 따라 다릅니다. 알려진 문장은 마녀의 믿음입니다. 마녀는 고대 종교의 추종자, 고대 신들의 고정관념 또는 마녀가 지속되는 것, 또는 마녀가 그들의 삶의 순환을 경멸하는 것, 또는 그 중 가장 일반적인 개념으로 간주됩니다. 마녀와 마녀는 ""마녀와 시계""에 대한 믿음과 같은 것입니다. 마녀와 마녀는 ""마녀와 시계""에 대해 더 가깝습니다. 마녀와 마녀는 ""마녀와 시"
 wbwmsl002,uti,LocalizedName,0,친족 살인자
-wbwmsl002,uti,Description,0,"""투사체를 발사하기 전에 이 투석구를 몇 번 휘돌리면 더 강력한 타격이 가해집니다.
+wbwmsl002,uti,Description,0,"""투사체를 발사하기 전에 이 투석구를 몇 번 휘돌리면 더 강력한 타격이 가해집니다.""
 
 이 무기는 러너스 엔드의 상점인 '멀리서 쏜 화살'에서 판매하는 것입니다."
-wbwmsl002,uti,DescIdentified,0,"""투사체를 발사하기 전에 이 투석구를 몇 번 휘돌리면 더 강력한 타격이 가해집니다.
+wbwmsl002,uti,DescIdentified,0,"""투사체를 발사하기 전에 이 투석구를 몇 번 휘돌리면 더 강력한 타격이 가해집니다.""
 
 이 무기는 러너스 엔드의 상점인 '멀리서 쏜 화살'에서 판매하는 것입니다."
 wbwsl002,uti,LocalizedName,0,썩은 투석구

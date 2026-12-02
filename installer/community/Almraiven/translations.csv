@@ -36,7 +36,7 @@ area035,are,Name,0,알마라이벤 - 메럴드 워드 - 서쪽 문
 area036,are,Name,0,Almraiven - 메랄드 워드 - 빌라: [헤르발로]
 area037,are,Name,0,알브라이벤 - 루비 워드 - 만드라크 경로: [옛 버려진 집]
 area038,are,Name,0,알마라이벤 - 루비 워드 - 컷백 카트 골목: [녹색 방울]
-area039,are,Name,0,알마라이벤 - 무역 구역 - 카라반 호위: [글리터더스트]
+area039,are,Name,0,알마라이벤 - 무역 구역 - 카라반 런: [글리터더스트]
 area040,are,Name,0,알마라이벤 - 부두 구역 - 더 스트립
 area041,are,Name,0,Almraiven - 도크 워드 - 스트립: [동물 우리]
 area042,are,Name,0,Almraiven - Enclave Ward - Kingscourt: [스프링와인 존스 에스테이트]
@@ -306,7 +306,7 @@ upstairs,are,Name,0,알마라이벤 - 에메랄드 구역 - 러너스 엔드: [�
 01_hench_re,dlg,ReplyList/157/Text,0,"<StartAction>[추종자는 드루이드로서만 레벨업을 한다.]</Start> ""드루이드 훈련에만 집중하라."""
 01_hench_re,dlg,ReplyList/159/Text,0,"<StartAction>[추종자는 기본 드루이드 패키지에 레벨을 얻을 것입니다.]</Start> ""아니, 기본 드루이드로 집중해 주세요."""
 01_hench_re,dlg,ReplyList/160/Text,0,"<StartAction>[추종자는 호크마스터 패키지에서 레벨을 올릴 것입니다.]</Start> ""예, 호크마스터로 집중해 주세요."""
-01_hench_re,dlg,ReplyList/161/Text,0,"<StartAction>[추종자가 죽음 드루이드 직업로 레벨을 올립니다.]</Start> ""네, 죽음 드루이드에 집중하겠습니다."""
+01_hench_re,dlg,ReplyList/161/Text,0,"<StartAction>[추종자가 죽음 드루이드 유형으로 성장합니다.]</Start> ""네, 죽음 드루이드에 집중하겠습니다."""
 01_hench_re,dlg,ReplyList/162/Text,0,"<StartAction>[추종자는 그레이 드루이드 패키지에서 레벨을 올릴 것이다.]</Start> ""예, 그레이 드루이드로서 집중해 주세요."""
 01_hench_re,dlg,ReplyList/163/Text,0,"<StartAction>[추종자는 인터로퍼 패키지에서 레벨을 올릴 것이다.]</Start> ""네, 인터로퍼로 집중해."""
 01_hench_re,dlg,ReplyList/164/Text,0,"<StartAction>[추종자는 성직자로만 레벨업할 것이다.]</Start> ""성직자 훈련에만 집중하라."""
@@ -520,7 +520,7 @@ upstairs,are,Name,0,알마라이벤 - 에메랄드 구역 - 러너스 엔드: [�
 69_hench_conv,dlg,ReplyList/143/Text,0,"<StartAction>[추종자는 드루이드로서만 레벨업을 한다.]</Start> ""드루이드 훈련에만 집중하라."""
 69_hench_conv,dlg,ReplyList/145/Text,0,"<StartAction>[추종자는 기본 드루이드 패키지에 레벨을 얻을 것입니다.]</Start> ""아니, 기본 드루이드로 집중해 주세요."""
 69_hench_conv,dlg,ReplyList/146/Text,0,"<StartAction>[추종자는 호크마스터 패키지에서 레벨을 올릴 것입니다.]</Start> ""예, 호크마스터로 집중해 주세요."""
-69_hench_conv,dlg,ReplyList/147/Text,0,"<StartAction>[추종자가 죽음 드루이드 직업로 레벨을 올립니다.]</Start> ""네, 죽음 드루이드에 집중하겠습니다."""
+69_hench_conv,dlg,ReplyList/147/Text,0,"<StartAction>[추종자가 죽음 드루이드 유형으로 성장합니다.]</Start> ""네, 죽음 드루이드에 집중하겠습니다."""
 69_hench_conv,dlg,ReplyList/148/Text,0,"<StartAction>[추종자는 그레이 드루이드 패키지에서 레벨을 올릴 것이다.]</Start> ""예, 그레이 드루이드로서 집중해 주세요."""
 69_hench_conv,dlg,ReplyList/149/Text,0,"<StartAction>[추종자는 인터로퍼 패키지에서 레벨을 올릴 것이다.]</Start> ""네, 인터로퍼로 집중해."""
 69_hench_conv,dlg,ReplyList/150/Text,0,"<StartAction>[추종자는 성직자로만 레벨업할 것이다.]</Start> ""성직자 훈련에만 집중하라."""
@@ -1491,7 +1491,7 @@ _be_rnd_f3,dlg,EntryList/37/Text,0,<CUSTOM1004> 그녀는 주먹을 숙이고 �
 _be_rnd_f3,dlg,EntryList/38/Text,0,"""갈색 구슬 두 개."" <CUSTOM1004>그녀는 작은 벨벳 주머니에 주황색 구슬 하나를 넣는다."
 _be_rnd_f3,dlg,EntryList/39/Text,0,<CUSTOM1004> 그녀는 고개를 끄덕이고는 계속하기 전에 녹색 보석을 오른 주머니에 넣습니다.
 _be_rnd_f3,dlg,EntryList/40/Text,0,"""그렇게 주장한 사람은 몇 명밖에 되지 않습니다"". ""그놈이 처음 보고한 것 같아요""."
-_be_rnd_f3,dlg,EntryList/41/Text,0,"""러너스 엔드라고요? 정말 별난 곳이군요."" <CUSTOM1004>그녀가 초록색 구슬을 오른쪽 주머니에 넣고는 말을 이어간다."
+_be_rnd_f3,dlg,EntryList/41/Text,0,"""러너스 엔드라고요? 정말 처음 듣는군요."" <CUSTOM1004>그녀가 초록색 구슬을 오른쪽 주머니에 넣고는 말을 이어간다."
 _be_rnd_f3,dlg,EntryList/42/Text,0,<CUSTOM1004>그녀는 말없이 고개를 끄덕이더니 오른쪽 주머니에 초록색 구슬을 넣고는 말을 이어간다.
 _be_rnd_f3,dlg,EntryList/43/Text,0,"""거기 악취 나는 놈들만으로도 모자랐다는 듯이!"" <CUSTOM1004>그녀는 계속하기 전에 초록 구슬을 오른쪽 주머니에 떨어뜨린다."
 _be_rnd_f3,dlg,EntryList/44/Text,0,"""Looom Avenue""는 좋은 곳이 아니냐?"
@@ -1998,7 +1998,7 @@ _benhi_rnd_m1,dlg,EntryList/13/Text,0,"""그 이후로 저는 거리에서 생�
 _benhi_rnd_m1,dlg,EntryList/14/Text,0,"""친구들이 나를 '틴'이라는 이름으로 부르게 되었지."""
 _benhi_rnd_m1,dlg,EntryList/15/Text,0,"""그냥 큰 벽돌 건물에 유리로 된 문을 찾아보세요. 놓칠 수 없습니다."""
 _benhi_rnd_m1,dlg,EntryList/16/Text,0,<CUSTOM1004> 당신은 그 남자가 눈을 깜빡이는 것을 깨닫기 시작합니다. 당신의 아루엔 사회 의복을 아주 가까이서 보고 그의 이제 갈라진 입술에서 약간의 숨결이 터지고 있습니다.
-_benhi_rnd_m1,dlg,EntryList/17/Text,0,"""당신... 당신... 정보에 대한 디나르인가요, 나의 <Lord/Lady>여? 내 값어치인 10 디나르짜리 정보랍니다."""
+_benhi_rnd_m1,dlg,EntryList/17/Text,0,"""당신... 당신... 정보에 대한 디나르인가요, 나의 <Lord/Lady>여? 10디나르를 내실 만한 정보랍니다."""
 _benhi_rnd_m1,dlg,EntryList/18/Text,0,"""시간을 축복해 내 <Lord/Lady>""."
 _benhi_rnd_m1,dlg,EntryList/20/Text,0,<CUSTOM1004> 그는 20디나르를 주머니에 넣고 거리를 둘러보더니 목소리를 낮춥니다.
 _benhi_rnd_m1,dlg,EntryList/25/Text,0,"""당신은 아우렌입니다. 당신이 입는 색상과 알브라이벤에 있는 동안 다른 사람들로부터 들은 이야기들을 보면 알 수 있습니다. 에프레이텀 사회는 당신이 당신의 색상을 입고 거리에서 걷는 것을 배우면 매우 행복하지 않을 것입니다""."
@@ -2517,7 +2517,7 @@ _captainmist,dlg,ReplyList/14/Text,0,"아무 문제도 없고, 내가 지불할 
 _captainmist,dlg,ReplyList/15/Text,0,문제라고? 문제는 없어. 그냥 태워다 줄 사람이 필요할 뿐이야.
 _captainmist,dlg,ReplyList/16/Text,0,문제가 생기면 내가 처리해줄게.
 _captainmist,dlg,ReplyList/17/Text,0,서쪽으로 미르 숲으로 가세요.
-_captainmist,dlg,ReplyList/18/Text,0,미르의 숲으로 갈 태워다 줄 사람이 필요해.
+_captainmist,dlg,ReplyList/18/Text,0,미르 숲까지 태워 줄 사람이 필요해.
 _captainmist,dlg,ReplyList/19/Text,0,미르 숲에 대해 들어보셨나요?
 _captainmist,dlg,ReplyList/20/Text,0,계속해.
 _captainmist,dlg,ReplyList/21/Text,0,계속해.
@@ -2615,7 +2615,7 @@ _cba_rnd_f1,dlg,EntryList/56/Text,0,"""지금 확실해<lad/lass>? 거리에 있
 _cba_rnd_f1,dlg,EntryList/58/Text,0,<lad/lass>를 입으세요. 하지만 골목 패스를 위해 50데나르는 문제가 찾아오면 아무 것도 아닌 것처럼 보일 것입니다.
 _cba_rnd_f1,dlg,EntryList/59/Text,0,"""당신이 50 디나르를 지불하면 이 지구에서 자유롭게 이동할 수 있는 골목 패스를 드릴 수 있습니다. 이 패스를 꺼내 보이면 당신의 비즈니스는 당신의 것이 됩니다."""
 _cba_rnd_f1,dlg,EntryList/61/Text,0,"""의심의 여지가 없이, 당신은 목에 칼을 겨누는 모든 사람 앞에서 대답해야 하는 것보다 단지 동네 통행증을 보여주는 것이 더 좋을 것 같습니까?"""
-_cba_rnd_f1,dlg,EntryList/62/Text,0,"""그것은 악의적인 사기꾼들일 겁니다. 어쩌면 자네의 사회도 과거에 그들과 거래를 한 적이 있을지도 모르겠군요."""
+_cba_rnd_f1,dlg,EntryList/62/Text,0,"""악성 트릭스터들일 겁니다. 어쩌면 자네의 협회도 과거에 그들과 거래를 한 적이 있을지도 모르겠군요."""
 _cba_rnd_f1,dlg,EntryList/63/Text,0,"""이봐 멍청이, 너의 태도에 따라 다음 <day/night>가 나올 때까지 넌 죽겠지. 그 다이너를 챙겨서 돈을 지불하거나 화나게 해!"""
 _cba_rnd_f1,dlg,EntryList/64/Text,0,"""그 디나르들을 주워 모으느라 아직도 애를 먹고 있나? 기다려 주지."""
 _cba_rnd_f1,dlg,EntryList/66/Text,0,<CUSTOM1004> 그녀는 돌아서 골목으로 들어갑니다.
@@ -2642,7 +2642,7 @@ _cba_rnd_f1,dlg,EntryList/98/Text,0,"""그 두 자매가 그렇게 좋은 옷을
 _cba_rnd_f1,dlg,EntryList/100/Text,0,"""그럼에도 불구하고, 이 골목에서 생계를 유지하는 우리는 다른 구역의 외부인들이 우리 구역을 돌아다니는 것을 좋아하지 않습니다."""
 _cba_rnd_f1,dlg,EntryList/101/Text,0,"""나는 당신에게 자유롭게 걸어갈 기회를 제공하지만 몇 다이너가 걸릴 것입니다""."
 _cba_rnd_f1,dlg,EntryList/102/Text,0,"""지금 확실해<lad/lass>? 거리에 있는 동안 무슨 일이 벌어진다면 내가 책임을 지고 싶지 않아""."
-_cba_rnd_f1,dlg,EntryList/103/Text,0,"""30 디나라니, <lad/lass>. 그렇게 좋은 천으로 만든 옷을 입은 사람치고는 확실히 적은 금액이군요."""
+_cba_rnd_f1,dlg,EntryList/103/Text,0,"""30 디나라니, <lad/lass>. 울의 바늘에서 산 그리 좋은 옷을 입은 사람치고는 확실히 적은 금액이군요."""
 _cba_rnd_f1,dlg,EntryList/104/Text,0,"""<lad/lass>를 입지만 30디나르는 골목 패스처럼 보이지 않을 겁니다""."
 _cba_rnd_f1,dlg,EntryList/105/Text,0,"""30 디나르를 지불하면 이 지구를 자유롭게 이동할 수 있는 골목 패스를 드릴 수 있습니다. 이 패스를 꺼내 보이면 당신의 비즈니스는 당신의 것입니다."""
 _cba_rnd_f1,dlg,EntryList/107/Text,0,"""의심의 여지가 없이, 당신은 목에 칼을 겨누는 모든 사람 앞에서 대답해야 하는 것보다 단지 동네 통행증을 보여주는 것이 더 좋을 것 같습니까?"""
@@ -3036,7 +3036,7 @@ _cba_rnd_m3,dlg,EntryList/28/Text,0,"""내 코너에 오신 것을 환영합니�
 _cba_rnd_m3,dlg,EntryList/29/Text,0,"""내 코너에 오신 것을 환영합니다 Cuttback Kat Alley, 그럼 <CUSTOM201>. 나는 첼스, 하지만 내가 당신을 채팅을 멈추지 않았다. """
 _cba_rnd_m3,dlg,EntryList/32/Text,0,<CUSTOM1004> 첼스는 휘파람을 내세우고 그의 사람들은 곧 아래의 서커스에 합류합니다.
 _cba_rnd_m3,dlg,EntryList/33/Text,0,"""그럼 <FirstName>, 커트백 캣 골목의 내 구역에 오신 것을 환영합니다. 내 이름은 첼레스지만, 수다 떨려고 당신을 세운 건 아닙니다."""
-_cba_rnd_m3,dlg,EntryList/34/Text,0,"""이곳은 내 구역이다. 내 구역에 얼씬거리지 않겠다면 통행료를 내도록 해."""
+_cba_rnd_m3,dlg,EntryList/34/Text,0,"""여긴 내 구역이다. 얼씬거리지 마라. 지나가려거든 통행료를 내고."""
 _cba_rnd_m3,dlg,EntryList/35/Text,0,"""그래 그럼 어떻게 할 거야?"""
 _cba_rnd_m3,dlg,EntryList/38/Text,0,"""좋은 웃음 감사합니다! 내가 내 코너에 있지 않았다면, 당신을 용서했을지도 모릅니다. 하지만 이건 내 코너이고, 당신은 몇 개의 디나르를 내게 넘겨야 합니다."""
 _cba_rnd_m3,dlg,EntryList/39/Text,0,"""내가 지금인가? 당신은 내 시체를 넘어갈 거예요?"""
@@ -3158,7 +3158,7 @@ _cba_rnd_noon2,dlg,EntryList/14/Text,0,<CUSTOM1004>그는 당신과 그의 얼�
 _cba_rnd_noon2,dlg,EntryList/15/Text,0,“칼밥을 먹고 싶지 않으면 꺼져.”
 _cba_rnd_noon2,dlg,EntryList/16/Text,0,"""내가 널 찔러 죽기 전에 엮어 놓아줘""."
 _cba_rnd_noon2,dlg,EntryList/17/Text,0,"""단단히 찔리기 전에 당장 꺼져, 냄새나는 녀석."""
-_cba_rnd_noon2,dlg,EntryList/18/Text,0,"""단둘이 칼침 맞기 전에 당장 꺼져라, 엔클라버."""
+_cba_rnd_noon2,dlg,EntryList/18/Text,0,"""사람을 시켜 네게 칼침을 놓기 전에 꺼져라, 엔클레이버."""
 _cba_rnd_noon2,dlg,EntryList/19/Text,0,"""내가 칼을 꺼내기 전에 길거리에서 꺼져."""
 _cba_rnd_noon2,dlg,EntryList/21/Text,0,<CUSTOM1004><CUSTOM1004>그는 당신과 그의 얼굴 사이의 공중에서 단검을 구부린다.
 _cba_rnd_noon2,dlg,EntryList/22/Text,0,"""무엇을 원하지, 위버? 이 컷백에는 너나 네 에블린 동료들을 위한 건 없다. 다치기 전에 이만 꺼지는 게 어떨까."""
@@ -3749,7 +3749,7 @@ _cr_rnd_m9,dlg,EntryList/16/Text,0,"""너는 내가 생각했던 것보다 더 �
 _cr_rnd_m9,dlg,EntryList/17/Text,0,<CUSTOM1004> 워터스는 지금 가지고 있는 모든 물고기 상자를 둘러보며 주변을 살펴보았다.
 _cr_rnd_m9,dlg,EntryList/18/Text,0,"""내가 해야 할 일이 많고, 새로운 잠금도 교체해야 합니다. 괜찮다면, 밤이 되기 전에 해내면 좋을 것 같습니다""."
 _cr_rnd_m9,dlg,EntryList/19/Text,0,"""네 검어 물고기를 가져와, 바다에서 신선하고 얼음처럼 차가워!"""
-_cr_rnd_m9,dlg,EntryList/20/Text,0,"<CUSTOM1004>워터스는 낙담한 표정이다. 나무 상자들은 부서져 있고, 얼음통은 녹아 내렸으며, 생선은 한 마리도 없다!"
+_cr_rnd_m9,dlg,EntryList/20/Text,0,"<CUSTOM1004>워터스는 낙담한 표정이다. 나무 상자들은 부서져 있고, 얼음통의 얼음은 녹아내렸으며, 생선은 한 마리도 없다!"
 _cr_rnd_m9,dlg,EntryList/23/Text,0,"""이봐, 남는 디나르 좀 있나? 앞으로 뭘 해야 할지 정할 수 있게 몇 푼만 주게."""
 _cr_rnd_m9,dlg,EntryList/25/Text,0,<CUSTOM1004> 그는 당신 얼굴에서 몇 인치 떨어진 곳에서 손가락을 흔들어 보입니다.
 _cr_rnd_m9,dlg,EntryList/26/Text,0,"""어린이들이 물고기의 냄새를 싫어하는 거 알아요! 그들은 내가 도크 워드에서, 물 근처에 남아있는 냄새와 함께 있어야 한다고 생각한다!"""
@@ -3760,7 +3760,7 @@ _cr_rnd_m9,dlg,EntryList/32/Text,0,<CUSTOM1004> 워터스는 돌아서 스스로
 _cr_rnd_m9,dlg,EntryList/35/Text,0,"<CUSTOM1004>워터스가 그것을 공중으로 던지자 옆 주머니로 쏙 들어간다. <CUSTOM1001>""내가 쓰던 작은 묘기인데... 신경 꺼."""
 _cr_rnd_m9,dlg,EntryList/36/Text,0,"""이거 정말 고맙군, <lad/lass>. 내 작은 집을 짓는 데 보태야겠어. 작은 양탄자라든가 뭐 그런 걸로 말이야."""
 _cr_rnd_m9,dlg,EntryList/37/Text,0,"<CUSTOM1004>워터스가 그것을 공중으로 던지자 옆 주머니로 쏙 들어간다. <CUSTOM1001>""내가 쓰던 작은 묘기인데... 신경 꺼."""
-_cr_rnd_m9,dlg,EntryList/38/Text,0,"""이 <lad/lass>의 성의는 정말 고맙게 받겠네. 여기서 내 작은 집을 짓는 데 보태야겠어. 저녁을 밝힐 카펫이랑 작은 등도 좀 사고 말이야."""
+_cr_rnd_m9,dlg,EntryList/38/Text,0,"""이 <lad/lass>의 성의는 정말 고맙게 받겠네. 여기서 내 작은 집을 짓는 데 보태야겠어. 카펫하고 밤에 켜 둘 작은 등도 좀 사고 말이야."""
 _cr_rnd_m9,dlg,EntryList/39/Text,0,"""이봐, 남는 디나르 좀 있나? 앞으로 뭘 해야 할지 정할 수 있게 몇 푼만 주게."""
 _cr_rnd_m9,dlg,EntryList/40/Text,0,<CUSTOM1004> 워터스는 새 집을 짓는 데 바쁘다. 손을 흔들어 보이지만 더는 없다.
 _cr_rnd_m9,dlg,ReplyList/0/Text,0,계속해.
@@ -3859,7 +3859,7 @@ _crun_rnd_f1,dlg,EntryList/48/Text,0,"""내 방의 문이 갑자기 열리자 �
 _crun_rnd_f1,dlg,EntryList/49/Text,0,"""집 안에서 아시와 메라가 서로 소리치는 것을 들을 수 있었지만, 파타는 듣지 못했다. 나는 디나르가 든 지갑을 꺼내서 계단으로 뛰어올랐다."""
 _crun_rnd_f1,dlg,EntryList/50/Text,0,"""제1층은 이미 불로 가득 차 있었고, 불은 계단을 빠르게 올라가며 두 번째 층으로 퍼져나가려 했다. 그 순간, 저는 파타가 지하 문으로 뛰어가는 것을 발견했다."""
 _crun_rnd_f1,dlg,EntryList/51/Text,0,<CUSTOM1004>실라가 잠시 멈춰 서서 천천히 딱딱한 빵을 씹는다.
-_crun_rnd_f1,dlg,EntryList/52/Text,0,"""파타는 우리 중 가장 어린 아이였다. 모닥불 속에서 그녀의 눈이 반짝였고 뺨은 새까맣게 타 있었다. 그녀는 케사와 나에게 따라오라고 소리쳤다."""
+_crun_rnd_f1,dlg,EntryList/52/Text,0,"""파타는 우리 중 가장 어린 아이였다. 불빛을 받아 그녀의 눈이 반짝였고 뺨은 새까맸다. 그녀는 케사와 나에게 따라오라고 소리쳤다."""
 _crun_rnd_f1,dlg,EntryList/53/Text,0,"""케사는 계단을 내려갔지만 나는 그러지 못했다. 그때쯤 불길이 이미 아래층의 기초 상당 부분을 태워버렸고, 계단이 내 앞에서 무너져 내렸다."""
 _crun_rnd_f1,dlg,EntryList/54/Text,0,나는 케사에게 다른 사람들과 함께 지하로 달려가라고 외쳤고 창문을 찾아 도움을 구할 것이라고 말했습니다. 다시는 그들을 보지 못했습니다.
 _crun_rnd_f1,dlg,EntryList/55/Text,0,"""무덤 너머에서 소통한다는게 무슨 의미야?"""
@@ -4159,7 +4159,7 @@ _cylina,dlg,EntryList/4/Text,0,<CUSTOM1004>실리나가 앉아 당신을 가리�
 _cylina,dlg,EntryList/5/Text,0,"""우리 위브조차도 베야라가 왜 살해되었는지 설명할 수 없었습니다. 만약 이 사건이 정말로 거리에서 '어둠'이라고 부르는 것의 소행이라면, 당신의 도움을 청하는 바입니다."""
 _cylina,dlg,EntryList/6/Text,0,"""에블린 사회 는 참으로 이 암흑 때문인지 아니면 우리 를 지배 하려고 하는 다른 사회 의 일 때문인지 확인 할 수 없었다""."
 _cylina,dlg,EntryList/7/Text,0,"""아우렌 협회의 위브는 죽은 자와 대화할 뿐 아니라 그들의 생애 마지막 순간도 볼 수 있다고 합니다."""
-_cylina,dlg,EntryList/10/Text,0,"""에프레트럼 학회와 에블린 학회 사이의 긴장감 때문에 판단력을 흐리지 마라. 그들과의 거래는 아우렌 직조공 학회와는 상관없는 일이다."""
+_cylina,dlg,EntryList/10/Text,0,"""이프리툼 학회와 에블린 학회 사이의 긴장감 때문에 판단력을 흐리지 마라. 그들과의 거래는 아우렌 위버 학회와는 상관없는 일이다."""
 _cylina,dlg,EntryList/11/Text,0,"""우리는 베자라 위자달의 운명을 알아보기 위해 여기에 있으며, 아우렌 섬유공단의 도움과 지식으로 미래의 연합이 탄생할 수 있을 것입니다."""
 _cylina,dlg,EntryList/14/Text,0,"""아우렌 뷰어 협회는 죽은 사람들과 대화하고 그들의 살아있는 존재의 마지막 순간을 볼 수 있는 능력을 가지고 있지만 당신은 우리에게 아무것도 배우지 않았다고 말합니까?"""
 _cylina,dlg,EntryList/15/Text,0,"""리아고, 침묵하라! 여기에는 어떠한 조약도 없으니! 아우렌 위버협회는 공유하고 싶지 않은 정보를 제공할 의무가 없다."""
@@ -4690,7 +4690,7 @@ _door_purdee,dlg,EntryList/7/Text,0,"<CUSTOM1004> 당신은 부드럽게 나무 
 _door_purdee,dlg,EntryList/8/Text,0,<CUSTOM1004> 이 깊은 밤중에는 아무 대답이 없다.
 _door_purdee,dlg,EntryList/9/Text,0,"<CUSTOM1004>문이 천천히 열리며 키 작은 하플링 여성이 모습을 드러낸다. 허리에는 먼지투성이 앞치마를 두르고 머리는 뒤로 묶어 틀어 올렸으며, 아주 아름다운 이목구비와 꿰뚫는 듯한 푸른 눈이 드러난다."
 _door_purdee,dlg,EntryList/10/Text,0,<CUSTOM1004>그 눈이 당신 뒤에 숨으려 애쓰는 퍼디에게 재빨리 꽂힌다. 그가 갑자기 지독한 오한이 든 듯 떨고 있는 것이 보인다.
-_door_purdee,dlg,EntryList/11/Text,0,"""퍼디 슬리퍼풋! 내 잉크는 어디 있나? 이봐, 우리 집에 데려온 이들은 대체 누구고 그 폭발하는 베리 같은 옷은 또 뭐야?"""
+_door_purdee,dlg,EntryList/11/Text,0,"""퍼디 슬리퍼풋! 내 잉크는 어디 있나? 이봐, 우리 집에 데려온 사람은 누구고, 대체 그게 무슨 옷이야?"""
 _door_purdee,dlg,EntryList/13/Text,0,"""당신은 Slipperfoot 씨의 안으로 '가기 더 나은' 그리고 '왜 당신은 다시 잉크를 흘리는' 설명! 그것은 쌍둥이 Purdee '이 될 것이다! 쌍둥이 내가 '내 배에 주위에 수행하는 동안 당신은 거리에서 skippin'!"""
 _door_purdee,dlg,EntryList/14/Text,0,<CUSTOM1004> 그녀의 분노가 당신에게 향해집니다.
 _door_purdee,dlg,EntryList/16/Text,0,"<CUSTOM1004> 빠르게 손을 움직여 귀를 잡고, 그녀는 Purdee를 안으로 끌어들인다."
@@ -4922,7 +4922,7 @@ _drudo,dlg,EntryList/6/Text,0,"""나는 아우렌 위버 협회의 회원을 본
 _drudo,dlg,EntryList/9/Text,0,"""알칸디 사회 가 알브라이벤 에서 이렇게 높은 지위에 오도록 해 준 능력 은 그것 이다. 사람 이 들을 수 없는 것 은 다른 사람 에게 이야기 할 수 없다""."
 _drudo,dlg,EntryList/10/Text,0,<CUSTOM1004>드루도는 잠시 멈춰 서서 시레크의 눈을 응시합니다. 몇 초 뒤 고개를 끄덕이더니 당신을 돌아봅니다.
 _drudo,dlg,EntryList/11/Text,0,"""알칸디 감시자 협회의 우리는 당신과 당신의 주인, 그리고 높은 탑에 경의를 표합니다."""
-_drudo,dlg,EntryList/12/Text,0,"""우파 아우렌 위버 소사이어티의 <FirstName>님을 오크리드 숲으로 환영하는 바입니다. 저희는 알칸디 와처 소사이어티입니다."""
+_drudo,dlg,EntryList/12/Text,0,"""아우렌 위버 소사이어티의 <FirstName>님을 오크리드 숲으로 환영하는 바입니다. 저희는 알칸디 와처 소사이어티입니다."""
 _drudo,dlg,EntryList/13/Text,0,"""알칸디 사회가 살고, 연구하고, 가르치고, 미지의 예술을 배우는 곳이다""."
 _drudo,dlg,EntryList/14/Text,0,"""당신의 존재는 우리와 알칸디 감시자 사회를 영광스럽게 할 것입니다."""
 _drudo,dlg,EntryList/15/Text,0,<CUSTOM1004>드루도는 시레크를 길게 뜯어보더니 빠르게 머리를 숙이며 당신을 바라봅니다.
@@ -5916,7 +5916,7 @@ _flaux,dlg,EntryList/52/Text,0,"""그래서, 내가 당신을 위해 무엇을 �
 _flaux,dlg,EntryList/55/Text,0,"""밤그늘을 직접 다루고 싶지 않아. 그 반지를 들고 다니는 것도 안 돼. 그것을 없애고 가능한 한 멀리 떨어져 있어."""
 _flaux,dlg,EntryList/60/Text,0,"""세상에 삼중 폭발이라니<lad/lass>, 삼중 폭발이라니! 네 말이 사실이라면, 아침까지 숨어 지내다가 도시를 빠져나가는 게 좋을 거야."""
 _flaux,dlg,EntryList/61/Text,0,<CUSTOM1004> 플라우스는 목소리를 낮추고 당신을 그림자로 더 가까이 끌어들이죠.
-_flaux,dlg,EntryList/62/Text,0,"""아우렌이 방해받지 않고 자유로이 돌아다니며 도시에 나타났다는 소문이 돌고 있습니다. 당신이 <lad/lass>답지 못하게 부주의했던 탓에 루아누가 그 대가를 치르게 되었군요."""
+_flaux,dlg,EntryList/62/Text,0,"""아우렌이 방해받지 않고 자유로이 돌아다니며 도시에 나타났다는 소문이 돌고 있습니다. <lad/lass>, 당신이 부주의했던 탓에 루아누가 그 대가를 치르게 되었군요."""
 _flaux,dlg,EntryList/63/Text,0,"""여기 와서 제게 말을 걸어준 것만으로도 저도 위험에 처할 수 있습니다. 만약 어떤 길드가 당신을 추적하고 있다면, 알름라이븐에서의 당신의 움직임은 관찰되고 있습니다."""
 _flaux,dlg,EntryList/64/Text,0,"""각 조직은 네가 이곳에서 세력을 키우지 못하도록 공격해 올 거야. 그들이 널 쫓지 않더라도 도시의 길드들은 틀림없이 그렇게 하겠지."""
 _flaux,dlg,EntryList/65/Text,0,"""다른 일이 있다면 빨리 처리해."""
@@ -6070,7 +6070,7 @@ _gabore,dlg,EntryList/17/Text,0,"""아이레나 는 이 사고 를 감당 할 �
 _gabore,dlg,EntryList/18/Text,0,"""아이레나의 방이 지금은 삼엄하게 경비되고 있다고 들었어. 탑의 그 구역마저 봉쇄되었고 그 윙에 있던 남은 학생들은 다른 곳으로 재배치되었지. 이제 서쪽 윙에는 아무도 들어갈 수 없어."""
 _gabore,dlg,EntryList/20/Text,0,"""네, 그 이름을 알고 있지만 사고 후까지만 그녀를 몰랐어요. 집에서 엮기 연습을 하는 게 뭔지 모르겠어요. 하지만 더 잘 알고 있어야 했어요""."
 _gabore,dlg,EntryList/21/Text,0,"“그녀가 스스로를 완전히 흔적도 없이 날려버렸고, 거의 집안 전체와 가족까지 휘말리게 했다고 들었어. 그녀의 죽음은 지금 완전히 쉬쉬하고 있고, 아무도 그에 대해 입 밖에 내지 않아.”"
-_gabore,dlg,EntryList/22/Text,0,"""베자라의 자매가 스스로 목숨을 끊은 뒤로, 이 주변은 예전 같지 않아. 마치 폭파된 거품 속에 사는 것 같단 말이지. 정말 끔찍해."""
+_gabore,dlg,EntryList/22/Text,0,"""베자라의 숄 자매가 스스로 목숨을 끊은 뒤로, 이 주변은 예전 같지 않아. 마치 빌어먹을 거품 속에 사는 것 같단 말이지. 정말 끔찍해."""
 _gabore,dlg,EntryList/23/Text,0,"""알지 않았나요? 타워에 있는 모든 사람들이 얘기하는 것 뿐이죠. 숨겨진 사람들은, 당신은 그들을 알고 있지 않나요? 그들은 도시에서 또 다른 신비한 사회입니다""."
 _gabore,dlg,EntryList/25/Text,0,"""그들은 알마라이벤 최고의 명사 모임이었고, 여러 해 동안 그래 왔소. 의회조차 어리둥절해하고 있소. 무슨 일이 벌어지고 있는지 아무도 모르오."""
 _gabore,dlg,EntryList/26/Text,0,"""그게 바로 탑이 완전히 봉쇄된 이유야. 에블린은 그들의 인원에 대해 조금의 위험도 감수하려 하지 않아."""
@@ -6150,7 +6150,7 @@ _gabri,dlg,EntryList/17/Text,0,"""아이레나 는 이 사고 를 감당 할 수
 _gabri,dlg,EntryList/18/Text,0,"""아이레나의 방이 지금 아주 삼엄하게 경비되고 있다는군. 탑의 그 구역마저 봉쇄되었고 남은 학생들은 다른 곳으로 재배치되었어. 이제 서쪽 날개에는 아무도 못 들어가."""
 _gabri,dlg,EntryList/20/Text,0,"""네, 그 이름을 알고 있지만 사고 후까지만 그녀를 몰랐어요. 집에서 엮기 연습을 하는 게 뭔지 모르겠어요. 하지만 더 잘 알고 있어야 했어요""."
 _gabri,dlg,EntryList/21/Text,0,"“그녀가 스스로를 완전히 흔적도 없이 날려버렸고, 거의 집안 전체와 가족까지 휘말리게 했다고 들었어. 그녀의 죽음은 지금 완전히 쉬쉬하고 있고, 아무도 그에 대해 입 밖에 내지 않아.”"
-_gabri,dlg,EntryList/22/Text,0,"""베자라의 자매가 스스로 목숨을 끊은 뒤로, 이 주변은 예전 같지 않아. 마치 폭파된 거품 속에 사는 것 같단 말이지. 정말 끔찍해."""
+_gabri,dlg,EntryList/22/Text,0,"""베자라의 숄 자매가 스스로 목숨을 끊은 뒤로, 이 주변은 예전 같지 않아. 마치 빌어먹을 거품 속에 사는 것 같단 말이지. 정말 끔찍해."""
 _gabri,dlg,EntryList/23/Text,0,"""알지 않았나요? 타워에 있는 모든 사람들이 얘기하는 것 뿐이죠. 숨겨진 사람들은, 당신은 그들을 알고 있지 않나요? 그들은 도시에서 또 다른 신비한 사회입니다""."
 _gabri,dlg,EntryList/24/Text,0,"""말이 있어, 그들이 모두 사라졌다는 거야! 사라졌어! 연기처럼 사라지고 아무도 그들이 어떻게 된지 모르지."" <CUSTOM1004>Gabri는 계속하기 전에 주변을 둘러본다."
 _gabri,dlg,EntryList/25/Text,0,"""그들은 알마라이벤의 최고 사회였으며, 이제까지 수년 동안 그러했습니다. 심지어 최고 지휘관들조차도 혼란스럽습니다. 무슨 일이 일어나고 있는지 아무도 모르고 있습니다."""
@@ -6224,7 +6224,7 @@ _galik,dlg,EntryList/15/Text,0,"""지은 지 몇 달밖에 안 됐어요. 꽤 �
 _galik,dlg,EntryList/16/Text,0,"""집에 있는 모든 사람들이 불에 죽었다고 들었는데, 죽은 사람들을 기리기 위해 파루크 인 라란이 이 숙소를 짓고 그들의 기억에 이름을 붙였다"""
 _galik,dlg,EntryList/17/Text,0,<CUSTOM1004>왜란은 큰 어깨를 고 을 습니다.
 _galik,dlg,EntryList/18/Text,0,"""유감이지만 <lad/lass>, 그런 요청에는 도움을 드릴 수 없겠군요. 거리로 나가보시면 흥미를 끌 만한 무언가를 우연히 발견하게 될 겁니다."""
-_galik,dlg,EntryList/19/Text,0,"""이 동네 사람들은 날 갈리크라고 부르지. 너도 그냥 <lad/lass>(이)라고 부르면 돼."""
+_galik,dlg,EntryList/19/Text,0,"""이 동네 사람들은 날 갈리크라고 부르지. <lad/lass>, 너도 그냥 갈리크라고 부르면 돼."""
 _galik,dlg,EntryList/20/Text,0,"""좋아, 이 <day/night>에 대해 좋은 것! 토양에 사는 동료가 '영원 불타는 나무'의 가치를 언급하는 것을 보는 것이 좋습니다""."
 _galik,dlg,EntryList/22/Text,0,"""어떻게 도와드릴 수 있나요?"""
 _galik,dlg,ReplyList/0/Text,0,계속해.
@@ -6502,7 +6502,7 @@ _halav,dlg,EntryList/25/Text,0,"""나의 사막의 꽃 파이마. 내가 안전�
 _halav,dlg,EntryList/26/Text,0,"""그녀는 아줌의 딸이었고 아주 젊었지만 그 날 그녀의 눈에는 큰 힘이 있었다. 전 여자에게서 본 적이 없었던 힘이요""."
 _halav,dlg,EntryList/27/Text,0,"""전투 중에 그녀의 시선이 내 마음에 남아 있었고, 저를 다시 불러냈으며, 그 시선 덕분에 살아서 다시 그녀에게 돌아갈 수 있게 되었습니다."""
 _halav,dlg,EntryList/28/Text,0,"""나 의 비단 의 모든 흔들림 과 밀림 을 볼 때, 그 의 시선이 나 를 강하게 해 주는 것 을 느낄 수 있었다. 그 는 다른 많은 사람 들 이 그렇지 않은 상태 에서 살아남게 된 이유 이다""."
-_halav,dlg,EntryList/29/Text,0,"""깃털 없는 부족 전사의 힘은 그들이 직접 채집하고 하나가 되는 사막의 장미에서 비롯된다. 파이이난은 언제나 그랬듯 나의 사막의 장미다."""
+_halav,dlg,EntryList/29/Text,0,"""깃털 없는 부족 전사의 힘은 그들이 직접 채집하고 하나가 되는 사막의 장미에서 비롯된다. 파이마는 언제나 그랬듯 나의 사막의 장미다."""
 _halav,dlg,EntryList/30/Text,0,"""가니샤가 그만큼 오래 살았다면 지금 211세였을 겁니다. 그녀는 오래전에 이승을 떠났습니다."""
 _halav,dlg,EntryList/31/Text,0,"""그녀의 영혼은 이제 죽은 자들의 땅을 떠돌고 있으며, 나는 실종되었다는 보고가 들어온 후에 의심할 여지 없이 나를 찾고 있을 것이다."""
 _halav,dlg,EntryList/32/Text,0,"""살아있는 자국의 힘은 죽은 자국의 힘으로 사라졌으니 내가 발견될 때까지 그녀는 포기하지 않을 것이며 그녀의 탐구에서 그녀가 기대하는 결과를 얻지 못할까 두렵다""."
@@ -6588,7 +6588,7 @@ _halav,dlg,EntryList/116/Text,0,"<CUSTOM1004>오쿠홀 하라브는 금빛 눈�
 _halav,dlg,EntryList/117/Text,0,"""그러면 주인으로서 당신을 부르겠습니다. 당신은 내 본질을 창조된 세계로 되돌려 가져왔고, 당신은 많은 힘을 가지고 있습니다."""
 _halav,dlg,EntryList/118/Text,0,"<CUSTOM1004>하라브는 움직이지 않았다. 그 자세는 굳건했으나 눈은 두려움으로 벌어져 있었다! 그의 눈이 깜빡이면서 입술이 벌어지고, 익숙한 목소리가 폭발했다."
 _halav,dlg,EntryList/119/Text,0,"""<FirstName>! 당신의 위브가 충분히 강하지 않아 시간이 많지 않습니다. 이곳에 있는 우리는 당신과 죽은 자의 땅 사이의 유대를 강화하려고 할 수 있는 일을 모두 했습니다."""
-_halav,dlg,EntryList/120/Text,0,"""그것은 경고도 없이, 처음엔 소리 소문 없이 공격해 와서는 많은 대원들을 앗아갔지. 죽음의 땅은 이 어둠에 의해 살해된 직공들로 가득해."""
+_halav,dlg,EntryList/120/Text,0,"""그것은 경고도 없이, 처음엔 소리 소문 없이 공격해 와서는 많은 대원들을 앗아갔지. 죽음의 땅은 이 어둠에 의해 살해된 위버들로 가득해."""
 _halav,dlg,EntryList/121/Text,0,"""이기에 맞서 싸운 사람들은 미르 숲에 진입하는 관문이 있다고 믿기에는 충분한 이유가 있습니다."
 _halav,dlg,EntryList/122/Text,0,"""이미 언더다크 안에 있는 도시 스컬포트를 삼켰고, 이제 위쪽으로 이동하고 있습니다. 이 차원에서는 포털을 닫을 수 없습니다."""
 _halav,dlg,EntryList/123/Text,0,"""너는 미르 숲으로 가서 이 포털을 닫아야 한다. 왜냐하면 이 영역의 깊숙한 곳에는 우리가 갈 수 없는 곳이기 때문이다."""
@@ -7710,7 +7710,7 @@ _horgar,dlg,ReplyList/35/Text,0,안녕하세요
 _ht_start,dlg,EntryList/0/Text,0,<CUSTOM1004>높은 탑의 검은 실루엣이 앞에 우뚝 솟아 있다. 주변을 에워싼 삐죽삐죽한 바위와 죽은 나무들처럼 위로 뻗어 있다.
 _ht_start,dlg,EntryList/1/Text,0,<CUSTOM1004> 수년 동안 이곳은 당신 집이고 그 벽들 안에서야 당신의 주인 바카다가 아카니 미술을 가르쳐줬습니다.
 _ht_start,dlg,EntryList/3/Text,0,<CUSTOM1004> 아우렌은 죽음의 땅에 이르는 실체로부터 힘을 얻습니다. 이러한 구성원들은 그 영역을 떠돌아다니는 영혼들을 더 잘 이해하고 자신의 이익을 위해 사용할 수 있게 됩니다.
-_ht_start,dlg,EntryList/4/Text,0,"<CUSTOM1004>최근 들어 마망이 오염된 것처럼 느껴집니다, 뭔가 더럽혀진 것 처럼요. 죽은 자들의 땅에서 소환하신 보조 찰스조차 두통 등을 호소했습니다. 죽은 자들이 이래서는 안 됩니다."
+_ht_start,dlg,EntryList/4/Text,0,"<CUSTOM1004>최근 들어 위브가 오염된 것처럼 느껴집니다, 뭔가 더럽혀진 것 처럼요. 죽은 자들의 땅에서 소환하신 보조 찰스조차 두통 등을 호소했습니다. 죽은 자들이 이래서는 안 됩니다."
 _ht_start,dlg,EntryList/5/Text,0,<CUSTOM1004> 이 오염이 바로 160년 동안 무덤에서 잠자던 높은 탑의 협의회를 깨웠다.
 _ht_start,dlg,EntryList/7/Text,0,<CUSTOM1004> 당신은 선택받았습니다. 당신의 시간이 왔습니다.
 _ht_start,dlg,EntryList/8/Text,0,<CUSTOM1002> 당신은 전에 알마라이벤을 플레이하고 완료했습니다. 새로운 게임을 시작하면 이전 모험의 정보가 사라질 것입니다!
@@ -7794,8 +7794,8 @@ _kc_rnd_f2,dlg,EntryList/2/Text,0,"""네가 저리 서서 내가 일하는 걸 �
 _kc_rnd_f2,dlg,EntryList/5/Text,0,"""그럼 난 다시 일하러 가봐야겠군."""
 _kc_rnd_f2,dlg,EntryList/6/Text,0,"""그래서 다이너가 부족한 건가, 아니면 더 많이 찾고 있나?"" <CUSTOM1004>그녀는 다리 사이를 긁으며, 당신이 그 과정을 보았음에도 불구하고 신경 쓰지 않는 것 같았다."
 _kc_rnd_f2,dlg,EntryList/7/Text,0,"""대양을 항해할 때는 가려움을 참는 법을 배우게 되지요."" <CUSTOM1004>그녀는 파트너를 쳐다보며 목소리를 낮춘다."
-_kc_rnd_f2,dlg,EntryList/8/Text,0,"""선적 주문서에 도장을 찍고 승인을 받아야 하는데, 이 낚싯배 그물들이 죄다 엉켜 버리는 바람에 여기서 빠져나오지도 못하고 끙끙대고 있다고."""
-_kc_rnd_f2,dlg,EntryList/9/Text,0,"""도장을 찍어서 내게 가져오면, 수고비로 25 다이너를 주겠소."""
+_kc_rnd_f2,dlg,EntryList/8/Text,0,"""선적 지시서에 도장을 받고 승인을 받아야 하는데, 어망이 죄다 엉켜서 그걸 끌어내느라 꼼짝 못 하고 있어요."""
+_kc_rnd_f2,dlg,EntryList/9/Text,0,"""도장을 받아 내게 가져오면 수고비로 25디나르를 주겠소."""
 _kc_rnd_f2,dlg,EntryList/10/Text,0,"""그것에 대해 뭐라고?"""
 _kc_rnd_f2,dlg,EntryList/11/Text,0,"""그게만 제가 드릴 수 있습니다. 저는 거리에서 사는 사람들을 보았지만, 25디나르는 큰 도움이 될 수 있습니다""."
 _kc_rnd_f2,dlg,EntryList/12/Text,0,"""그래, 시간을 내서 물어보는 게 좋을 것 같았어."""
@@ -8371,7 +8371,7 @@ _la_rnd_m2,dlg,EntryList/4/Text,0,"""네? 무엇을 도와드릴 수 있을까�
 _la_rnd_m2,dlg,EntryList/5/Text,0,<lad/lass>#############################################
 _la_rnd_m2,dlg,EntryList/6/Text,0,"""아, 알마라이벤의 정보 네트워크에 혼란을 일으킨 사람이 바로 당신이구나. 결코 아우렌을 만난 적이 없었는데, 솔직히 신경 쓰는 일도 아니야."""
 _la_rnd_m2,dlg,EntryList/7/Text,0,"""무엇을 원하시나요 엮어주자? 난 미술에 종사하는 사람들과 거래를 하지 않습니다. 그래서 가서 당신 자신들과 함께 앉으세요. 우리 둘을 위한 공간이 이 상자에는 없습니다. 그래서 이 을 당신의 두개 위에 울리기 전에 길을 잃으십시오!"""
-_la_rnd_m2,dlg,EntryList/8/Text,0,"""무엇을 원하나, 직조공? 난 에블린과는 거래하지 않으니 너희 동족들이 있는 데로 가서 앉으시지. 이 부스에 우리 둘 다 앉을 자리는 없으니, 이 철퇴로 네 머리통을 깨기 전에 꺼지라고!"""
+_la_rnd_m2,dlg,EntryList/8/Text,0,"""무엇을 원하나, 위버? 난 에블린과는 거래하지 않으니 너희 동족들이 있는 데로 가서 앉으시지. 이 부스에 우리 둘 다 앉을 자리는 없으니, 이 철퇴로 네 머리통을 깨기 전에 꺼지라고!"""
 _la_rnd_m2,dlg,EntryList/9/Text,0,"""젠장, 냄새가 지독하군. 루비 구역에서 너희를 냄새쟁이라고 부르는 것도 당연해. 난 사적인 칸에 있으니 방해하지 말라고. 이 철퇴로 네 머리를 후려치기 전에 꺼져!"""
 _la_rnd_m2,dlg,EntryList/10/Text,0,"""귀족 양반, 당신이 앉을 자리 정도는 따로 있지 않나? 내가 사적인 방에 있으며 방해받고 싶지 않다는 게 안 보이나. 내 철퇴가 당신 골통을 박살내기 전에 꺼지시지!"""
 _la_rnd_m2,dlg,EntryList/11/Text,0,"""거리 쪽에서 나한테 무슨 볼일이지? 내가 개인 부스에 있어 방해받고 싶지 않다는 게 안 보여? 이 메이스로 네 골통을 울리기 전에 꺼져!"""
@@ -8829,7 +8829,7 @@ _loom_rnd_m1,dlg,EntryList/22/Text,0,"""보로템프의 고향이라고 부르�
 _loom_rnd_m1,dlg,EntryList/23/Text,0,"""우리는 하나씩 도망쳤고, 더 많은 사람들이 돌보았던 것들이 이제 더럽고 끔찍한 나무에 의해 죽임을 당하면서 도망쳤다."""
 _loom_rnd_m1,dlg,EntryList/24/Text,0,"""내가 도망칠 때조차 집은 이미 숨어드는 덩굴과 사나운 버드나무에 잠식되고 있었습니다. 뿌리가 집 바닥을 뚫고 솟아올랐고, 가지들은 창문을 박살 내고 들어왔습니다."""
 _loom_rnd_m1,dlg,EntryList/25/Text,0,"""나는 Volothamp에서 탈출할 기회를 잡았을 때 몇 명의 마을 사람들이 남아 있었고, 내가 자란 숲에서 탈출했고,"
-_loom_rnd_m1,dlg,EntryList/27/Text,0,"<CUSTOM1004>푸르디가 손에 들고 있던 무언가가 순식간에 사라지더니, 이야기를 하는 사람에게서 슬그머니 멀어진다. 듣는 척하며 고개를 끄덕이다가 눈이 마주치자 미소를 짓는다."
+_loom_rnd_m1,dlg,EntryList/27/Text,0,<CUSTOM1004>푸르디는 손에 든 무언가를 재빨리 감추고 이야기를 하는 사람에게서 슬그머니 멀어진다. 듣는 척하며 고개를 끄덕이다가 눈이 마주치자 미소를 짓는다.
 _loom_rnd_m1,dlg,EntryList/28/Text,0,"""아, 내 말은 그렇단 말이지, 정말 그래. 거리에서 몇몇이 떠들어대는 이야기이긴 하지만, 여기 퍼디는 이런 기막힌 이야기는 들어본 적이 없단 말이지! 계속해 보라고, 내 말이 맞으니까!"""
 _loom_rnd_m1,dlg,EntryList/29/Text,0,<CUSTOM1004> 푸르디는 당신에게 웃으며 눈을 깜빡이지만 나머지 둘은 눈치채지 못한다.
 _loom_rnd_m1,dlg,EntryList/30/Text,0,"""또 만나서 반가워."""
@@ -8876,11 +8876,11 @@ _loom_rnd_m2,dlg,EntryList/0/Text,0,<CUSTOM1004>거리 한복판에 다크 초�
 _loom_rnd_m2,dlg,EntryList/1/Text,0,"<CUSTOM1004> 그의 눈이 네 다인어 지갑으로 가더니, 당신 뒤를 빠르게 돌아보며 누가 다가오는 것을 지켜보는 것처럼 보입니다."
 _loom_rnd_m2,dlg,EntryList/2/Text,0,"""네 허리 에 매달려 있는 그 덩어리 를 보아라. 네 다이너 들 이 너무 잘 울리는데, 내 귀 에는 환영 의 노래 가 들려요!"""
 _loom_rnd_m2,dlg,EntryList/3/Text,0,"""내 귀에는 짤랑거리는 소리로 들리는군."""
-_loom_rnd_m2,dlg,EntryList/4/Text,0,<CUSTOM1004>하플링 남자가 마치 마지막 식사에서 남은 맛이라도 음미하듯 손가락을 핥는다. 그의 왼쪽 눈이 당신을 향한다.
+_loom_rnd_m2,dlg,EntryList/4/Text,0,<CUSTOM1004>하플링 남자가 마치 지난번에 먹고 남은 게라도 맛보듯 손가락을 핥는다. 그의 왼쪽 눈이 당신을 향한다.
 _loom_rnd_m2,dlg,EntryList/5/Text,0,"""네 다이너 지갑은 알마라이벤에 온 건 우리와 싸우기 위해서가 아니었나 봅니다."""
 _loom_rnd_m2,dlg,EntryList/6/Text,0,"""시간을 절약해줘요? 여기 남쪽으로 몇 거리에 메랄드 워드에서 빌라를 원해요""."
 _loom_rnd_m2,dlg,EntryList/8/Text,0,"""그리고 길바닥에 앉아 있는 게 잭스 너한테 무슨 도움이 된다는 거냐? 아직도 머리 위에 지붕조차 없잖아?"""
-_loom_rnd_m2,dlg,EntryList/11/Text,0,<CUSTOM1004>하플링 남자가 마치 마지막 식사에서 남은 맛이라도 음미하듯 손가락을 핥는다. 그의 왼쪽 눈이 당신을 향한다.
+_loom_rnd_m2,dlg,EntryList/11/Text,0,<CUSTOM1004>하플링 남자가 마치 지난번에 먹고 남은 게라도 맛보듯 손가락을 핥는다. 그의 왼쪽 눈이 당신을 향한다.
 _loom_rnd_m2,dlg,EntryList/13/Text,0,거리에서 우리를 인정해주셔서 다행입니다.
 _loom_rnd_m2,dlg,ReplyList/0/Text,0,계속해.
 _loom_rnd_m2,dlg,ReplyList/1/Text,0,계속해.
@@ -9075,7 +9075,7 @@ _marlo,dlg,EntryList/34/Text,0,"<CUSTOM1004> 교환을 마치고 Marlo는 다시
 _marlo,dlg,EntryList/35/Text,0,"""내가 거리의 길드들에게 네 머리에 현상금이 걸렸다고 소문을 내면 너는 이 도시에서 하룻밤도 버티지 못할 걸. 너도 그건 원치 않겠지?"""
 _marlo,dlg,EntryList/36/Text,0,<CUSTOM1004> 마르로는 조각된 조각상을 길게 들여다보고 잠시 미간을 찌푸린다.
 _marlo,dlg,EntryList/37/Text,0,<CUSTOM1004>거래를 마쳤지만 마를로의 표정을 보니 당신에게 감명받지 않은 듯합니다.
-_marlo,dlg,EntryList/38/Text,0,"""이미 오래전에 끝냈어야 할 일을 남에게 시키다니 내가 미쳤지. 좋아, 가져가라. 요청대로 60 디나르다. 자, 당장 그 피묻은 조각상을 이리 내놔!"""
+_marlo,dlg,EntryList/38/Text,0,"""이미 오래전에 끝냈어야 할 일을 남에게 시키다니 내가 미쳤지. 좋아, 가져가라. 요청대로 60 디나르다. 자, 당장 그 빌어먹을 조각상을 이리 내놔!"""
 _marlo,dlg,EntryList/39/Text,0,<CUSTOM1004>마를로는 갑자기 머리와 등을 뒤로 젖히며 뱃속까지 울리는 폭소를 터뜨린다.
 _marlo,dlg,EntryList/41/Text,0,"""좋아, 좋아. 주머니에 더 5디나르를 넣어주마. 그렇게 되면 서비스비는 총 25디나르가 되겠구나."""
 _marlo,dlg,EntryList/42/Text,0,"<CUSTOM1004> 교환을 마치고 Marlo는 또 다른 5 다이너를 잃었지만, 이제 아내에게 선물할 수 있어 행복해 보인다."
@@ -9451,7 +9451,7 @@ _meram,dlg,EntryList/4/Text,0,"""무슨 게으른 늙은 멍청이여! 항상 �
 _meram,dlg,EntryList/5/Text,0,"""소고, 소고, 자아, 자아, 이 <lad/lass>를 이레나의 방에서 꺼내라!"
 _meram,dlg,EntryList/6/Text,0,"<CUSTOM1004>소고는 잠에서 깨어나려는 듯 몸을 떨며, 짙은 안개 너머를 보는 것처럼 방 안을 둘러본다."
 _meram,dlg,EntryList/7/Text,0,"""뭐? 타니오디아, 정말 너야?"""
-_meram,dlg,EntryList/8/Text,0,"""잠꾸러기 오그레이! 나야 메람, 이 방을 같이 쓰는 사람 말이야! 여기에 침입자가 있으니까 당장 일어나서 <him/her>를 밖으로 끌어내!"""
+_meram,dlg,EntryList/8/Text,0,"""잠꾸러기 오우거! 나야 메람, 이 방을 같이 쓰는 사람 말이야! 여기에 침입자가 있으니까 당장 일어나서 <him/her>를 밖으로 끌어내!"""
 _meram,dlg,EntryList/10/Text,0,"""이 <lad/lass>는 숄의 여주인으로부터 통행을 허가받았습니다. 협조해 주시죠, 메람. 다시 채찍질당하는 걸 보고 싶진 않으실 테니까요. 그럼 실례가 안 된다면, 난 다시 자러 가겠습니다."""
 _meram,dlg,EntryList/11/Text,0,"""사울의 주머니에 의해 정해졌습니까? 불가능합니다. 나는 항상 생각의 방의 보안 요원이기 때문에 그런 소식을 처음 듣습니다!"""
 _meram,dlg,EntryList/12/Text,0,<CUSTOM1004> 그 순간 군인이 도착하여 메람 옆에 서서 말린 종이를 전달합니다.
@@ -9495,7 +9495,7 @@ _mr_rnd_f1,dlg,EntryList/9/Text,0,"""네가 원하는 대로 되길 바란다면
 _mr_rnd_f1,dlg,EntryList/14/Text,0,"<CUSTOM1004>자에르가 가슴 위로 검을 교차시키고 깊게 고개 숙여 인사한 뒤, 그 자세를 몇 초 동안 유지합니다."
 _mr_rnd_f1,dlg,EntryList/15/Text,0,"""당신은 강력한 사회를 주장하지만, 높은 탑의 색을 입지 않는군. 저는 그 표지가 잘 기억나는데, 제가 사랑했던 마지막 남자는 아우렌 위버협회의 회원이었기 때문이다."""
 _mr_rnd_f1,dlg,EntryList/16/Text,0,"""아우렌 위버 협회의 일원이라면, 높은 탑의 일원을 다시 만나 영광이라는 걸 알아 두시오. 내 앞에 서 계신 것만으로도 큰 영광이오."""
-_mr_rnd_f1,dlg,EntryList/17/Text,0,"""당신은 제가 가끔 휘두르는 이 단순한 검보다 훨씬 더 막대한 힘을 지니고 있습니다. 아우렌 직조사 협회와 하이 타워에 대한 제 존경심은 지극합니다. 제 검은 당신의 것입니다, 아우렌."""
+_mr_rnd_f1,dlg,EntryList/17/Text,0,"""당신은 제가 가끔 휘두르는 이 단순한 검보다 훨씬 더 막대한 힘을 지니고 있습니다. 아우렌 위버 협회와 하이 타워에 대한 제 존경심은 지극합니다. 제 검은 당신의 것입니다, 아우렌."""
 _mr_rnd_f1,dlg,EntryList/19/Text,0,"""당신은 아주 독특한 스타일을 입고 있습니다. 제 <Lord/Lady>, 저는 수년 동안 보지 못했던 스타일을 입고 있습니다. 당신의 옷의 어두운 그림자는 루비 붉은 바다에서 환영합니다""."
 _mr_rnd_f1,dlg,EntryList/20/Text,0,"""나는 야에르입니다. 5명의 사냥꾼의 일원입니다"". ""예스페크에서 온 단체입니다."
 _mr_rnd_f1,dlg,EntryList/21/Text,0,<CUSTOM1004> 그녀는 잠시 멈추어 당신 주변의 공기를 맡고 계속합니다.
@@ -9511,12 +9511,12 @@ _mr_rnd_f1,dlg,EntryList/30/Text,0,"""당신이 아시다시피, 나는 어린 �
 _mr_rnd_f1,dlg,EntryList/31/Text,0,"""여행 중 아우렌 직조공 협회 회원을 만났어요. 시간이 흐르면서 우리는 사랑에 빠졌고, 그 사랑으로 그는 제게 마음을 열고 아우렌의 방식을 알려주었습니다."""
 _mr_rnd_f1,dlg,EntryList/32/Text,0,"달리시스는 아버지를 이 세계로 다시 불러왔고, 어머니와 저는 그가 저희를 혼자 남기기 전에 작별 인사를 할 수 있도록 했습니다."
 _mr_rnd_f1,dlg,EntryList/33/Text,0,"""몇 일 동안 아버지는 어머니와 나에게 자신의 생각을 나누어 주셨습니다. 어머니는 모든 것을 즉시 이해하지 못했지만, 칼리자스는 인내심을 가지고 죽은 사람들의 땅과의 연관성을 이해하는 데 우리 둘 다 도움을 주셨습니다."""
-_mr_rnd_f1,dlg,EntryList/34/Text,0,"""당신은 제가 가끔 휘두르는 이 단순한 검보다 훨씬 더 막대한 힘을 지니고 있습니다. 아우렌 직조사 협회와 하이 타워에 대한 제 존경심은 지극합니다. 제 검은 당신의 것입니다, 아우렌."""
+_mr_rnd_f1,dlg,EntryList/34/Text,0,"""당신은 제가 가끔 휘두르는 이 단순한 검보다 훨씬 더 막대한 힘을 지니고 있습니다. 아우렌 위버 협회와 하이 타워에 대한 제 존경심은 지극합니다. 제 검은 당신의 것입니다, 아우렌."""
 _mr_rnd_f1,dlg,EntryList/36/Text,0,"""이봐, 길거리 사람. 뭘 원하지? 안타깝지만 디나르도 옷가지도 줄 수 없어."""
 _mr_rnd_f1,dlg,EntryList/37/Text,0,<CUSTOM1004> 어두운 눈은 당신을 지켜보고 있습니다.
 _mr_rnd_f1,dlg,EntryList/38/Text,0,"""웨어포크 공동체의 일원을 구별하는 가장 좋은 방법은 그들이 뿜어내는 냄새를 맡는 것입니다. 쓰레기, 소변, 하수 냄새가 뒤섞인 냄새죠. 하지만 그것만으로는 군중 속에서 그들을 찾아내기에 충분하지 않을 때도 있습니다."""
 _mr_rnd_f1,dlg,EntryList/39/Text,0,"""지나다니는 사람 중 상당수가 웨어포크와 똑같은 냄새를 풍기니, 은 목걸이를 들고 다니는 것이 상책입니다. 만약 누군가 당신을 은근히 피하려고 핑계를 대기 시작한다면, 그가 웨어포크 무리일 가능성이 큽니다."""
-_mr_rnd_f1,dlg,EntryList/40/Text,0,"""예스페크를 탈출한 사람들로부터 성장하고 있는 공동체입니다. 우리 도시에서는 다섯 사냥꾼이 그들의 수를 완전히 멸절시켰다고, 그렇게 생각했었죠."""
+_mr_rnd_f1,dlg,EntryList/40/Text,0,"""예스페크를 탈출한 사람들로부터 성장하고 있는 공동체입니다. 우리 도시에서는 다섯 사냥꾼이 그들을 전부 없앴다고, 그렇게 생각했었죠."""
 _mr_rnd_f1,dlg,EntryList/41/Text,0,"""한 소규모 집단이 알마라이벤에 도착했고, 다시 상승하기 시작했으며, 아마도 숫자를 늘려 예스펙을 점령하기 위한 군대를 키울 것 같아."""
 _mr_rnd_f1,dlg,EntryList/42/Text,0,"""우리가 이 위르폴크들이 아이들을 감염시켰다고 생각한다. 어린이들은 도시에서 무사히 지나가는 것이 더 쉬워지기 때문이다. 심지어 나조차 어린 아이의 목을 찌르지 못했다."""
 _mr_rnd_f1,dlg,EntryList/43/Text,0,"""5명의 사냥꾼들은 이런 일이 일어나도록 허락하지 않을 것이며 그들의 더러운 것이 알브라이벤의 거리에서 흘러나오지 않을 것입니다. 우리는 그들을 사냥하고 barabara를 한 번 더 깨끗하게 만들 것입니다""."
@@ -9758,7 +9758,7 @@ _mr_rnd_f3,dlg,EntryList/22/Text,0,"""네?"""
 _mr_rnd_f3,dlg,EntryList/23/Text,0,"""내 뒤를 따르지 마!"""
 _mr_rnd_f3,dlg,EntryList/25/Text,0,"""Hey there again <mister/missus>, I see the rounds. 여기 쇼핑을 하거나, 군중들과 어울리려고요?"""
 _mr_rnd_f3,dlg,EntryList/26/Text,0,"""아라는 어떻게 지내? 아직도 악령들 때문에 골치야? 상관없어, 그 여자는 꺾이지 않는 사람이니 괜찮을 거야."""
-_mr_rnd_f3,dlg,EntryList/27/Text,0,"""머물면서 수다라도 떨고 싶지만 시장에서 돈을 벌어야 해서 말이지. 나중에 보겠다고, 응?"""
+_mr_rnd_f3,dlg,EntryList/27/Text,0,"""여기 남아 얘기하고 싶지만 시장에서 디나르를 벌어야 해서 말이지. 또 보자고, 응?"""
 _mr_rnd_f3,dlg,EntryList/28/Text,0,<CUSTOM1004>Firien은 거리에서 일하면서 눈을 깜빡인다.
 _mr_rnd_f3,dlg,ReplyList/0/Text,0,계속해.
 _mr_rnd_f3,dlg,ReplyList/1/Text,0,계속해.
@@ -9795,7 +9795,7 @@ _mr_rnd_f4,dlg,EntryList/1/Text,0,"<CUSTOM1004> 긴 은색 자이퍼는 각 부�
 _mr_rnd_f4,dlg,EntryList/2/Text,0,"<CUSTOM1004> 그녀의 몸 주위에 푸른색과 부드러운 모양의 천을 감싸고, 치명적인 곡선을 강조합니다. 그녀의 의복은 그녀의 어깨 중 한 쪽에 있는 멋진 문신으로 끝납니다."
 _mr_rnd_f4,dlg,EntryList/3/Text,0,<CUSTOM1004>그녀는 너를 향해 머리카락을 튕기며 입술을 안으로 말아 올린다.
 _mr_rnd_f4,dlg,EntryList/4/Text,0,"""좋은 저녁이에요, 손님. 모험을 찾으시나요, 아니면 그저 가벼운 즐거움을 원하시나요? 전 비단처럼 부드럽고, 매우 유연하며 다재다능하답니다."""
-_mr_rnd_f4,dlg,EntryList/5/Text,0,"""네 볼일을 끝내고 나면, 고양이처럼 앙탈을 부리며 더 달라고 애원하게 만들어 주지."""
+_mr_rnd_f4,dlg,EntryList/5/Text,0,"""내가 손을 보고 나면 넌 새끼 고양이처럼 그르렁거리며 한 번 더 해 달라고 돌아올걸."""
 _mr_rnd_f4,dlg,EntryList/6/Text,0,"""플레이하고 싶니?"""
 _mr_rnd_f4,dlg,EntryList/7/Text,0,"""그래서 왜 나를 귀찮게 하지?"""
 _mr_rnd_f4,dlg,EntryList/8/Text,0,"""웬드라, 그 좆같은 램프 워커, 오래전에 못 봤어, 덕분에 기분이 좋아졌어!"""
@@ -10228,7 +10228,7 @@ _mr_rnd_m5,dlg,ReplyList/15/Text,0,계속해.
 _mr_rnd_m5,dlg,ReplyList/16/Text,0,계속해.
 _mr_rnd_m5,dlg,ReplyList/17/Text,0,네 이름이 뭐야?
 _mr_rnd_m5,dlg,ReplyList/18/Text,0,계속해.
-_mr_rnd_m6,dlg,EntryList/2/Text,0,"""나는 에베레스카의 케델라스벤의 첫째 아들이자 일곱 첨탑의 상인인 파리우의 아들 엘토리안이다. 가을의 온기가 그대와 함께하길."""
+_mr_rnd_m6,dlg,EntryList/2/Text,0,"""나는 에베레스카의 케델라스벤의 첫째 아들이자 이리에아보르 일곱 첨탑의 상인인 파리우의 아들 엘토리안이다. 가을의 온기가 그대와 함께하길."""
 _mr_rnd_m6,dlg,EntryList/3/Text,0,<CUSTOM1004>엘토리안은 당신을 지켜보고 있습니다. 그의 손가락이 떨리며 칼집에서 불과 몇 인치 떨어져 있습니다.
 _mr_rnd_m6,dlg,EntryList/4/Text,0,"""아마도. 비록 내가 말했듯이, 웬드라가 그날 밤에 본 것 외에는 아무 근거가 없다. 만약 당신이 이를 감당할 수 있다면, 웬드라의 집에 가서 그녀를 찾아볼 수 있지만, 그것이 큰 도움이 되지는 않을 것이다."""
 _mr_rnd_m6,dlg,EntryList/5/Text,0,"""나는 몇 밤 전에 여기를 지나갔지만, 그녀의 형제는 나를 만나게 해주지 않았다. 그는 나를 알고 있고, 내가 하는 일에 대해 별로 좋아하지 않아."""
@@ -10243,7 +10243,7 @@ _mr_rnd_m6,dlg,EntryList/13/Text,0,"""7개의 스파이어들 그룹과 함께 �
 _mr_rnd_m6,dlg,EntryList/14/Text,0,"""나는 그 이후로 그를 찾았지만 아직 운이 좋지 않았다. 그렇게 오래 전 일이었으니, 군중의 얼굴을 기억할 수 있는 사람을 찾는 것이 어렵다."""
 _mr_rnd_m6,dlg,EntryList/16/Text,0,"""숲의 만연이 오늘 저녁에 저를 영광스럽게 하고 있습니다. 알브라이벤의 거리에서 비슷한 피를 가진 사람들을 만나기는 드물습니다""."
 _mr_rnd_m6,dlg,EntryList/18/Text,0,"""숲의 영역의 손길이 오늘 밤 나를 영광스럽게 하는군요. 알마라이벤 거리에서 엘프의 피를 지닌 이를 만나기는 드문 일입니다."""
-_mr_rnd_m6,dlg,EntryList/19/Text,0,"""나는 에베레스카의 케델라스벤의 첫째 아들이자 일곱 첨탑의 상인인 파리우의 아들 엘토리안이다. 가을의 온기가 그대와 함께하길."""
+_mr_rnd_m6,dlg,EntryList/19/Text,0,"""나는 에베레스카의 케델라스벤의 첫째 아들이자 이리에아보르 일곱 첨탑의 상인인 파리우의 아들 엘토리안이다. 가을의 온기가 그대와 함께하길."""
 _mr_rnd_m6,dlg,EntryList/22/Text,0,<CUSTOM1004> 엘토리안은 손가락을 흔들며 다시 한 번 당신을 살펴보는 중입니다.
 _mr_rnd_m6,dlg,EntryList/23/Text,0,"""나를 용서해 주지만, 알브라이벤에 있는 다른 사회와 대결한 것은 친절하지 않았습니다. 아우렌에 대해 전 들어본 적이 없지만, 의심의 여지없이, 당신은 사회에 좋은 봉사입니다""."
 _mr_rnd_m6,dlg,EntryList/26/Text,0,"""아마도. 비록 내가 말했듯이, 웬드라가 그날 밤에 본 것 외에는 아무 근거가 없다. 만약 당신이 이를 감당할 수 있다면, 웬드라의 집에 가서 그녀를 찾아볼 수 있지만, 그것이 큰 도움이 되지는 않을 것이다."""
@@ -10408,7 +10408,7 @@ _noble3,dlg,EntryList/108/Text,0,"""그뿐만 아니라 포 문즈 무역회사�
 _noble3,dlg,EntryList/109/Text,0,"""네 개 길드를 들쑤시고 다니던 그 새로 온 친구였을 거야. 자기를 뭐라고 불렀더라?"""
 _noble3,dlg,EntryList/110/Text,0,"""남자가 도둑질한 것에 대해 누가 말했을까요? 저는 리리가 그랬다고 생각합니다. 그녀는 그런 도둑질을 할 수 있는 은혜와 기술을 가진 유일한 사람입니다""."
 _noble3,dlg,EntryList/111/Text,0,"뉴엘, 네가 파데를 언급한 것 같군. 모든 협회는 그를 잡기 위해 노력하고 있다..."
-_noble3,dlg,EntryList/112/Text,0,"""…혹은 그녀일 수도 있지! 페이드는 당신이 아는 여성일 수도 있어. 페이라는 이 인물이 누구인지 확실히 알기 전까지는, 페이드가 여성일 가능성을 부정할 수 없어!"""
+_noble3,dlg,EntryList/112/Text,0,"""…혹은 그녀일 수도 있지! 페이드는 여성일 수도 있다는 말이야. 페이드라는 이 인물이 누구인지 확실히 알기 전까지는, 페이드가 여성일 가능성을 부정할 수 없어!"""
 _noble3,dlg,EntryList/113/Text,0,"""자, 우리의 추측으로 <lad/lass>를 지루하게 만들지는 말자고. 확실하게 아는 사람은 없는 것 같지만, 최근 들어 거리에 흉흉한 소문이 돌고 있어. 모두가 붉은 루비의 이야기를 알고 있지."""
 _noble3,dlg,EntryList/114/Text,0,"""이것은 들어보는 버전에 따라 달라집니다. 길가에서 이 이야기를 들려주는 사람들에게는 절대적으로 싫은 결과가 될 것입니다."""
 _noble3,dlg,EntryList/115/Text,0,"""저것들... 저 거리의 인간들! 옷차림과 냄새가 저 모양인데 어떻게 높은 사람들에게 가까이 갈 수 있다는 말인가? 주변에 파리 떼가 들끓는군. 생각만 해도 속이 울렁거려!"""
@@ -10894,7 +10894,7 @@ _purdee,dlg,EntryList/107/Text,0,"""당신은 혼자 있는거야, 네?"""
 _purdee,dlg,EntryList/110/Text,0,"""당신은 혼자 있는거야, 네?"""
 _purdee,dlg,EntryList/113/Text,0,"""당신은 혼자 있는거야, 네?"""
 _purdee,dlg,EntryList/115/Text,0,"<CUSTOM1004> 푸르디가 당신을 향해 뛰어오르며, 작은 발걸음이 모래길을 헤치고, 그는 당신 앞에 굳게 서서 숨을 돌린다."
-_purdee,dlg,EntryList/117/Text,0,"""거리에선 도시에 아우렌이 있다는 소문이 돌고 있더라고. 그 사람들 중 몇은 네 자신과 꼭 닮은 특징들을 말하고 있더라니구 <lad/lass>!"""
+_purdee,dlg,EntryList/117/Text,0,"""거리에선 도시에 아우렌이 있다는 소문이 돌고 있더라고. 그 사람들 중 몇은 네 자신과 꼭 닮은 특징들을 말하고 있었다고 <lad/lass>!"""
 _purdee,dlg,EntryList/118/Text,0,"""자신의 일에 개입하는 것은 일반적으로 피하는 편이지만, 파디 여기서는 그런 일은 당신이 원하지 않을 수도 있는 문제와 관련된 것일 수 있으니 주의해야 한다. 이런 일에 개입하게 되면 문제로 번지기 십상이다."""
 _purdee,dlg,EntryList/121/Text,0,<CUSTOM1004> 푸르디가 당신을 향해 다가오며 불안한 표정을 짓고 있습니다. 그의 눈은 활기차게 움직이며 주변의 그림자와 물체들을 빠르게 살피고 있습니다.
 _purdee,dlg,EntryList/124/Text,0,<CUSTOM1004> 푸르디가 저주하고 하늘을 바라보고 마치 떨어지는 것을 기대하는 것처럼
@@ -11328,10 +11328,10 @@ _re_rnd_m3,dlg,ReplyList/47/Text,0,계속해.
 _re_rnd_m3,dlg,ReplyList/48/Text,0,계속해.
 _re_rnd_m3,dlg,ReplyList/49/Text,0,계속해.
 _re_rnd_m4,dlg,EntryList/0/Text,0,"""좋아, 나는 당신이 될 수 있는 좋은 '말하고있다! 텀블우드 자크스 그리고 무슨 이름을 내가 거기 호출 '나는 할거야 <lad/lass>?"""
-_re_rnd_m4,dlg,EntryList/1/Text,0,"<CUSTOM201> 및 텀블우드 잭스! 내가 말하자면 아주 멋진 어감이군! 좀 이상하고, 그런 이름은 전에도 들어본 적이 없지만 그래도 어떻게든 잘 해내고 있잖아!"
-_re_rnd_m4,dlg,EntryList/2/Text,0,"<CUSTOM201> 및 텀블우드 잭스! 내가 말하자면 아주 멋진 어감이군! 좀 이상하고, 그런 이름은 전에도 들어본 적이 없지만 그래도 어떻게든 잘 해내고 있잖아!"
-_re_rnd_m4,dlg,EntryList/3/Text,0,"<CUSTOM201> 및 텀블우드 잭스! 내가 말하자면 아주 멋진 어감이군! 좀 이상하고, 그런 이름은 전에도 들어본 적이 없지만 그래도 어떻게든 잘 해내고 있잖아!"
-_re_rnd_m4,dlg,EntryList/4/Text,0,"<CUSTOM201> 및 텀블우드 잭스! 내가 말하자면 아주 멋진 어감이군! 좀 이상하고, 그런 이름은 전에도 들어본 적이 없지만 그래도 어떻게든 잘 해내고 있잖아!"
+_re_rnd_m4,dlg,EntryList/1/Text,0,"""<CUSTOM201>와 텀블우드 잭스! 내가 말하자면 아주 멋진 어감이군! 좀 이상하고, 그런 이름은 전에도 들어본 적이 없지만 그래도 어떻게든 잘 해내고 있잖아!"""
+_re_rnd_m4,dlg,EntryList/2/Text,0,"""<CUSTOM201>와 텀블우드 잭스! 내가 말하자면 아주 멋진 어감이군! 좀 이상하고, 그런 이름은 전에도 들어본 적이 없지만 그래도 어떻게든 잘 해내고 있잖아!"""
+_re_rnd_m4,dlg,EntryList/3/Text,0,"""<CUSTOM201>와 텀블우드 잭스! 내가 말하자면 아주 멋진 어감이군! 좀 이상하고, 그런 이름은 전에도 들어본 적이 없지만 그래도 어떻게든 잘 해내고 있잖아!"""
+_re_rnd_m4,dlg,EntryList/4/Text,0,"""<CUSTOM201>와 텀블우드 잭스! 내가 말하자면 아주 멋진 어감이군! 좀 이상하고, 그런 이름은 전에도 들어본 적이 없지만 그래도 어떻게든 잘 해내고 있잖아!"""
 _re_rnd_m4,dlg,EntryList/5/Text,0,"""<FirstName>과 텀블우드 자크! 내가 그렇게 말한다면 참 잘 어울리는 이름이군!"""
 _re_rnd_m4,dlg,EntryList/6/Text,0,"""<FirstName>과 텀블우드 자크! 내가 그렇게 말한다면 참 잘 어울리는 이름이군!"""
 _re_rnd_m4,dlg,EntryList/7/Text,0,<CUSTOM1004> 텀블우드는 옆에 서 있는 남자에게 손짓한다.
@@ -11475,7 +11475,7 @@ _re_rnd_m5,dlg,EntryList/1/Text,0,"""요시, 카르가와 대화할 수 있는 �
 _re_rnd_m5,dlg,EntryList/4/Text,0,"""로비 부근의 요쉬, 냄새가 나지 않나요?"" ""로비 부근은 냄새가 나지 않나요?"" ""로비 부근은 냄새가 나지 않나요?"""
 _re_rnd_m5,dlg,EntryList/5/Text,0,"""요시를 잃어버리기라도 했나?"""
 _re_rnd_m5,dlg,EntryList/6/Text,0,"""카르가가 어디 출신인지는 네 알 바 아니다. 카르가는 네놈한테 묻지 않았으니, 네놈도 카르가한테 묻지 마라."""
-_re_rnd_m5,dlg,EntryList/7/Text,0,"""루비 구역의 카르가는 요쉬에게 인사하지 않는다! 요쉬는 냄새나는 녀석들과 함께 산다. 카르가는 냄새나는 녀석들이 싫다!"""
+_re_rnd_m5,dlg,EntryList/7/Text,0,"""카르가는 루비 구역에서 온 너한테 인사 안 한다! 너는 냄새나는 녀석들과 함께 산다. 카르가는 냄새나는 녀석들이 싫다!"""
 _re_rnd_m5,dlg,EntryList/8/Text,0,"로비 워드는 여행에 안전하지 않아야 한다. 카가 사업은 요쉬 사업이 아니다!"""
 _re_rnd_m5,dlg,EntryList/9/Text,0,<CUSTOM1004> 하프엘프가 당신을 쳐다보며 고개를 끄덕인다.
 _re_rnd_m5,dlg,EntryList/11/Text,0,"""내가 도와줄 게 있어?"""
@@ -12200,7 +12200,7 @@ _rnd_thief_walk1,dlg,ReplyList/27/Text,0,안녕하세요
 _rope,dlg,EntryList/0/Text,0,<CUSTOM1004>선박 측면을 따라 밧줄이 늘어져 있다.
 _rope,dlg,ReplyList/0/Text,0,배에 머물러라
 _rope,dlg,ReplyList/1/Text,0,내려가세요.
-_rs_rnd_f1,dlg,EntryList/0/Text,0,<CUSTOM1004>슬프고 지쳐 보이는 얼굴이 당신을 올려다봅니다. 마치 누군가에 의해 벽돌 건물 위로 끌려간 것처럼 얼굴에 흙먼지와 딱지가 가득합니다.
+_rs_rnd_f1,dlg,EntryList/0/Text,0,<CUSTOM1004>슬프고 지쳐 보이는 얼굴이 당신을 올려다봅니다. 마치 누군가에 의해 벽돌 벽에 얼굴이 쓸리도록 끌려다닌 것처럼 얼굴에 흙먼지와 딱지가 가득합니다.
 _rs_rnd_f1,dlg,EntryList/2/Text,0,"""무엇을 원하십니까?"""
 _rs_rnd_f1,dlg,EntryList/3/Text,0,"""그건 내가 기분이 좋지 않기 때문 입니다. 거리에서 살거나 음식을 구부짖거나, 옛 친구 들 이 당신 을 인정 하기 위해 머리를 돌리지 않고 지나가는 것 을 해 보십시오""."
 _rs_rnd_f1,dlg,EntryList/4/Text,0,<CUSTOM1004>#################################
@@ -12642,7 +12642,7 @@ _rs_rnd_m6,dlg,EntryList/3/Text,0,"""꺼져, 이 이방인아! 네가 여기서 
 _rs_rnd_m6,dlg,ReplyList/0/Text,0,계속해.
 _rs_rnd_m6,dlg,ReplyList/1/Text,0,계속해.
 _rs_rnd_m6,dlg,ReplyList/2/Text,0,안녕하세요
-_rs_rnd_m7,dlg,EntryList/0/Text,0,<CUSTOM1004>금발의 곱슬머리가 이 남자의 얼굴을 감싸며 그의 날카로운 푸른 눈을 돋보이게 한다. 그의 로브는 알마라이벤에서 만들어지지 않은 천과 바느질로 되어 있다. 당신이 다가가자 그는 나무 지팡이에 몸을 기대다.
+_rs_rnd_m7,dlg,EntryList/0/Text,0,<CUSTOM1004>금발의 곱슬머리가 이 남자의 얼굴을 감싸며 그의 날카로운 푸른 눈을 돋보이게 한다. 그의 로브는 알마라이벤에서 만들어지지 않은 천과 바느질로 되어 있다. 당신이 다가가자 그는 나무 지팡이에 몸을 기댄다.
 _rs_rnd_m7,dlg,EntryList/1/Text,0,<CUSTOM1004>그가 공용실을 천천히 훑어본다.
 _rs_rnd_m7,dlg,EntryList/2/Text,0,"킹스 코트 근처에 있는 야생 쓰나미에 도착했지만, 내가 들은 바에 따르면, 선장은 며칠 동안 보이지 않았습니다."
 _rs_rnd_m7,dlg,EntryList/3/Text,0,"""나는 가끔 팀원들과 확인하지만 그들은 계속해서 같은 말을 반복합니다."""
@@ -12905,7 +12905,7 @@ _rune,dlg,ReplyList/97/Text,0,계속해.
 _rune,dlg,ReplyList/98/Text,0,계속해.
 _rune,dlg,ReplyList/99/Text,0,계속해.
 _rune,dlg,ReplyList/100/Text,0,안녕하세요
-_runshop_villa,dlg,EntryList/0/Text,0,"<CUSTOM1004>한 인간 여성이 카운터로 다가오는 당신을 향해 고개를 끄덕이며 친절하게 인사를 건네다. 러너의 상점 곳곳에는 종이 더미, 필기구, 책들과 봉인된 두루마리들이 널려 있다."
+_runshop_villa,dlg,EntryList/0/Text,0,"<CUSTOM1004>한 인간 여성이 카운터로 다가오는 당신을 향해 고개를 끄덕이며 친절하게 인사를 건넨다. 러너의 상점 곳곳에는 종이 더미, 필기구, 책들과 봉인된 두루마리들이 널려 있다."
 _runshop_villa,dlg,EntryList/2/Text,0,런너의 가게는 마법적인 링크 네트워크로 연결되어 있어 스크롤 메시지가 거대한 거리에서도 전달되고 무한한 시간 동안 저장될 수 있습니다.
 _runshop_villa,dlg,EntryList/3/Text,0,"""당신의 개인 비밀번호는 항상 본인만 알고 있어야 하며, 러너스 숍에서 그 어떤 경우에도 다른 사람을 통해 개인 비밀번호를 묻는 일은 없습니다."""
 _runshop_villa,dlg,EntryList/4/Text,0,"""암호를 대야 하는 건 러너 상점에서 숫자 키패드 장치로 당신의 개인 메시지를 열 때뿐입니다."""
@@ -13026,7 +13026,7 @@ _shayla,dlg,EntryList/1/Text,0,"<CUSTOM1004> 간간이 머리카락을 쓰다듬
 _shayla,dlg,EntryList/2/Text,0,"<CUSTOM1004>희미한 푸른빛과 밝은 분홍빛 실타래가 조용히 그녀 주위를 돌며, 일정한 심장 박동처럼 따뜻한 노란빛으로 번쩍인다."
 _shayla,dlg,EntryList/4/Text,0,<CUSTOM1004> 당신은 미묘한 예술의 엮어꾼을 만났습니다.
 _shayla,dlg,EntryList/5/Text,0,<CUSTOM1004>밝은 청록색 눈이 시선을 사로잡는다. 가느다란 손가락이 그녀가 보던 지도의 한 부분을 두드리자 불꽃이 튀며 나중을 위해 그녀의 위치를 표시한다.
-_shayla,dlg,EntryList/6/Text,0,"<CUSTOM1004>그 눈은 아우렌의 모든 구성원을 둘러싸고 있는 마력장의 어두운 그림자를 따라 당신을 응시합니다. 그녀가 말할 때, 그녀의 목소리는 차분하면서도 얼음장처럼 차갑습니다."
+_shayla,dlg,EntryList/6/Text,0,"<CUSTOM1004>그 눈은 아우렌의 모든 구성원을 둘러싸고 있는 위브의 어두운 그림자를 따라 당신을 응시합니다. 그녀가 말할 때, 그녀의 목소리는 차분하면서도 얼음장처럼 차갑습니다."
 _shayla,dlg,EntryList/7/Text,0,"""결코 이 날이 새벽에 떠오르는 것을 본 적이 없습니다. 당신은 아우렌의 빛을 띠고 있습니다. 알마라이벤에서 사회적으로 환영받지 못한다는 것을 알고 계시나 봅니다."""
 _shayla,dlg,EntryList/10/Text,0,"""아직 말씀드리지 않았습니다. 네가 내 직물의 색을 알아보지 못하니, 이미 나는 알마라이벤 출신이 아니라는 걸 알고 있을 거라 생각합니다."""
 _shayla,dlg,EntryList/11/Text,0,"""아우렌, 당신이 나에게 줄 수 있는 위로는 아직 나타나지 않았다."""
@@ -13067,7 +13067,7 @@ _shayla,dlg,EntryList/58/Text,0,"""자원해?"""
 _shayla,dlg,EntryList/59/Text,0,"""우리는 <day/night>를 위해 여기서 휴식을 취하고, 우리가 어디로 가고 있는지 준비하는 시간을 좀 줘요. 우리가 올바른 방향으로 가고 있는지 확인하기 위해 지도를 검토해야 합니다""."
 _shayla,dlg,EntryList/60/Text,0,"<CUSTOM1004> 그녀는 지도를 꺼내 동굴 바닥에 펼쳐 놓고, 강을 따라가는 오래된 무역 경로를 따라 손가락을 따라가고 있습니다."
 _shayla,dlg,EntryList/61/Text,0,"""이번 경로는 우리가 따르게 되며, 이 경로는 바로 나이트워치 항구로 이끌 것입니다."""
-_shayla,dlg,EntryList/62/Text,0,"""나와 나는 안개의 선원들로부터 나이트워치 부두가 노예 상인들이 노예 화물을 보관하는 곳이라는 말을 들었습니다. 그곳에서 키라를 찾을 수 있기를 바랍니다."""
+_shayla,dlg,EntryList/62/Text,0,"""나라와 나는 안개의 선원들로부터 나이트워치 부두가 노예 상인들이 노예 화물을 보관하는 곳이라는 말을 들었습니다. 그곳에서 키라를 찾을 수 있기를 바랍니다."""
 _shayla,dlg,EntryList/64/Text,0,<CUSTOM1004> 샤일라가 불의 둥지를 뚫고 불꽃을 지켜보고 있습니다.
 _shayla,dlg,EntryList/66/Text,0,"<CUSTOM1004> 샤이라는 그녀의 대대를 들고 서서히 돌아다니며 포도나무, 둥근 뿌리, 둥근 가지의 섬세한 네트워크를 보여준다."
 _shayla,dlg,EntryList/67/Text,0,"""엠메크의 오원회에서 졸업했을 때, 날라와 나는 서로 하나가 되었지."""
@@ -13138,7 +13138,7 @@ _shayla,dlg,EntryList/138/Text,0,"""키라는 지난 두 날 동안 충분히 �
 _shayla,dlg,EntryList/139/Text,0,<CUSTOM1004> 키라가 쉬고 있는 곳에서 약한 울음소리가 나오고 그녀는 서서히 깨어납니다. 그녀의 눈에는 춤추는 불꽃이 비춰집니다.
 _shayla,dlg,EntryList/141/Text,0,"""키라! 상처가 생각보다 빨리 나았구나. 거기 누워서 쉬거라."""
 _shayla,dlg,EntryList/142/Text,0,"""이것은 <FirstName>입니다. <He/She>는 나이트워치 웨어프를 통과하는 데 도움을 주었고, 나는 나라에게 감사하며 혼자서는 할 수 없었습니다."""
-_shayla,dlg,EntryList/143/Text,0,"""이분은 <CUSTOM201>입니다. <He/She>이(가) 나이트워치 부두를 통과하는 걸 도와주셨어요. 날라에게 감사하며, 우리 힘만으로는 해내지 못했을 거예요."""
+_shayla,dlg,EntryList/143/Text,0,"""이분은 <CUSTOM201>입니다. <He/She>이(가) 나이트워치 부두를 통과하는 걸 도와주셨어요. 정말 감사해요. 날라와 저만으로는 해내지 못했을 거예요."""
 _shayla,dlg,EntryList/144/Text,0,"""키라, 무슨 일이 있었지?"
 _shayla,dlg,EntryList/145/Text,0,<CUSTOM1004> 캠프불 주변의 그림자가 어두워지자 키라가 팔꿈치를 기대며 이야기를 시작했다.
 _shayla,dlg,EntryList/146/Text,0,"""우리가 도착한 지 며칠 지나서 시작되었습니다. 처음에는 라무엘도 그저 짐승들이 사냥을 하며 부하 몇 명을 해친 정도로만 여겼지요."""
@@ -14194,11 +14194,11 @@ _sj_guard3,dlg,EntryList/15/Text,0,"""이상하네, 지난주에 새 하인을 �
 _sj_guard3,dlg,EntryList/16/Text,0,"""그럼 며칠 동안은 괜찮겠지, 그렇지? 하인들의 방은 동쪽 날개에 있고 당신은 서쪽 날개에 있으니까. 지금 이 구역은 명령에 따라 하인들의 출입이 금지되어 있어."""
 _sj_guard3,dlg,EntryList/17/Text,0,"""그야 뻔하지! 하인 방은 동관에 있고 당신은 서관에 있잖아. 지금은 명령에 따라 이 관은 하인 출입 금지야."""
 _sj_guard3,dlg,EntryList/19/Text,0,"""내 입은 무겁고 눈은 감겨 있지. 라프가 그 술병들을 기꺼이 나눠주기도 했고 마침 나도 술이 고팠던 참인데, 어서 해보라고."""
-_sj_guard3,dlg,EntryList/20/Text,0,"""방금 뭐라고 했어! 스프링윈 존스가 내린 명령은 반드시 지켜져야 하는 법이야. 알겠나? 당장 하녀들의 숙소로 돌려놔. 동쪽 날개에 있으니까 잊어버리지 말라고!"""
+_sj_guard3,dlg,EntryList/20/Text,0,"""이제 알았겠지! 스프링윈 존스가 지시를 받으면 그대로 따르는 법이야. 알겠나? 당장 하녀들의 숙소로 돌려놔. 동쪽 날개에 있으니까 잊어버리지 말라고!"""
 _sj_guard3,dlg,EntryList/21/Text,0,"""나는 동쪽 날개에서 해야 할 일이 많다고 확신합니다, 그래서 계속하세요""."
 _sj_guard3,dlg,EntryList/22/Text,0,"""스프링윈은 모든 사람을 서쪽 날개에서 벗어나도록 새로운 명령을 내렸다. 스프링윈이 매우 조심하고 있기 때문에 그의 개인 방에서 가치가 있는 것이 틀림없습니다""."
 _sj_guard3,dlg,EntryList/23/Text,0,"""나는 동쪽 날개에서 해야 할 일이 많다고 확신합니다, 그래서 계속하세요""."
-_sj_guard3,dlg,EntryList/24/Text,0,"""하인이 무슨 상관이야? 하인 숙소는 동쪽 날개에 있다고 내가 말했잖아! 당장 가지 않으면 직접 스프링윈 존스에게 보고하겠어!"""
+_sj_guard3,dlg,EntryList/24/Text,0,"""하인이 무슨 상관이야? 하인 숙소는 동쪽 구역에 있다고 내가 말했잖아! 당장 가지 않으면 직접 스프링윈 존스에게 보고하겠어!"""
 _sj_guard3,dlg,EntryList/25/Text,0,"""스프링윈은 요즘 매우 조심스럽게 행동하고 있다. 그는 모든 사람을 서쪽 날개 구역에 들이지 말라는 엄격한 명령을 내렸다. 분명 그의 개인실에 무언가 귀중한 것이 있는 게 틀림없다."""
 _sj_guard3,dlg,EntryList/26/Text,0,"""그래? 뾰족한 모자와 마법의 슬리퍼도 깜빡하고 안 가져왔나? 그 쿼터스태프를 들고 돌아다닌다고 내가 속을 줄 아나. 하인들이 언제부터 그런 걸 가졌지?"""
 _sj_guard3,dlg,EntryList/27/Text,0,<CUSTOM1004> 잔인한 미소가 경비자의 얼굴을 드리우고 있다.
@@ -14360,7 +14360,7 @@ _sj_guard4,dlg,EntryList/35/Text,0,"""그게 신경쓰지 마. 여기 몇 개의
 _sj_guard4,dlg,EntryList/37/Text,0,"""이것 덕분에 남은 <day/night>가 아주 빠르게 지나가겠군. 다시 한번 고맙네, <lad/lass>!"""
 _sj_guard4,dlg,EntryList/38/Text,0,"""당신이 내 몫까지 한 병씩 몰래 빼돌렸군! 이야 <lad/lass>, 이대로라면 우리 아주 멋진 협력 관계가 되겠는가! 오크 와인만 부탁했는데 오크 에일도 가져왔잖아."""
 _sj_guard4,dlg,EntryList/39/Text,0,"""좋아, 우리는 일정 금액의 다이너에 동의했음을 압니다. 하지만 이렇게 신중한 것에 대해 조금 더 추가해 드리겠습니다. 이것은 확실히 <day/night>를 날려버릴 것입니다!"""
-_sj_guard4,dlg,EntryList/43/Text,0,"""그건 신경 쓰지 마라. 여기 디나르가 있다. 총 30 디나르로, 네 친절에 대한 내 사비로 주는 일주일치 급급이다. 보아하니 <lad/lass>, 우리 경비병들이 다 나쁜 놈들은 아니란 말이지. 오크 포도주였으면 더 좋았겠지만 말이다."""
+_sj_guard4,dlg,EntryList/43/Text,0,"""그건 신경 쓰지 마라. 여기 디나르가 있다. 총 30 디나르로, 네 친절에 대한 내 사비로 주는 일주일 치 급료이다. 보아하니 <lad/lass>, 우리 경비병들이 다 나쁜 놈들은 아니란 말이지. 오크 포도주였으면 더 좋았겠지만 말이다."""
 _sj_guard4,dlg,EntryList/45/Text,0,"""이것 덕분에 남은 <day/night>가 아주 빠르게 지나가겠군. 다시 한번 고맙네, <lad/lass>!"""
 _sj_guard4,dlg,EntryList/48/Text,0,"""스프링윈이 네가 지하실에 있는 그의 재고에서 오크 에일을 훔쳤다는 걸 알게 되는 순간, 그는 나에 대한 일은 잊어버릴 거야. 네가 그랬던 것처럼 그의 경비견을 피해 다닌 건 내가 아니라고!"""
 _sj_guard4,dlg,EntryList/49/Text,0,"""그래, 그래! 우리 둘 다 스프링윈에게 찍혀서 좋을 게 하나도 없으니 이 일로 화낼 필요는 없어."""
@@ -14884,7 +14884,7 @@ _tiniodia,dlg,ReplyList/11/Text,0,계속해.
 _tiniodia,dlg,ReplyList/12/Text,0,안녕하세요
 _ts_board,dlg,EntryList/0/Text,0,<CUSTOM1004>이 게시판은 새롭고 오래된 낙서 광고와 취업 제안과 실종 신고로 꽉 차 있습니다. 몇몇은 눈에 띄는 것 같습니다.
 _ts_board,dlg,EntryList/1/Text,0,<CUSTOM1004> 이 게시판에 종이가 널려 있습니다.
-_ts_board,dlg,EntryList/2/Text,0,"""다르위엔 또는 다르라는 이름의 어린 소녀가 간절히 실종되었습니다. 그녀는 마지막으로 허벌로어의 별장에서 낡고 진흙투성이인 가죽 신발과 붉은빛이 도는 분홍색 반바지, 연보라색 상의를 입은 채 목격되었습니다."""
+_ts_board,dlg,EntryList/2/Text,0,"""다르위엔 또는 다르라는 이름의 어린 소녀가 실종되어 애타게 찾고 있습니다. 그녀는 마지막으로 허벌로어의 별장에서 낡고 진흙투성이인 가죽 신발과 붉은빛이 도는 분홍색 반바지, 연보라색 상의를 입은 채 목격되었습니다."""
 _ts_board,dlg,EntryList/3/Text,0,"""만약 당신이 그녀를 보았거나 정보를 가지고 있다면, 빌라의 거리에서 낮에 Annex에게 연락하십시오."""
 _ts_board,dlg,EntryList/4/Text,0,<CUSTOM1004> 이 문서는 다른 모든 것 위에 고정되어 있고 아무도 자신의 광고로 덮을 용기를 하지 않았습니다.
 _ts_board,dlg,EntryList/5/Text,0,"""곤경에 빠졌어? 알아서 해결해! 손님한테 바가지 썼다고 느껴? 알아서 해결해! 침 뱉고, 트림하고, 고함치고, 베고 다지고? 알아서 해결해!"""
@@ -14892,7 +14892,7 @@ _ts_board,dlg,EntryList/6/Text,0,"""블랙 샌드 알은 밤새 특별품입니�
 _ts_board,dlg,EntryList/7/Text,0,"""누군가를 죽이면, 당신은 엉망을 청소하고 이를 처리해야 합니다. 관리들은 당신의 엉망을 청소하지 않을 것입니다. 즐기십시오!"""
 _ts_board,dlg,EntryList/8/Text,0,"""매직한 물품을 아주 저렴한 가격에 팔아! 어떻게 그렇게 물어봐요? 내가 그것을 발견하고 그것을 없애고 싶어하기 때문이에요!"""
 _ts_board,dlg,EntryList/9/Text,0,"""강력한 마법봉, 로브 몇 벌, 마법 카드 덱, 마법 검과 갑옷까지! 알마라이벤 어디에서도 이보다 좋은 거래는 못 찾을 겁니다!"""
-_ts_board,dlg,EntryList/11/Text,0,"""릴라스 마님, 어디 계신가요? 스파이팅 카멜에서 함께 보낸 그 마법 같은 밤과 당신을 어떻게 잊을 수 있겠습니까. 당신은 나를 기쁨으로 으르렁거리게 만들었어요!"""
+_ts_board,dlg,EntryList/11/Text,0,"""릴라스 마님, 어디 계신가요? 스파이팅 카멜에서 함께 보낸 그 마법 같은 밤과 당신을 어떻게 잊을 수 있겠습니까. 당신은 나를 기뻐서 가르랑거리게 만들었어요!"""
 _ts_board,dlg,EntryList/12/Text,0,"""그래서 나무 다리가 있으면 어때? 난 전혀 신경 쓰지 않았어. 네 덕분에 등골이 오싹할 정도로 설렜어. 보고 싶어! 사랑을 담아, 윙룩."""
 _ts_board,dlg,ReplyList/0/Text,0,계속해.
 _ts_board,dlg,ReplyList/1/Text,0,계속 가라.
@@ -15524,7 +15524,7 @@ _unuwen,dlg,EntryList/13/Text,0,<CUSTOM1004> 어떤 기억을 보여줄까?
 _unuwen,dlg,EntryList/14/Text,0,<CUSTOM1004> 그녀의 기억은 산림 경로를 따라 길을 엮기 시작합니다. 야생의 가지와 성장은 그녀의 도끼의 꼭대기에서 몇 피트 떨어져 있습니다.
 _unuwen,dlg,EntryList/15/Text,0,<CUSTOM1004>그녀가 탁 트인 골짜기를 향해 걸어가며 눈물을 소리 없이 흘린다. 햇살이 정글 바닥까지 비쳐 작은 창들의 숲을 환히 밝히고 있다.
 _unuwen,dlg,EntryList/16/Text,0,"<CUSTOM1004>각 끝은 땅에 꽂혀 있고, 다른 쪽 끝은 깃털과 구슬, 기이하게 생긴 꽃으로 장식되어 있습니다."
-_unuwen,dlg,EntryList/17/Text,0,<CUSTOM1004>우누벤이 움직임을 멈추고 자신의 창으로 땅을 찌르자 당신은 흘린 눈물의 정수를 거둬들인다. 그녀는 뒤를 돌아보며 결코 다시 돌아보지 않는다.
+_unuwen,dlg,EntryList/17/Text,0,<CUSTOM1004>우누벤이 움직임을 멈추고 자신의 창으로 땅을 찌르자 당신은 흘린 눈물의 정수를 거둬들인다. 그녀는 돌아서서 다시는 뒤돌아보지 않는다.
 _unuwen,dlg,EntryList/18/Text,0,"<CUSTOM1004>Unuwen는 머리를 옆에서 옆으로 던지고, 가지와 큰 식물 잎을 피하기 위해 최선을 다하고 있습니다. 멀리 깊은 거동이 있습니다!"
 _unuwen,dlg,EntryList/19/Text,0,<CUSTOM1004>그녀의 창이 앞으로 뻗어 나가며 나뭇잎들을 가릅니다. 저 앞 그림자 속에서 거세게 흐르는 물소리가 터져 나옵니다.
 _unuwen,dlg,EntryList/21/Text,0,<CUSTOM1004> 눈물이 눈에서 흘러내리며 아래의 격렬한 강으로 떨어진다!
@@ -15559,7 +15559,7 @@ _unuwen,dlg,EntryList/53/Text,0,"<CUSTOM1004>그녀의 의지는 강하지만 �
 _unuwen,dlg,EntryList/54/Text,0,"""내가 너 희를 '일'이 아닌 다른 누구에게도 섬기지 아니하며 내가 너 희를 '주님'이라고 부르는 것은 아니거늘 오늘부터 너 희가 어리석음을 알게 될 것이니 이제 나를 어리석게 풀어 주라""."
 _unuwen,dlg,EntryList/55/Text,0,<CUSTOM1004>Unuwen은 움직이지 않았다. 그녀의 자세는 굳건하지만 눈은 두려움으로 넓혀져 있었다. 그녀의 눈이 깜빡이며 입술이 벌어지면서 익숙한 목소리가 터져 나왔다.
 _unuwen,dlg,EntryList/56/Text,0,"""<FirstName>! 당신의 위브가 충분히 강하지 않아 시간이 많지 않습니다. 이곳에 있는 우리는 당신과 죽은 자의 땅 사이의 유대를 강화하려고 할 수 있는 일을 모두 했습니다."""
-_unuwen,dlg,EntryList/57/Text,0,"""그것은 경고도 없이, 처음엔 소리 소문 없이 공격해 와서는 많은 대원들을 앗아갔지. 죽음의 땅은 이 어둠에 의해 살해된 직공들로 가득해."""
+_unuwen,dlg,EntryList/57/Text,0,"""그것은 경고도 없이, 처음엔 소리 소문 없이 공격해 와서는 많은 대원들을 앗아갔지. 죽음의 땅은 이 어둠에 의해 살해된 위버들로 가득해."""
 _unuwen,dlg,EntryList/58/Text,0,"""이기에 맞서 싸운 사람들은 미르 숲에 진입하는 관문이 있다고 믿기에는 충분한 이유가 있습니다."
 _unuwen,dlg,EntryList/59/Text,0,"""이미 언더다크 안에 있는 도시 스컬포트를 삼켰고, 이제 위쪽으로 이동하고 있습니다. 이 차원에서는 포털을 닫을 수 없습니다."""
 _unuwen,dlg,EntryList/60/Text,0,"""너는 미르 숲으로 가서 이 포털을 닫아야 한다. 왜냐하면 이 영역의 깊숙한 곳에는 우리가 갈 수 없는 곳이기 때문이다."""
@@ -15956,7 +15956,7 @@ _vi_rnd_f3,dlg,EntryList/3/Text,0,<CUSTOM1004> 반오르크 여자들은 동시�
 _vi_rnd_f3,dlg,EntryList/4/Text,0,<CUSTOM1004>록타르는 빠진 손톱들을 깨끗하게 잘 볼 수 있도록 손가락을 바깥쪽으로 구부려 보인다.
 _vi_rnd_f3,dlg,EntryList/5/Text,0,"""오랜 시간 전에 록타르 존재들은 대형 균열의 지구잡이들에 포로로 잡혔다! 지구잡이는 록타르를 잡아다가 혹독하게 다루었지만, 록타르는 카홀타르에 대해 아무런 정보도 말하지 않았다!"""
 _vi_rnd_f3,dlg,EntryList/6/Text,0,"""손가락 하나씩 뽑아도 로크타르는 아무 말도 안 한다! 로크타르는 콜타르의 비밀을 지킨다! 로크타르는 더 이상 말 안 한다!"""
-_vi_rnd_f3,dlg,EntryList/7/Text,0,"<CUSTOM1004>Rok-tar는 자신의 얼굴 문신이 자랑스러운 듯 고개를 더욱 꼿꼿이 들고는, 머리를 왼쪽으로 돌렸다가 오른쪽으로 돌리며 온갖 흉터와 자국, 주름을 당신에게 보여줍니다."
+_vi_rnd_f3,dlg,EntryList/7/Text,0,"<CUSTOM1004>로크타르는 얼굴의 자국이 자랑스러운 듯 고개를 더욱 꼿꼿이 들고는, 머리를 왼쪽으로 돌렸다가 오른쪽으로 돌리며 온갖 흉터와 자국, 주름을 당신에게 보여줍니다."
 _vi_rnd_f3,dlg,EntryList/8/Text,0,"""샤르의 평야에서 벌어진 굴가트 전투! 어스하트와 스리 소즈의 똥쟁이들에 맞선 존재들! 콜타르와 록타르의 자랑스러운 승리!"""
 _vi_rnd_f3,dlg,EntryList/9/Text,0,"<CUSTOM1004>Rok-tar는 동쪽을 가리키며, 그녀의 손가락이 공중으로 향한다. 자유로운 손은 눈 위에서 멀리 보이는 자세를 취한다."
 _vi_rnd_f3,dlg,EntryList/10/Text,0,"""큰 도시에서 먼 길, 샤르 땅 건너 로크타르 온다. 랜드라이즈 내려 콜타르 로크타르 온다. 로크타르... 콜타르."""
@@ -15968,7 +15968,7 @@ _vi_rnd_f3,dlg,EntryList/15/Text,0,"""이상한 이름 가진 너. 로크타르�
 _vi_rnd_f3,dlg,EntryList/16/Text,0,"<CUSTOM1004>Rok-tar는 그녀의 못생긴 얼굴을 매우 큰 손가락으로 긁어대며, 당신은 빨리 그녀의 손가락 어느 하나에도 손톱이 없다는 것을 알아차린다."
 _vi_rnd_f3,dlg,EntryList/17/Text,0,"""요시는 긴 이름을 가지고 있어. 로크 타르는 이 이름을 기억하기 어려워. 로크 타르는 요시 <FirstName>이라고 부르네!"""
 _vi_rnd_f3,dlg,EntryList/18/Text,0,"""로크타르는 못생긴 이름 따위로 강해지지 않아! 로크타르가 인사한다, <FirstName>!"""
-_vi_rnd_f3,dlg,EntryList/19/Text,0,<CUSTOM1004>록타르는 오른손으로 왼쪽 어깨를 두 번 툭툭 치고는 썩은 이가 드러나는 뒤틀린 웃음을 지어 보인다.
+_vi_rnd_f3,dlg,EntryList/19/Text,0,<CUSTOM1004>로크타르는 오른손으로 왼쪽 어깨를 두 번 툭툭 치고는 썩은 이가 드러나는 뒤틀린 웃음을 지어 보인다.
 _vi_rnd_f3,dlg,EntryList/20/Text,0,<CUSTOM1004>당신이 다시 다가이자 록타르가 툴툴거린다.
 _vi_rnd_f3,dlg,ReplyList/0/Text,0,계속해.
 _vi_rnd_f3,dlg,ReplyList/1/Text,0,계속해.
@@ -16342,7 +16342,7 @@ _vi_rnd_f5,dlg,EntryList/28/Text,0,"<CUSTOM1004> 케날리아스 여인이 지�
 _vi_rnd_f5,dlg,EntryList/30/Text,0,"""에블린? 탑에 출입이 금지되었나, <lad/lass>? 이 봉쇄가 얼마나 오래 갈 것 같나? 자네 사회의 일원이 되고자 하는 이들에게 분명 지장을 줄 테니 말이야."""
 _vi_rnd_f5,dlg,EntryList/31/Text,0,"""그런데 듣자니 당신들 수가 벌써 줄어들기 시작했다던데. 사실인가? 탑도 '숨은 자들'처럼 사라지기 시작한 건가?"""
 _vi_rnd_f5,dlg,EntryList/33/Text,0,"""스팅커가 킹스코트에서 이렇게 대놓고 돌아다니다니? 너도 협회에 들어가려는 거냐? 네게서 직조사의 기운이 느껴지는군."""
-_vi_rnd_f5,dlg,EntryList/34/Text,0,"""킹스코트에서 루머를 본다는 것은 매우 드문 일이다. 당신도 사회에 가입하려는 마음이 있는가? 당신 주변에는 직물공의 기운이 감돌고 있다."""
+_vi_rnd_f5,dlg,EntryList/34/Text,0,"""킹스코트에서 루머를 본다는 것은 매우 드문 일이다. 당신도 사회에 가입하려는 마음이 있는가? 당신 주변에는 위버의 기운이 감돌고 있다."""
 _vi_rnd_f5,dlg,EntryList/35/Text,0,"""길거리에서 이렇게 버젓이 돌아다니는 킹스코트를 보게 되다니 놀랍군요. 당신도 협회에 가입할 생각이십니까? 당신을 둘러싼 직공의 기운이 느껴지는군요."""
 _vi_rnd_f5,dlg,EntryList/36/Text,0,"""음, 소환할 수 있는 마법적 존재들에 대한 지식을 찾고 있다면, 에프레텀 소환사 협회를 기억하게."""
 _vi_rnd_f5,dlg,EntryList/37/Text,0,"""우리는 늘 늘어나는 우리 단체에 새로운 회원들을 항상 찾고 있습니다."""
@@ -16353,7 +16353,7 @@ _vi_rnd_f5,dlg,EntryList/43/Text,0,"<CUSTOM1004> 케날리아스 여인이 지�
 _vi_rnd_f5,dlg,EntryList/45/Text,0,"""에블린? 탑에 출입이 금지되었나, <lad/lass>? 이 봉쇄가 얼마나 오래 갈 것 같나? 자네 사회의 일원이 되고자 하는 이들에게 분명 지장을 줄 테니 말이야."""
 _vi_rnd_f5,dlg,EntryList/46/Text,0,"""그런데 듣자니 당신들 수가 벌써 줄어들기 시작했다던데. 사실인가? 탑도 '숨은 자들'처럼 사라지기 시작한 건가?"""
 _vi_rnd_f5,dlg,EntryList/48/Text,0,"""스팅커가 킹스코트에서 이렇게 대놓고 돌아다니다니? 너도 협회에 들어가려는 거냐? 네게서 직조사의 기운이 느껴지는군."""
-_vi_rnd_f5,dlg,EntryList/49/Text,0,"""킹스코트에서 루머를 본다는 것은 매우 드문 일이다. 당신도 사회에 가입하려는 마음이 있는가? 당신 주변에는 직물공의 기운이 감돌고 있다."""
+_vi_rnd_f5,dlg,EntryList/49/Text,0,"""킹스코트에서 루머를 본다는 것은 매우 드문 일이다. 당신도 사회에 가입하려는 마음이 있는가? 당신 주변에는 위버의 기운이 감돌고 있다."""
 _vi_rnd_f5,dlg,EntryList/50/Text,0,"""길거리에서 이렇게 버젓이 돌아다니는 킹스코트를 보게 되다니 놀랍군요. 당신도 협회에 가입할 생각이십니까? 당신을 둘러싼 직공의 기운이 느껴지는군요."""
 _vi_rnd_f5,dlg,EntryList/51/Text,0,"""음, 소환할 수 있는 마법적 존재들에 대한 지식을 찾고 있다면, 에프레텀 소환사 협회를 기억하게."""
 _vi_rnd_f5,dlg,EntryList/52/Text,0,"""우리는 늘 늘어나는 우리 단체에 새로운 회원들을 항상 찾고 있습니다."""
@@ -16443,7 +16443,7 @@ _vi_rnd_f6,dlg,EntryList/21/Text,0,"<CUSTOM1004>게비아는 테이블 건너편
 _vi_rnd_f6,dlg,EntryList/22/Text,0,"""알마라이벤이야, <lad/lass>, 내가 태어난 이래로 쭉. 떠나기 어려운 도시이고 내가 다른 곳에 살게 될 것 같지도 않지. 이 도시는 내가 필요한 모든 것을 가지고 있어."""
 _vi_rnd_f6,dlg,EntryList/24/Text,0,"""다이빙 돌핀에서 또 다른 거리 생활자를 만나게 될 줄 누가 알았겠어? <lad/lass>, 여기서 구걸하지 마. 그러면 다시 거리로 쫓겨날 거야!"""
 _vi_rnd_f6,dlg,EntryList/25/Text,0,"<CUSTOM1004>여자는 당신의 은 목걸이를 발견하자 으르렁거렸고, 그녀의 피부가 부풀어 오르며 변하기 시작한다."
-_vi_rnd_f6,dlg,EntryList/26/Text,0,"""게비아, 괜찮나? 무슨 일인가, 이르게?"""
+_vi_rnd_f6,dlg,EntryList/26/Text,0,"""게비아, 괜찮나? 무슨 일이냐, 얘야?"""
 _vi_rnd_f6,dlg,EntryList/27/Text,0,"<CUSTOM1004> 갑자기 그리고 경고 없이, 여자의 피부에 털의 덩어리가 터져나갔고, 그녀의 의자는 서 있는 동안 뒤쪽으로 굽어지고, 긴 손톱이 앉아 있던 테이블에 찢어졌다."
 _vi_rnd_f6,dlg,EntryList/28/Text,0,"""더러운 흙먼지 같으니!"" <CUSTOM1004>이(가) 드워프에게 욕설을 퍼붓는다."
 _vi_rnd_f6,dlg,EntryList/29/Text,0,"<CUSTOM1004>워어랫인 게비아가 건물 밖으로 튀어나와, 가는 길의 모든 것을 부수고 뒹굴며 도시의 밤 속으로 순식간에 사라진다."
@@ -16696,7 +16696,7 @@ _vi_rnd_m3,dlg,EntryList/36/Text,0,"""보시다시피, 이 돌은 다른 사람�
 _vi_rnd_m3,dlg,EntryList/38/Text,0,"""당신은 혹시 앞마당이 있는 그 아름다운 집의 새로운 주인이신가요?"""
 _vi_rnd_m3,dlg,EntryList/39/Text,0,"""다른 루머들이 류비 워더가 엔클레이브 부대로 이사하는 것에 대해 어떻게 생각할지 궁금합니다""."
 _vi_rnd_m3,dlg,EntryList/41/Text,0,"""당신은 혹시 앞마당이 있는 그 아름다운 집의 새로운 주인이신가요?"""
-_vi_rnd_m3,dlg,EntryList/42/Text,0,"""그럼 내게서 그것을 받아 귀중품을 잘 숨겨두거나, 꼭 필요하다면 몸에 지니고 다녀라."""
+_vi_rnd_m3,dlg,EntryList/42/Text,0,"""그럼 내 말 잘 들어. 귀중품은 잘 숨겨 두고, 꼭 필요할 때만 몸에 지니고 다녀."""
 _vi_rnd_m3,dlg,EntryList/43/Text,0,"""집이 이렇게 비싸다니! 입고 계신 고운 천과 바느질을 보고 알아챘어야 했는데. 분명 '양모 속의 바늘' 솜씨 같아 보이는군요."""
 _vi_rnd_m3,dlg,EntryList/44/Text,0,"""이렇게 비싼 집이라니! 이런 아름다운 집에 살면서 제대로 된 옷을 지어 입을 디나르조차 남겨두지 않을 정도로 살고 싶지는 않은걸."""
 _vi_rnd_m3,dlg,EntryList/45/Text,0,"""난 네가 길거리 출신인 줄 알았지. 네 집안의 재산이 없었다면, 정말 그랬을지도 모르고!"""
@@ -16739,7 +16739,7 @@ _vi_rnd_m3,dlg,EntryList/92/Text,0,"""저기 큰 집이 하나 있어. 근사한
 _vi_rnd_m3,dlg,EntryList/93/Text,0,"""그 집에는 훌륭한 공작품이 있습니다"". <CUSTOM1004>Brynlo는 벽돌을 누르며 머리를 흔들고 있습니다."
 _vi_rnd_m3,dlg,EntryList/94/Text,0,"""보시다시피, 이 돌은 다른 사람이 놓은 것입니다. 루임 대로의 계단은 바위 자체에서 조각되어 있습니다. 아래에는 통로가 있을 것입니다. 나는 확신합니다."""
 _vi_rnd_m3,dlg,EntryList/96/Text,0,"""당신은 혹시 앞마당이 있는 그 아름다운 집의 새로운 주인이신가요?"""
-_vi_rnd_m3,dlg,EntryList/97/Text,0,"""그럼 내게서 그것을 받아 귀중품을 잘 숨겨두거나, 꼭 필요하다면 몸에 지니고 다녀라."""
+_vi_rnd_m3,dlg,EntryList/97/Text,0,"""그럼 내 말 잘 들어. 귀중품은 잘 숨겨 두고, 꼭 필요할 때만 몸에 지니고 다녀."""
 _vi_rnd_m3,dlg,EntryList/98/Text,0,"""집이 이렇게 비싸다니! 입고 계신 고운 천과 바느질을 보고 알아챘어야 했는데. 분명 '양모 속의 바늘' 솜씨 같아 보이는군요."""
 _vi_rnd_m3,dlg,EntryList/99/Text,0,"""이렇게 비싼 집이라니! 이런 아름다운 집에 살면서 제대로 된 옷을 지어 입을 디나르조차 남겨두지 않을 정도로 살고 싶지는 않은걸."""
 _vi_rnd_m3,dlg,EntryList/100/Text,0,"""난 네가 길거리 출신인 줄 알았지. 네 집안의 재산이 없었다면, 정말 그랬을지도 모르고!"""
@@ -16967,7 +16967,7 @@ _vi_rnd_m5,dlg,EntryList/0/Text,0,<CUSTOM1004> 바 뒤에 있는 인간 남성�
 _vi_rnd_m5,dlg,EntryList/1/Text,0,<CUSTOM1004> 그는 돌아서 당신을 쳐다보며 당신이 그를 기다리고 있다는 것을 깨닫습니다.
 _vi_rnd_m5,dlg,EntryList/3/Text,0,"""무엇을 드릴까요?"""
 _vi_rnd_m5,dlg,EntryList/4/Text,0,"""지금 당신은 <lad/lass>입니까? 다이앤은 주문을 받아서 고객들을 행복하게 하는 훌륭한 일을 합니다""."
-_vi_rnd_m5,dlg,EntryList/6/Text,0,"""뼈도 못 추리겠군, <lad/lass>. 이 장소는 내가 소유하기 전부터 이미 여기에 있었으니, 분명 나보다 훨씬 오래되었을 거다."""
+_vi_rnd_m5,dlg,EntryList/6/Text,0,"""나도 모르겠어, <lad/lass>. 이 장소는 내가 소유하기 전부터 이미 여기에 있었으니, 분명 나보다 훨씬 오래되었을 거다."""
 _vi_rnd_m5,dlg,EntryList/7/Text,0,"이 구역이 이번 특별한 보호구역이 세워진 때, 또는 그 후에 주민들의 필요에 따라 지어졌을지도 모릅니다. 정확히 말하기는 어렵습니다. 아무도 그렇지 않다고 나에게 말해주지 않았거든요."
 _vi_rnd_m5,dlg,EntryList/8/Text,0,"""네, <lad/lass>, 대부분의 사람들은 나를 Vart라고 부르는데, Vartolg의 줄여서요. 이상한 이름인 것 같아요. 그래서 나는 Vart라는 이름을 선호합니다."
 _vi_rnd_m5,dlg,ReplyList/0/Text,0,계속해.
@@ -17386,7 +17386,7 @@ be_rnd_mage,dlg,ReplyList/23/Text,0,계속해.
 be_rnd_mage,dlg,ReplyList/24/Text,0,계속해.
 be_rnd_mage,dlg,ReplyList/25/Text,0,계속해.
 be_rnd_mage,dlg,ReplyList/26/Text,0,계속해.
-be_rnd_mage,dlg,ReplyList/27/Text,0,부키트에게 꽃을 보낸 건 감사히 받았나요?
+be_rnd_mage,dlg,ReplyList/27/Text,0,꽃을 준 부키트에게 고맙다고 했어?
 be_rnd_mage,dlg,ReplyList/28/Text,0,계속해.
 be_rnd_mage,dlg,ReplyList/29/Text,0,계속해.
 be_rnd_mage,dlg,ReplyList/30/Text,0,계속해.
@@ -17750,7 +17750,7 @@ desc_ambush,dlg,EntryList/54/Text,0,"""아우렌 협회는 이 도시에 환영�
 desc_ambush,dlg,EntryList/55/Text,0,"""이봐 톨, 저기 봐, 직물이 우리 등장에 아주 안 좋은 반응을 보이잖아."""
 desc_ambush,dlg,EntryList/56/Text,0,"<CUSTOM1004> 순간적인 공포의 표정이 그의 진지한 얼굴을 지우고 그는 몇 걸음 뒤로 물러나며, 파트너는 놀라워하며 그를 바라봅니다."
 desc_ambush,dlg,EntryList/57/Text,0,"""무슨 문제야, 멍청이? 그냥 저 망할 골목이야! 이 엮기꾼은 우리에게 아무 것도 없다, 아무것도 없다!"""
-desc_ambush,dlg,EntryList/59/Text,0,"""오늘 밤 담배를 피우셨죠? 저 하플링들이 피우는 파이프 허브 말입니다."""
+desc_ambush,dlg,EntryList/59/Text,0,"""오늘 밤 담배 피웠죠? 저 하플링들에게서 구한 파이프 담뱃잎이죠?"""
 desc_ambush,dlg,EntryList/60/Text,0,"""우리는 훨씬 더 큰 실수를 하기 전에 여기서 나가자!"""
 desc_ambush,dlg,EntryList/62/Text,0,<CUSTOM1004> 작은 가죽 가방이 당신 방향으로 던져지면서 다이너의 울림이 귀에 들린다.
 desc_ambush,dlg,EntryList/63/Text,0,"<CUSTOM1004> 잡기 위해 손을 내밀지만, 회전하는 가방을 제대로 잡을 수 없었다. 발에 떨어집니다."
@@ -20484,7 +20484,7 @@ area011,git,StoreList/0/StoreList/1/ItemList/8/LocalizedName,0,관통 화살
 area011,git,StoreList/0/StoreList/1/ItemList/8/Description,0,이 화살들은 매우 날카로운 끝을 가지고 있습니다.
 area011,git,StoreList/0/StoreList/1/ItemList/8/DescIdentified,0,"이 화살은 목표물에 깊숙이 파고들도록 제작되어, 적중 시 추가 관통 피해를 입힙니다.
 
-이 화살들은 만드라크 가스길에 위치한 '우즈 앤 굿즈'라는 현지 상점에서 만들어졌습니다."
+이 화살들은 만드라크 길에 위치한 '우즈 앤 굿즈'라는 현지 상점에서 만들어졌습니다."
 area011,git,StoreList/0/StoreList/1/ItemList/9/LocalizedName,0,허시 퍼피즈
 area011,git,StoreList/0/StoreList/1/ItemList/9/Description,0,이 화살들을 손에 쥐자 찌릿찌릿한 느낌이 든다.
 area011,git,StoreList/0/StoreList/1/ItemList/9/DescIdentified,0,"허시 파피는 대상을 침묵시키는 마법의 힘이 부여된 화살이다.
@@ -20492,7 +20492,7 @@ area011,git,StoreList/0/StoreList/1/ItemList/9/DescIdentified,0,"허시 파피�
 이 화살 모음은 맨드레이크 가에 위치한 '우즈 앤 굿즈'라는 현지 상점에서 만들어졌다."
 area011,git,StoreList/0/StoreList/1/ItemList/10/LocalizedName,0,낮잠 시간
 area011,git,StoreList/0/StoreList/1/ItemList/10/Description,0,이 화살들을 손에 쥐자 찌릿찌릿한 느낌이 든다.
-area011,git,StoreList/0/StoreList/1/ItemList/10/DescIdentified,0,"잠자리 화살은 일정 확률로 목표물을 마법으로 잠들게 합니다.
+area011,git,StoreList/0/StoreList/1/ItemList/10/DescIdentified,0,"낮잠 화살은 일정 확률로 목표물을 마법으로 잠들게 합니다.
 
 이 화살 세트는 맨드레이크 루트에 위치한 우즈 앤 굿즈라는 현지 상점에서 만들어졌습니다."
 area011,git,StoreList/0/StoreList/4/ItemList/0/LocalizedName,0,못 한 묶음
@@ -20721,7 +20721,7 @@ area015,git,StoreList/0/StoreList/3/ItemList/1/LocalizedName,0,건강 반지
 area015,git,StoreList/0/StoreList/3/ItemList/1/Description,0,이 은 반지는 서로 직각직선들을 굽혀야 합니다.
 area015,git,StoreList/0/StoreList/3/ItemList/1/DescIdentified,0,"건강의 반지에는 생명을 주는 물의 물결무늬가 새겨져 있으며 착용자에게 여러 가지 혜택을 제공합니다. 이 반지는 착용자가 다양한 방식으로 상처를 치유할 수 있도록 돕습니다. 치유 마법이 깃들어 있어 착용자 자신이나 다른 이의 열린 상처를 치유할 수 있습니다.
 
-이 특정 아이템은 The Split에 위치한 The Gifthouse에서 구입한 것입니다."
+이 특정 아이템은 더 스플릿에 있는 기프트하우스에서 구입한 것입니다."
 area015,git,StoreList/0/StoreList/3/ItemList/2/LocalizedName,0,조명 반지
 area015,git,StoreList/0/StoreList/3/ItemList/2/Description,0,"어느 손가락에든 끼우면, 빛의 반지가 은은한 초록빛을 뿜어내어 착용자가 왕국의 어두운 장소에서도 두 손을 자유롭게 사용할 수 있게 해줍니다."
 area015,git,StoreList/0/StoreList/3/ItemList/2/DescIdentified,0,어떤 손가락에 붙은 반지는 녹색 빛의 낮은 반경으로 폭발하여 착용자가 영역의 어두운 곳에서 두 손을 자유롭게 사용할 수 있습니다. 이 특정 아이템은 The Split에 위치한 선물집에서 구입되었습니다.
@@ -21206,10 +21206,10 @@ area018,git,StoreList/0/StoreList/0/ItemList/0/LocalizedName,0,웨이버의 조�
 area018,git,StoreList/0/StoreList/0/ItemList/0/Description,0,"""비어버의 도우미는 당신이 미묘한 미술에 처음 들어간다면 조금 더 많은 힘을 줄 수 있을 것 이다. 손가락 끝에서 느낄 수 있는 은 마법과 관련된 모든 것에 대해 지식으로 변할 것이다"". 이 장갑은 루임 애브네이에서 12개의 구구에서 구입되었습니다."
 area018,git,StoreList/0/StoreList/0/ItemList/0/DescIdentified,0,"""비어버의 도우미는 당신이 미묘한 미술에 처음 들어간다면 조금 더 많은 힘을 줄 수 있을 것 이다. 손가락 끝에서 느낄 수 있는 은 마법과 관련된 모든 것에 대해 지식으로 변할 것이다"". 이 장갑은 루임 애브네이에서 12개의 구구에서 구입되었습니다."
 area018,git,StoreList/0/StoreList/3/ItemList/0/LocalizedName,0,조명 반지
-area018,git,StoreList/0/StoreList/3/ItemList/0/Description,0,"""어떤 손가락에든 끼우기만 하면 빛의 반지는 은은한 녹색 빛을 뿜어내어, 착용자가 왕국의 어두운 장소에서도 두 손을 자유롭게 쓸 수 있게 해줍니다.""
+area018,git,StoreList/0/StoreList/3/ItemList/0/Description,0,"""어떤 손가락에든 끼우기만 하면 빛의 반지는 가까운 곳을 녹색 빛으로 밝혀, 착용자가 왕국의 어두운 장소에서도 두 손을 자유롭게 쓸 수 있게 해줍니다.""
 
 이 특별한 물건은 룸 애비뉴의 '열두 개의 보주'에서 구입한 것이다."
-area018,git,StoreList/0/StoreList/3/ItemList/0/DescIdentified,0,"""어떤 손가락에든 끼우기만 하면 빛의 반지는 은은한 녹색 빛을 뿜어내어, 착용자가 왕국의 어두운 장소에서도 두 손을 자유롭게 쓸 수 있게 해줍니다.""
+area018,git,StoreList/0/StoreList/3/ItemList/0/DescIdentified,0,"""어떤 손가락에든 끼우기만 하면 빛의 반지는 가까운 곳을 녹색 빛으로 밝혀, 착용자가 왕국의 어두운 장소에서도 두 손을 자유롭게 쓸 수 있게 해줍니다.""
 
 이 특별한 물건은 룸 애비뉴의 '열두 개의 보주'에서 구입한 것이다."
 area018,git,StoreList/0/StoreList/3/ItemList/1/LocalizedName,0,최첨단 방어
@@ -22317,11 +22317,11 @@ area036,git,StoreList/0/StoreList/4/ItemList/13/LocalizedName,0,무두질한 가
 area036,git,StoreList/0/StoreList/4/ItemList/13/Description,0,이 무겁게 느껴지는 가죽 패치는 마법학자 갑옷 마법의 첫 번째 레벨을 던지기를 원하는 모든 미묘한 엮기꾼에게 유용합니다.
 area036,git,StoreList/0/StoreList/4/ItemList/13/DescIdentified,0,이 무겁게 느껴지는 가죽 패치는 마법학자 갑옷 마법의 첫 번째 레벨을 던지기를 원하는 모든 미묘한 엮기꾼에게 유용합니다.
 area036,git,StoreList/0/StoreList/4/ItemList/14/LocalizedName,0,장미꽃잎
-area036,git,StoreList/0/StoreList/4/ItemList/14/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area036,git,StoreList/0/StoreList/4/ItemList/14/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area036,git,StoreList/0/StoreList/4/ItemList/14/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area036,git,StoreList/0/StoreList/4/ItemList/14/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area036,git,StoreList/0/StoreList/4/ItemList/15/LocalizedName,0,장미꽃잎
-area036,git,StoreList/0/StoreList/4/ItemList/15/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area036,git,StoreList/0/StoreList/4/ItemList/15/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area036,git,StoreList/0/StoreList/4/ItemList/15/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area036,git,StoreList/0/StoreList/4/ItemList/15/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area036,git,StoreList/0/StoreList/4/ItemList/16/LocalizedName,0,시약 주머니
 area036,git,StoreList/0/StoreList/4/ItemList/16/Description,0,여정에 가지고 다니는 재료 주머니는 허리에 차는 방수 기능이 뛰어난 고급 천으로 꿰맨 주머니입니다.
 area036,git,StoreList/0/StoreList/4/ItemList/16/DescIdentified,0,여정에 가지고 다니는 재료 주머니는 허리에 차는 방수 기능이 뛰어난 고급 천으로 꿰맨 주머니입니다.
@@ -22411,11 +22411,11 @@ area036,git,StoreList/1/StoreList/4/ItemList/13/LocalizedName,0,무두질한 가
 area036,git,StoreList/1/StoreList/4/ItemList/13/Description,0,이 무겁게 느껴지는 가죽 패치는 마법학자 갑옷 마법의 첫 번째 레벨을 던지기를 원하는 모든 미묘한 엮기꾼에게 유용합니다.
 area036,git,StoreList/1/StoreList/4/ItemList/13/DescIdentified,0,이 무겁게 느껴지는 가죽 패치는 마법학자 갑옷 마법의 첫 번째 레벨을 던지기를 원하는 모든 미묘한 엮기꾼에게 유용합니다.
 area036,git,StoreList/1/StoreList/4/ItemList/14/LocalizedName,0,장미꽃잎
-area036,git,StoreList/1/StoreList/4/ItemList/14/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area036,git,StoreList/1/StoreList/4/ItemList/14/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area036,git,StoreList/1/StoreList/4/ItemList/14/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area036,git,StoreList/1/StoreList/4/ItemList/14/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area036,git,StoreList/1/StoreList/4/ItemList/15/LocalizedName,0,장미꽃잎
-area036,git,StoreList/1/StoreList/4/ItemList/15/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area036,git,StoreList/1/StoreList/4/ItemList/15/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area036,git,StoreList/1/StoreList/4/ItemList/15/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area036,git,StoreList/1/StoreList/4/ItemList/15/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area036,git,StoreList/1/StoreList/4/ItemList/16/LocalizedName,0,시약 주머니
 area036,git,StoreList/1/StoreList/4/ItemList/16/Description,0,여정에 가지고 다니는 재료 주머니는 허리에 차는 방수 기능이 뛰어난 고급 천으로 꿰맨 주머니입니다.
 area036,git,StoreList/1/StoreList/4/ItemList/16/DescIdentified,0,여정에 가지고 다니는 재료 주머니는 허리에 차는 방수 기능이 뛰어난 고급 천으로 꿰맨 주머니입니다.
@@ -22486,14 +22486,14 @@ area036,git,StoreList/1/StoreList/4/ItemList/40/LocalizedName,0,결합제
 area036,git,StoreList/1/StoreList/4/ItemList/40/Description,0,"이 빨간색, 느리게 흐르는 액체는 유리병 내부에 움직일 때 붙는다. 결합제는 포션을 만들 때 두 가지 이상의 물질을 섞고 함께 유지하기 위해 사용된다."
 area036,git,StoreList/1/StoreList/4/ItemList/40/DescIdentified,0,"이 빨간색, 느리게 흐르는 액체는 유리병 내부에 움직일 때 붙는다. 결합제는 포션을 만들 때 두 가지 이상의 물질을 섞고 함께 유지하기 위해 사용된다."
 area036,git,StoreList/1/StoreList/4/ItemList/41/LocalizedName,0,장미꽃잎
-area036,git,StoreList/1/StoreList/4/ItemList/41/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area036,git,StoreList/1/StoreList/4/ItemList/41/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area036,git,StoreList/1/StoreList/4/ItemList/41/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area036,git,StoreList/1/StoreList/4/ItemList/41/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area036,git,StoreList/1/StoreList/4/ItemList/42/LocalizedName,0,장미꽃잎
-area036,git,StoreList/1/StoreList/4/ItemList/42/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area036,git,StoreList/1/StoreList/4/ItemList/42/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area036,git,StoreList/1/StoreList/4/ItemList/42/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area036,git,StoreList/1/StoreList/4/ItemList/42/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area036,git,StoreList/1/StoreList/4/ItemList/43/LocalizedName,0,장미꽃잎
-area036,git,StoreList/1/StoreList/4/ItemList/43/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area036,git,StoreList/1/StoreList/4/ItemList/43/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area036,git,StoreList/1/StoreList/4/ItemList/43/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area036,git,StoreList/1/StoreList/4/ItemList/43/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area036,git,StoreList/1/StoreList/4/ItemList/44/LocalizedName,0,무두질한 가죽 조각
 area036,git,StoreList/1/StoreList/4/ItemList/44/Description,0,이 무겁게 느껴지는 가죽 패치는 마법학자 갑옷 마법의 첫 번째 레벨을 던지기를 원하는 모든 미묘한 엮기꾼에게 유용합니다.
 area036,git,StoreList/1/StoreList/4/ItemList/44/DescIdentified,0,이 무겁게 느껴지는 가죽 패치는 마법학자 갑옷 마법의 첫 번째 레벨을 던지기를 원하는 모든 미묘한 엮기꾼에게 유용합니다.
@@ -24450,11 +24450,11 @@ area054,git,StoreList/0/StoreList/4/ItemList/13/LocalizedName,0,무두질한 가
 area054,git,StoreList/0/StoreList/4/ItemList/13/Description,0,이 무겁게 느껴지는 가죽 패치는 마법학자 갑옷 마법의 첫 번째 레벨을 던지기를 원하는 모든 미묘한 엮기꾼에게 유용합니다.
 area054,git,StoreList/0/StoreList/4/ItemList/13/DescIdentified,0,이 무겁게 느껴지는 가죽 패치는 마법학자 갑옷 마법의 첫 번째 레벨을 던지기를 원하는 모든 미묘한 엮기꾼에게 유용합니다.
 area054,git,StoreList/0/StoreList/4/ItemList/14/LocalizedName,0,장미꽃잎
-area054,git,StoreList/0/StoreList/4/ItemList/14/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area054,git,StoreList/0/StoreList/4/ItemList/14/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area054,git,StoreList/0/StoreList/4/ItemList/14/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area054,git,StoreList/0/StoreList/4/ItemList/14/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area054,git,StoreList/0/StoreList/4/ItemList/15/LocalizedName,0,장미꽃잎
-area054,git,StoreList/0/StoreList/4/ItemList/15/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area054,git,StoreList/0/StoreList/4/ItemList/15/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area054,git,StoreList/0/StoreList/4/ItemList/15/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area054,git,StoreList/0/StoreList/4/ItemList/15/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area054,git,StoreList/0/StoreList/4/ItemList/16/LocalizedName,0,시약 주머니
 area054,git,StoreList/0/StoreList/4/ItemList/16/Description,0,여정에 가지고 다니는 재료 주머니는 허리에 차는 방수 기능이 뛰어난 고급 천으로 꿰맨 주머니입니다.
 area054,git,StoreList/0/StoreList/4/ItemList/16/DescIdentified,0,여정에 가지고 다니는 재료 주머니는 허리에 차는 방수 기능이 뛰어난 고급 천으로 꿰맨 주머니입니다.
@@ -24525,14 +24525,14 @@ area054,git,StoreList/0/StoreList/4/ItemList/40/LocalizedName,0,결합제
 area054,git,StoreList/0/StoreList/4/ItemList/40/Description,0,"이 빨간색, 느리게 흐르는 액체는 유리병 내부에 움직일 때 붙는다. 결합제는 포션을 만들 때 두 가지 이상의 물질을 섞고 함께 유지하기 위해 사용된다."
 area054,git,StoreList/0/StoreList/4/ItemList/40/DescIdentified,0,"이 빨간색, 느리게 흐르는 액체는 유리병 내부에 움직일 때 붙는다. 결합제는 포션을 만들 때 두 가지 이상의 물질을 섞고 함께 유지하기 위해 사용된다."
 area054,git,StoreList/0/StoreList/4/ItemList/41/LocalizedName,0,장미꽃잎
-area054,git,StoreList/0/StoreList/4/ItemList/41/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area054,git,StoreList/0/StoreList/4/ItemList/41/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area054,git,StoreList/0/StoreList/4/ItemList/41/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area054,git,StoreList/0/StoreList/4/ItemList/41/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area054,git,StoreList/0/StoreList/4/ItemList/42/LocalizedName,0,장미꽃잎
-area054,git,StoreList/0/StoreList/4/ItemList/42/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area054,git,StoreList/0/StoreList/4/ItemList/42/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area054,git,StoreList/0/StoreList/4/ItemList/42/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area054,git,StoreList/0/StoreList/4/ItemList/42/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area054,git,StoreList/0/StoreList/4/ItemList/43/LocalizedName,0,장미꽃잎
-area054,git,StoreList/0/StoreList/4/ItemList/43/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area054,git,StoreList/0/StoreList/4/ItemList/43/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area054,git,StoreList/0/StoreList/4/ItemList/43/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area054,git,StoreList/0/StoreList/4/ItemList/43/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area054,git,StoreList/0/StoreList/4/ItemList/44/LocalizedName,0,무두질한 가죽 조각
 area054,git,StoreList/0/StoreList/4/ItemList/44/Description,0,이 무겁게 느껴지는 가죽 패치는 마법학자 갑옷 마법의 첫 번째 레벨을 던지기를 원하는 모든 미묘한 엮기꾼에게 유용합니다.
 area054,git,StoreList/0/StoreList/4/ItemList/44/DescIdentified,0,이 무겁게 느껴지는 가죽 패치는 마법학자 갑옷 마법의 첫 번째 레벨을 던지기를 원하는 모든 미묘한 엮기꾼에게 유용합니다.
@@ -25286,12 +25286,12 @@ area061,git,StoreList/2/StoreList/3/ItemList/2/Description,0,"""미스터 미술
 area061,git,StoreList/2/StoreList/3/ItemList/2/DescIdentified,0,"""미스터 미술의 조직을 배우고자 하는 학생들을 가르치는 많은 사람들이 그러한 반지를 소유하고 있다. 일이 잘못되었을 때 또는 마법이 빨리 끝나야 할 때, 이 반지의 안에 갇힌 힘은 풀린다"". 이 반지는 베니의 익스프레스에 대한 카스터의 주장에서 구입되었다."
 area061,git,StoreList/2/StoreList/3/ItemList/3/Description,0,"""세상에 아주 흔히 널린 이런 특수한 반지들은 손가락에 끼우는 모든 이에게 추가적인 보호 효과를 부여해 주지.""
 
-이 반지는 벤히의 특급 배송을 통해 캐스터즈 클레임에서 구입한 것이다."
+이 반지는 벤히 익스프레스에 있는 캐스터즈 클레임에서 구입한 것이다."
 area061,git,StoreList/2/StoreList/3/ItemList/3/DescIdentified,0,"""세상에 아주 흔히 널린 이런 특수한 반지들은 손가락에 끼우는 모든 이에게 추가적인 보호 효과를 부여해 주지.""
 
-이 반지는 벤히의 특급 배송을 통해 캐스터즈 클레임에서 구입한 것이다."
+이 반지는 벤히 익스프레스에 있는 캐스터즈 클레임에서 구입한 것이다."
 area061,git,StoreList/2/StoreList/3/ItemList/4/LocalizedName,0,요술사의 친구
-area061,git,StoreList/2/StoreList/3/ItemList/4/DescIdentified,0,"이 부적은 요술사에게 보너스를 부여합니다. 오직 요술사만이 이 부적의 힘을 경험하고 사용할 수 있습니다. 이 부적은 요술사에게 더 나은 주문 반사 능력을 제공합니다. 또한 마법으로 착용자인 요술사의 매력을 강화하여 2레벨 주문을 하나 더 기억할 수 있게 해 줍니다.
+area061,git,StoreList/2/StoreList/3/ItemList/4/DescIdentified,0,"이 부적은 요술사에게 보너스를 부여합니다. 오직 요술사만이 이 부적의 힘을 경험하고 사용할 수 있습니다. 이 부적은 요술사에게 상대 주문에 더 효과적으로 대응할 수 있는 능력을 제공합니다. 또한 마법으로 착용자인 요술사의 매력을 강화하여 2레벨 주문을 하나 더 기억할 수 있게 해 줍니다.
 
 이 특정 아이템은 벤히 익스프레스의 '캐스터즈 클레임'에서 구입한 것입니다."
 area061,git,StoreList/2/StoreList/3/ItemList/5/LocalizedName,0,지도력 호신부
@@ -25359,11 +25359,11 @@ area062,git,StoreList/0/StoreList/4/ItemList/13/LocalizedName,0,무두질한 가
 area062,git,StoreList/0/StoreList/4/ItemList/13/Description,0,이 무겁게 느껴지는 가죽 패치는 마법학자 갑옷 마법의 첫 번째 레벨을 던지기를 원하는 모든 미묘한 엮기꾼에게 유용합니다.
 area062,git,StoreList/0/StoreList/4/ItemList/13/DescIdentified,0,이 무겁게 느껴지는 가죽 패치는 마법학자 갑옷 마법의 첫 번째 레벨을 던지기를 원하는 모든 미묘한 엮기꾼에게 유용합니다.
 area062,git,StoreList/0/StoreList/4/ItemList/14/LocalizedName,0,장미꽃잎
-area062,git,StoreList/0/StoreList/4/ItemList/14/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area062,git,StoreList/0/StoreList/4/ItemList/14/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area062,git,StoreList/0/StoreList/4/ItemList/14/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area062,git,StoreList/0/StoreList/4/ItemList/14/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area062,git,StoreList/0/StoreList/4/ItemList/15/LocalizedName,0,장미꽃잎
-area062,git,StoreList/0/StoreList/4/ItemList/15/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area062,git,StoreList/0/StoreList/4/ItemList/15/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area062,git,StoreList/0/StoreList/4/ItemList/15/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area062,git,StoreList/0/StoreList/4/ItemList/15/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area062,git,StoreList/0/StoreList/4/ItemList/16/LocalizedName,0,시약 주머니
 area062,git,StoreList/0/StoreList/4/ItemList/16/Description,0,여정에 가지고 다니는 재료 주머니는 허리에 차는 방수 기능이 뛰어난 고급 천으로 꿰맨 주머니입니다.
 area062,git,StoreList/0/StoreList/4/ItemList/16/DescIdentified,0,여정에 가지고 다니는 재료 주머니는 허리에 차는 방수 기능이 뛰어난 고급 천으로 꿰맨 주머니입니다.
@@ -25434,14 +25434,14 @@ area062,git,StoreList/0/StoreList/4/ItemList/40/LocalizedName,0,결합제
 area062,git,StoreList/0/StoreList/4/ItemList/40/Description,0,"이 빨간색, 느리게 흐르는 액체는 유리병 내부에 움직일 때 붙는다. 결합제는 포션을 만들 때 두 가지 이상의 물질을 섞고 함께 유지하기 위해 사용된다."
 area062,git,StoreList/0/StoreList/4/ItemList/40/DescIdentified,0,"이 빨간색, 느리게 흐르는 액체는 유리병 내부에 움직일 때 붙는다. 결합제는 포션을 만들 때 두 가지 이상의 물질을 섞고 함께 유지하기 위해 사용된다."
 area062,git,StoreList/0/StoreList/4/ItemList/41/LocalizedName,0,장미꽃잎
-area062,git,StoreList/0/StoreList/4/ItemList/41/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area062,git,StoreList/0/StoreList/4/ItemList/41/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area062,git,StoreList/0/StoreList/4/ItemList/41/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area062,git,StoreList/0/StoreList/4/ItemList/41/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area062,git,StoreList/0/StoreList/4/ItemList/42/LocalizedName,0,장미꽃잎
-area062,git,StoreList/0/StoreList/4/ItemList/42/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area062,git,StoreList/0/StoreList/4/ItemList/42/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area062,git,StoreList/0/StoreList/4/ItemList/42/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area062,git,StoreList/0/StoreList/4/ItemList/42/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area062,git,StoreList/0/StoreList/4/ItemList/43/LocalizedName,0,장미꽃잎
-area062,git,StoreList/0/StoreList/4/ItemList/43/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-area062,git,StoreList/0/StoreList/4/ItemList/43/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area062,git,StoreList/0/StoreList/4/ItemList/43/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+area062,git,StoreList/0/StoreList/4/ItemList/43/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 area062,git,StoreList/0/StoreList/4/ItemList/44/LocalizedName,0,무두질한 가죽 조각
 area062,git,StoreList/0/StoreList/4/ItemList/44/Description,0,이 무겁게 느껴지는 가죽 패치는 마법학자 갑옷 마법의 첫 번째 레벨을 던지기를 원하는 모든 미묘한 엮기꾼에게 유용합니다.
 area062,git,StoreList/0/StoreList/4/ItemList/44/DescIdentified,0,이 무겁게 느껴지는 가죽 패치는 마법학자 갑옷 마법의 첫 번째 레벨을 던지기를 원하는 모든 미묘한 엮기꾼에게 유용합니다.
@@ -25901,25 +25901,25 @@ area066,git,StoreList/0/StoreList/1/ItemList/4/LocalizedName,0,친밀하게
 area066,git,StoreList/0/StoreList/1/ItemList/4/Description,0,"피치: ""이번 칼은 생각의 방 학생들을 염두에 두고 구입했습니다. 미스터리 예술에 몰입하고 가까이에서 자신을 방어해야 하는 모든 사람에게 적합합니다"". 이 칼은 벤히의 익스프레스에 있는 티플링 상인으로부터 왔습니다."
 area066,git,StoreList/0/StoreList/1/ItemList/4/DescIdentified,0,"피치: ""이번 칼은 생각의 방 학생들을 염두에 두고 구입했습니다. 미스터리 예술에 몰입하고 가까이에서 자신을 방어해야 하는 모든 사람에게 적합합니다"". 이 칼은 벤히의 익스프레스에 있는 티플링 상인으로부터 왔습니다."
 area066,git,StoreList/0/StoreList/1/ItemList/5/LocalizedName,0,반성
-area066,git,StoreList/0/StoreList/1/ItemList/5/Description,0,"피치:
+area066,git,StoreList/0/StoreList/1/ItemList/5/Description,0,"판매 설명:
 
-""비전술사에게 상황이 너무 벅차질 때, 이 아름다운 검은 생사와 갈림길이 될 수 있다. 마법이 깃들어 있을 뿐만 아니라, 사용자는 공격자에게 유령처럼 보일 수도 있다!""
+""비전술사에게 상황이 너무 벅차질 때, 이 아름다운 검은 생사를 가를 수 있다. 마법이 깃들어 있을 뿐만 아니라, 사용자는 공격자에게 유령처럼 보일 수도 있다!""
 
 이 검은 벤히의 익스프레스에 있는 티플링 상인에게서 얻은 것이다."
-area066,git,StoreList/0/StoreList/1/ItemList/5/DescIdentified,0,"피치:
+area066,git,StoreList/0/StoreList/1/ItemList/5/DescIdentified,0,"판매 설명:
 
-""비전술사에게 상황이 너무 벅차질 때, 이 아름다운 검은 생사와 갈림길이 될 수 있다. 마법이 깃들어 있을 뿐만 아니라, 사용자는 공격자에게 유령처럼 보일 수도 있다!""
+""비전술사에게 상황이 너무 벅차질 때, 이 아름다운 검은 생사를 가를 수 있다. 마법이 깃들어 있을 뿐만 아니라, 사용자는 공격자에게 유령처럼 보일 수도 있다!""
 
 이 검은 벤히의 익스프레스에 있는 티플링 상인에게서 얻은 것이다."
 area066,git,StoreList/0/StoreList/1/ItemList/6/LocalizedName,0,살상 일격
-area066,git,StoreList/0/StoreList/1/ItemList/6/Description,0,"피치:
+area066,git,StoreList/0/StoreList/1/ItemList/6/Description,0,"판매 설명:
 
-""이 카마는 센비아에서 온 뚱뚱한 상인으로부터 내 손에 들어왔는데, 그는 이 무기가 자신이 비참한 곤경에서 벗어나는 데 도움을 주었다고 맹세했다. 마법이 깃들어 있을 뿐만 아니라, 휘두르는 자가 '발보르'라는 단어를 속삭이면 내면의 마법이 발동된다.""
+""이 카마는 센비아에서 온 뚱뚱한 상인으로부터 내 손에 들어왔는데, 그녀는 이 무기가 자신이 비참한 곤경에서 벗어나는 데 도움을 주었다고 맹세했다. 마법이 깃들어 있을 뿐만 아니라, 휘두르는 자가 '발보르'라는 단어를 속삭이면 내면의 마법이 발동된다.""
 
 이 칼은 벤히 익스프레스에 탄 티플링 상인에게서 난 것이다."
-area066,git,StoreList/0/StoreList/1/ItemList/6/DescIdentified,0,"피치:
+area066,git,StoreList/0/StoreList/1/ItemList/6/DescIdentified,0,"판매 설명:
 
-""이 카마는 센비아에서 온 뚱뚱한 상인으로부터 내 손에 들어왔는데, 그는 이 무기가 자신이 비참한 곤경에서 벗어나는 데 도움을 주었다고 맹세했다. 마법이 깃들어 있을 뿐만 아니라, 휘두르는 자가 '발보르'라는 단어를 속삭이면 내면의 마법이 발동된다.""
+""이 카마는 센비아에서 온 뚱뚱한 상인으로부터 내 손에 들어왔는데, 그녀는 이 무기가 자신이 비참한 곤경에서 벗어나는 데 도움을 주었다고 맹세했다. 마법이 깃들어 있을 뿐만 아니라, 휘두르는 자가 '발보르'라는 단어를 속삭이면 내면의 마법이 발동된다.""
 
 이 칼은 벤히 익스프레스에 탄 티플링 상인에게서 난 것이다."
 area066,git,StoreList/0/StoreList/1/ItemList/7/LocalizedName,0,마법의 쿠크리
@@ -25971,27 +25971,27 @@ area066,git,StoreList/1/StoreList/0/ItemList/2/DescIdentified,0,"피치: ""매�
 
 이 갑옷은 벤히의 익스프레스에서 그로보에게서 얻은 것이다."
 area066,git,StoreList/1/StoreList/0/ItemList/3/LocalizedName,0,보라색
-area066,git,StoreList/1/StoreList/0/ItemList/3/Description,0,"피치:
+area066,git,StoreList/1/StoreList/0/ItemList/3/Description,0,"판매 설명:
 
-""그로보는 쪼개진 조각들이 주렁주렁 달린 어두운 갑옷은 싫어. 그로보는 숙녀한테서 갑옷을 살 때 큰 조각 때문에 엄지손가락을 다쳤어. 고집 센 여자. 그로워버가 잡아먹을 거야!""
+""그로보는 쪼개진 조각들이 주렁주렁 달린 어두운 갑옷은 싫어. 그로보는 숙녀한테서 갑옷을 살 때 큰 조각 때문에 엄지손가락을 다쳤어. 고집 센 여자. 그로보가 잡아먹을 거야!""
 
-이 갑옷은 벤히 익스프레스의 그로보가 만든 것입니다."
-area066,git,StoreList/1/StoreList/0/ItemList/3/DescIdentified,0,"피치:
+이 갑옷은 벤히 익스프레스의 그로보에게서 구한 물건입니다."
+area066,git,StoreList/1/StoreList/0/ItemList/3/DescIdentified,0,"판매 설명:
 
-""그로보는 쪼개진 조각들이 주렁주렁 달린 어두운 갑옷은 싫어. 그로보는 숙녀한테서 갑옷을 살 때 큰 조각 때문에 엄지손가락을 다쳤어. 고집 센 여자. 그로워버가 잡아먹을 거야!""
+""그로보는 쪼개진 조각들이 주렁주렁 달린 어두운 갑옷은 싫어. 그로보는 숙녀한테서 갑옷을 살 때 큰 조각 때문에 엄지손가락을 다쳤어. 고집 센 여자. 그로보가 잡아먹을 거야!""
 
-이 갑옷은 벤히 익스프레스의 그로보가 만든 것입니다."
+이 갑옷은 벤히 익스프레스의 그로보에게서 구한 물건입니다."
 area066,git,StoreList/1/StoreList/0/ItemList/4/LocalizedName,0,진글 셔츠
 area066,git,StoreList/1/StoreList/0/ItemList/4/Description,0,"설명:
 
 ""그로보는 갑옷이 내는 딸랑거리는 소리가 좋아. 그로보는 늘 딸랑거리지. 넌 딸랑거리지 마! 그로보는 딸랑거려. 지금 딸랑거리고 싶어?""
 
-이 갑옷은 벤히 익스프레스의 그로보가 만든 것이다."
+이 갑옷은 벤히 익스프레스의 그로보에게서 구한 것이다."
 area066,git,StoreList/1/StoreList/0/ItemList/4/DescIdentified,0,"설명:
 
 ""그로보는 갑옷이 내는 딸랑거리는 소리가 좋아. 그로보는 늘 딸랑거리지. 넌 딸랑거리지 마! 그로보는 딸랑거려. 지금 딸랑거리고 싶어?""
 
-이 갑옷은 벤히 익스프레스의 그로보가 만든 것이다."
+이 갑옷은 벤히 익스프레스의 그로보에게서 구한 것이다."
 area066,git,StoreList/1/StoreList/0/ItemList/5/LocalizedName,0,핏빛 하늘
 area066,git,StoreList/1/StoreList/0/ItemList/5/Description,0,"피치: ""나쁜 그로보. 그로보가 나쁘다. 그로보는 부드러운 갑옷에 피를 뿌렸다. 그로보 죄송하다. 그로보는 싸게, 싸게, 싸게 팔고 있어. 구입하실래?""
 
@@ -26025,16 +26025,16 @@ area066,git,StoreList/1/StoreList/0/ItemList/8/DescIdentified,0,"피치:
 
 이 갑옷은 벤히 특급의 그로보에게서 온 것이다."
 area066,git,StoreList/1/StoreList/0/ItemList/9/LocalizedName,0,힘겨운 것 들 을 윙윙
-area066,git,StoreList/1/StoreList/0/ItemList/9/Description,0,"피치:
+area066,git,StoreList/1/StoreList/0/ItemList/9/Description,0,"판매 설명:
 
 ""오오오! 그로보는 이 짤랑이 갑옷을 주기 싫어한다! 내가 잡아먹은 어린 소녀 눈처럼 예쁘단 말이지. 맛있었지! 너는 좀 단단하긴 하지만 그로보를 상대하기엔 아직 부족하다!""
 
-이 갑옷은 벤히 익스프레스의 그로보가 만든 것입니다."
-area066,git,StoreList/1/StoreList/0/ItemList/9/DescIdentified,0,"피치:
+이 갑옷은 벤히 익스프레스의 그로보에게서 구한 물건입니다."
+area066,git,StoreList/1/StoreList/0/ItemList/9/DescIdentified,0,"판매 설명:
 
 ""오오오! 그로보는 이 짤랑이 갑옷을 주기 싫어한다! 내가 잡아먹은 어린 소녀 눈처럼 예쁘단 말이지. 맛있었지! 너는 좀 단단하긴 하지만 그로보를 상대하기엔 아직 부족하다!""
 
-이 갑옷은 벤히 익스프레스의 그로보가 만든 것입니다."
+이 갑옷은 벤히 익스프레스의 그로보에게서 구한 물건입니다."
 area066,git,StoreList/1/StoreList/0/ItemList/10/Description,0,"피치: ""그로보는 큰 눈을 가진 큰 생물의 피부로 장갑을 만든다! 큰 치아! 큰 발! 큰 손! 큰, 큰, 큰 구슬! 큰 구슬! 큰 구슬!"" 이 장갑은 벤히의 익스프레스의 그로보에서 나온다."
 area066,git,StoreList/1/StoreList/0/ItemList/10/DescIdentified,0,"피치: ""그로보는 큰 눈을 가진 큰 생물의 피부로 장갑을 만든다! 큰 치아! 큰 발! 큰 손! 큰, 큰, 큰 구슬! 큰 구슬! 큰 구슬!"" 이 장갑은 벤히의 익스프레스의 그로보에서 나온다."
 area066,git,StoreList/1/StoreList/0/ItemList/11/LocalizedName,0,뱀의 독니
@@ -26075,12 +26075,12 @@ area066,git,StoreList/2/StoreList/0/ItemList/0/Description,0,"설명:
 
 ""그로보는 갑옷이 내는 딸랑거리는 소리가 좋아. 그로보는 늘 딸랑거리지. 넌 딸랑거리지 마! 그로보는 딸랑거려. 지금 딸랑거리고 싶어?""
 
-이 갑옷은 벤히 익스프레스의 그로보가 만든 것이다."
+이 갑옷은 벤히 익스프레스의 그로보에게서 구한 것이다."
 area066,git,StoreList/2/StoreList/0/ItemList/0/DescIdentified,0,"설명:
 
 ""그로보는 갑옷이 내는 딸랑거리는 소리가 좋아. 그로보는 늘 딸랑거리지. 넌 딸랑거리지 마! 그로보는 딸랑거려. 지금 딸랑거리고 싶어?""
 
-이 갑옷은 벤히 익스프레스의 그로보가 만든 것이다."
+이 갑옷은 벤히 익스프레스의 그로보에게서 구한 것이다."
 area066,git,StoreList/2/StoreList/0/ItemList/1/LocalizedName,0,핏빛 하늘
 area066,git,StoreList/2/StoreList/0/ItemList/1/Description,0,"피치: ""나쁜 그로보. 그로보가 나쁘다. 그로보는 부드러운 갑옷에 피를 뿌렸다. 그로보 죄송하다. 그로보는 싸게, 싸게, 싸게 팔고 있어. 구입하실래?""
 
@@ -26103,16 +26103,16 @@ area066,git,StoreList/2/StoreList/0/ItemList/3/LocalizedName,0,부드러운 물�
 area066,git,StoreList/2/StoreList/0/ItemList/3/Description,0,"피치: ""그로보는 부드러운 갑옷의 못생긴 색을 좋아하지 않지만, 그로보는 그래도 예쁜 여자에게서 사서 왔어. 맛도 좋네! 그로보 배고파."" 이 갑옷은 벤히의 익스프레스에서 그로보가 샀어."
 area066,git,StoreList/2/StoreList/0/ItemList/3/DescIdentified,0,"피치: ""그로보는 부드러운 갑옷의 못생긴 색을 좋아하지 않지만, 그로보는 그래도 예쁜 여자에게서 사서 왔어. 맛도 좋네! 그로보 배고파."" 이 갑옷은 벤히의 익스프레스에서 그로보가 샀어."
 area066,git,StoreList/2/StoreList/0/ItemList/4/LocalizedName,0,힘겨운 것 들 을 윙윙
-area066,git,StoreList/2/StoreList/0/ItemList/4/Description,0,"피치:
+area066,git,StoreList/2/StoreList/0/ItemList/4/Description,0,"판매 설명:
 
 ""오오오! 그로보는 이 짤랑이 갑옷을 주기 싫어한다! 내가 잡아먹은 어린 소녀 눈처럼 예쁘단 말이지. 맛있었지! 너는 좀 단단하긴 하지만 그로보를 상대하기엔 아직 부족하다!""
 
-이 갑옷은 벤히 익스프레스의 그로보가 만든 것입니다."
-area066,git,StoreList/2/StoreList/0/ItemList/4/DescIdentified,0,"피치:
+이 갑옷은 벤히 익스프레스의 그로보에게서 구한 물건입니다."
+area066,git,StoreList/2/StoreList/0/ItemList/4/DescIdentified,0,"판매 설명:
 
 ""오오오! 그로보는 이 짤랑이 갑옷을 주기 싫어한다! 내가 잡아먹은 어린 소녀 눈처럼 예쁘단 말이지. 맛있었지! 너는 좀 단단하긴 하지만 그로보를 상대하기엔 아직 부족하다!""
 
-이 갑옷은 벤히 익스프레스의 그로보가 만든 것입니다."
+이 갑옷은 벤히 익스프레스의 그로보에게서 구한 물건입니다."
 area066,git,StoreList/2/StoreList/0/ItemList/5/LocalizedName,0,그로보 가죽
 area066,git,StoreList/2/StoreList/0/ItemList/5/Description,0,"피치: ""그로보는 큰 눈을 가진 큰 생물의 피부로 장갑을 만든다! 큰 치아! 큰 발! 큰 손! 큰, 큰, 큰 구슬! 큰 구슬! 큰 구슬!"" 이 장갑은 벤히의 익스프레스의 그로보에서 나온다."
 area066,git,StoreList/2/StoreList/0/ItemList/5/DescIdentified,0,"피치: ""그로보는 큰 눈을 가진 큰 생물의 피부로 장갑을 만든다! 큰 치아! 큰 발! 큰 손! 큰, 큰, 큰 구슬! 큰 구슬! 큰 구슬!"" 이 장갑은 벤히의 익스프레스의 그로보에서 나온다."
@@ -26200,14 +26200,14 @@ area066,git,StoreList/4/StoreList/1/ItemList/2/DescIdentified,0,"피치:
 
 이 칼은 벤히의 익스프레스에서 티플링 상인으로부터 온 것이다."
 area066,git,StoreList/4/StoreList/1/ItemList/3/LocalizedName,0,반성
-area066,git,StoreList/4/StoreList/1/ItemList/3/Description,0,"피치:
+area066,git,StoreList/4/StoreList/1/ItemList/3/Description,0,"판매 설명:
 
-""비전술사에게 상황이 너무 벅차질 때, 이 아름다운 검은 생사와 갈림길이 될 수 있다. 마법이 깃들어 있을 뿐만 아니라, 사용자는 공격자에게 유령처럼 보일 수도 있다!""
+""비전술사에게 상황이 너무 벅차질 때, 이 아름다운 검은 생사를 가를 수 있다. 마법이 깃들어 있을 뿐만 아니라, 사용자는 공격자에게 유령처럼 보일 수도 있다!""
 
 이 검은 벤히의 익스프레스에 있는 티플링 상인에게서 얻은 것이다."
-area066,git,StoreList/4/StoreList/1/ItemList/3/DescIdentified,0,"피치:
+area066,git,StoreList/4/StoreList/1/ItemList/3/DescIdentified,0,"판매 설명:
 
-""비전술사에게 상황이 너무 벅차질 때, 이 아름다운 검은 생사와 갈림길이 될 수 있다. 마법이 깃들어 있을 뿐만 아니라, 사용자는 공격자에게 유령처럼 보일 수도 있다!""
+""비전술사에게 상황이 너무 벅차질 때, 이 아름다운 검은 생사를 가를 수 있다. 마법이 깃들어 있을 뿐만 아니라, 사용자는 공격자에게 유령처럼 보일 수도 있다!""
 
 이 검은 벤히의 익스프레스에 있는 티플링 상인에게서 얻은 것이다."
 area066,git,StoreList/4/StoreList/1/ItemList/4/LocalizedName,0,마법의 쿠크리
@@ -26255,14 +26255,14 @@ area066,git,StoreList/5/StoreList/1/ItemList/1/DescIdentified,0,"선전 문구:
 
 이 검은 벤히 익스프레스의 티플링 상인에게서 난 것이다."
 area066,git,StoreList/5/StoreList/1/ItemList/2/LocalizedName,0,반성
-area066,git,StoreList/5/StoreList/1/ItemList/2/Description,0,"피치:
+area066,git,StoreList/5/StoreList/1/ItemList/2/Description,0,"판매 설명:
 
-""비전술사에게 상황이 너무 벅차질 때, 이 아름다운 검은 생사와 갈림길이 될 수 있다. 마법이 깃들어 있을 뿐만 아니라, 사용자는 공격자에게 유령처럼 보일 수도 있다!""
+""비전술사에게 상황이 너무 벅차질 때, 이 아름다운 검은 생사를 가를 수 있다. 마법이 깃들어 있을 뿐만 아니라, 사용자는 공격자에게 유령처럼 보일 수도 있다!""
 
 이 검은 벤히의 익스프레스에 있는 티플링 상인에게서 얻은 것이다."
-area066,git,StoreList/5/StoreList/1/ItemList/2/DescIdentified,0,"피치:
+area066,git,StoreList/5/StoreList/1/ItemList/2/DescIdentified,0,"판매 설명:
 
-""비전술사에게 상황이 너무 벅차질 때, 이 아름다운 검은 생사와 갈림길이 될 수 있다. 마법이 깃들어 있을 뿐만 아니라, 사용자는 공격자에게 유령처럼 보일 수도 있다!""
+""비전술사에게 상황이 너무 벅차질 때, 이 아름다운 검은 생사를 가를 수 있다. 마법이 깃들어 있을 뿐만 아니라, 사용자는 공격자에게 유령처럼 보일 수도 있다!""
 
 이 검은 벤히의 익스프레스에 있는 티플링 상인에게서 얻은 것이다."
 area066,git,StoreList/6/LocName,0,_FIREFLY
@@ -26942,10 +26942,10 @@ area072,git,StoreList/0/StoreList/1/ItemList/15/DescIdentified,0,"""적이 가�
 
 이 무기는 러너스 엔드의 가게 '먼 곳의 한 방'에서 가져온 것이다."
 area072,git,StoreList/0/StoreList/1/ItemList/16/LocalizedName,0,친족 살인자
-area072,git,StoreList/0/StoreList/1/ItemList/16/Description,0,"""투사체를 발사하기 전에 이 투석구를 몇 번 휘돌리면 더 강력한 타격이 가해집니다.
+area072,git,StoreList/0/StoreList/1/ItemList/16/Description,0,"""투사체를 발사하기 전에 이 투석구를 몇 번 휘돌리면 더 강력한 타격이 가해집니다.""
 
 이 무기는 러너스 엔드의 상점인 '멀리서 쏜 화살'에서 판매하는 것입니다."
-area072,git,StoreList/0/StoreList/1/ItemList/16/DescIdentified,0,"""투사체를 발사하기 전에 이 투석구를 몇 번 휘돌리면 더 강력한 타격이 가해집니다.
+area072,git,StoreList/0/StoreList/1/ItemList/16/DescIdentified,0,"""투사체를 발사하기 전에 이 투석구를 몇 번 휘돌리면 더 강력한 타격이 가해집니다.""
 
 이 무기는 러너스 엔드의 상점인 '멀리서 쏜 화살'에서 판매하는 것입니다."
 area072,git,StoreList/0/StoreList/1/ItemList/17/LocalizedName,0,불타
@@ -29311,10 +29311,10 @@ test,git,StoreList/0/StoreList/1/ItemList/1/DescIdentified,0,"""이 작은 칼�
 
 이 칼은 컷백 캣 골목의 노점상에게서 샀습니다."
 test,git,StoreList/0/StoreList/1/ItemList/2/LocalizedName,0,일렉트릭 딥
-test,git,StoreList/0/StoreList/1/ItemList/2/Description,0,"""물이 가까이 있을 때는 조심해야 한다. 이 검은 물과 아주 안 좋은 반응을 일으키기 때문이지. 그렇지 않다면, 이 검을 적의 배에 꽂아 넣어라. 상처에 강한 충격이 전해져 추가적인 고통을 줄 것이다.""
+test,git,StoreList/0/StoreList/1/ItemList/2/Description,0,"""물이 가까이 있을 때는 조심해야 한다. 이 검은 물과 아주 안 좋은 반응을 일으키기 때문이지. 그렇지 않다면, 이 검을 적의 배에 꽂아 넣어라. 상처에 강한 전기 충격이 전해져 추가적인 고통을 줄 것이다.""
 
 이 특정 검은 컷백 캣 앨리의 길가에서 구입한 것이다."
-test,git,StoreList/0/StoreList/1/ItemList/2/DescIdentified,0,"""물이 가까이 있을 때는 조심해야 한다. 이 검은 물과 아주 안 좋은 반응을 일으키기 때문이지. 그렇지 않다면, 이 검을 적의 배에 꽂아 넣어라. 상처에 강한 충격이 전해져 추가적인 고통을 줄 것이다.""
+test,git,StoreList/0/StoreList/1/ItemList/2/DescIdentified,0,"""물이 가까이 있을 때는 조심해야 한다. 이 검은 물과 아주 안 좋은 반응을 일으키기 때문이지. 그렇지 않다면, 이 검을 적의 배에 꽂아 넣어라. 상처에 강한 전기 충격이 전해져 추가적인 고통을 줄 것이다.""
 
 이 특정 검은 컷백 캣 앨리의 길가에서 구입한 것이다."
 test,git,StoreList/0/StoreList/1/ItemList/3/Description,0,"""특별한 곳에 몰래 들어가야 하는데 그럴 능력이 부족했던 적 있나? 이 작은 칼은 필요할 때 필요한 도움을 줄 수 있다.""
@@ -30043,8 +30043,8 @@ trade,git,StoreList/0/StoreList/4/ItemList/8/DescIdentified,0,이 빛나는 노�
 trade,git,StoreList/1/LocName,0,CRHALF_MERCHANT
 trade,git,StoreList/2/LocName,0,SHOP_CRUN_DAGG
 trade,git,StoreList/2/StoreList/1/ItemList/0/LocalizedName,0,멋진 단검
-trade,git,StoreList/2/StoreList/1/ItemList/0/Description,0,"""멋지지 않나? 블러드 러너 호에서 막 가져온 거야! 이 단검은 경이의 땅 마즈티카에서 건너온 거지. 제사에 두세 번은 쓰였던 물건이라고 하더군."""
-trade,git,StoreList/2/StoreList/1/ItemList/0/DescIdentified,0,"""멋지지 않나? 블러드 러너 호에서 막 가져온 거야! 이 단검은 경이의 땅 마즈티카에서 건너온 거지. 제사에 두세 번은 쓰였던 물건이라고 하더군."""
+trade,git,StoreList/2/StoreList/1/ItemList/0/Description,0,"""멋지지 않나? 블러드 러너 호에서 막 가져온 거야! 이 단검은 경이의 땅 마즈티카에서 건너온 거지. 제사에 한 번 이상 쓰였던 물건이라고 하더군."""
+trade,git,StoreList/2/StoreList/1/ItemList/0/DescIdentified,0,"""멋지지 않나? 블러드 러너 호에서 막 가져온 거야! 이 단검은 경이의 땅 마즈티카에서 건너온 거지. 제사에 한 번 이상 쓰였던 물건이라고 하더군."""
 trade,git,StoreList/2/StoreList/1/ItemList/1/LocalizedName,0,손 으로 조각 된 칼
 trade,git,StoreList/2/StoreList/1/ItemList/1/Description,0,"""아주 훌륭한 칼이오. 최대의 피해를 주도록 휘어져 있고 손질하기도 쉽지! 특별할 건 없지만 곤경에 처했을 때 이만한 게 없지."""
 trade,git,StoreList/2/StoreList/1/ItemList/1/DescIdentified,0,"""아주 훌륭한 칼이오. 최대의 피해를 주도록 휘어져 있고 손질하기도 쉽지! 특별할 건 없지만 곤경에 처했을 때 이만한 게 없지."""
@@ -30210,11 +30210,11 @@ trade,git,StoreList/4/StoreList/4/ItemList/58/DescIdentified,0,멜프스 산성 
 trade,git,StoreList/4/StoreList/4/ItemList/59/LocalizedName,0,분쇄된 은
 trade,git,StoreList/4/StoreList/4/ItemList/59/DescIdentified,0,모든 종류의 조선으로부터 보호를 위해 마법에 사용되었습니다.
 trade,git,StoreList/4/StoreList/4/ItemList/60/LocalizedName,0,장미꽃잎
-trade,git,StoreList/4/StoreList/4/ItemList/60/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-trade,git,StoreList/4/StoreList/4/ItemList/60/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+trade,git,StoreList/4/StoreList/4/ItemList/60/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+trade,git,StoreList/4/StoreList/4/ItemList/60/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 trade,git,StoreList/4/StoreList/4/ItemList/61/LocalizedName,0,장미꽃잎
-trade,git,StoreList/4/StoreList/4/ItemList/61/Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-trade,git,StoreList/4/StoreList/4/ItemList/61/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+trade,git,StoreList/4/StoreList/4/ItemList/61/Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+trade,git,StoreList/4/StoreList/4/ItemList/61/DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 trade,git,StoreList/4/StoreList/4/ItemList/62/LocalizedName,0,썩은 계란
 trade,git,StoreList/4/StoreList/4/ItemList/62/DescIdentified,0,악취 구름 주문에서 사용됩니다.
 trade,git,StoreList/4/StoreList/4/ItemList/63/LocalizedName,0,썩은 계란
@@ -30956,7 +30956,7 @@ module,jrl,Categories/11/EntryList/5/Text,0,"위치: 사상실 상태: Venda와 
 module,jrl,Categories/11/EntryList/6/Text,0,"장소: 사색의 방
 상태: 미완료
 
-탑에서 빠져나갈 방법을 찾아 연구실로 가서 물질 승강기 물약과 추적자 물약을 조제한 다음, 이레나의 방에 있는 말라붙은 혈흔을 조사해야 할 것 같다."
+탑에서 빠져나갈 방법을 찾아 연구실로 가서 물질 채취 물약과 추적자 물약을 조제한 다음, 이레나의 방에 있는 말라붙은 혈흔을 조사해야 할 것 같다."
 module,jrl,Categories/11/EntryList/7/Text,0,"위치: 생각의 방
 상태: 미완료
 
@@ -31037,7 +31037,7 @@ module,jrl,Categories/13/EntryList/7/Text,0,"위치: 맨드레이크 루트
 
 맨드레이크 루트의 골목 끝 쓰레기더미에 버려져 있던 다위엔의 진흙투성이 신발과 연보라색 상의를 발견했습니다. 멀지 않은 곳에 하수도 안쪽에서 새로 채운 자물쇠가 달린 하수구 격자가 있었는데, 이는 하수도 안쪽에서 문이 잠겼음을 의미합니다.
 
-다위엔이 하수도 안으로 끌려간 게 분명하니, 다른 진입로를 찾아봐야겠습니다."
+다위엔이 하수도 안으로 끌려간 거라면, 다른 진입로를 찾아봐야겠습니다."
 module,jrl,Categories/13/EntryList/8/Text,0,"위치: 도시 아래 상태: 불완전. 비록 나는 팔리스와 함께 그의 여동생 웬드라를 찾기 위해 이곳에 내려갔지만, 빌라에서 실종된 어린 소녀인 다르비언을 찾기 위해 눈을 뜨는 것이 좋은 생각이었다. 나는 다르비언의 진흙스러운 신발과 밝은 보라색 톱을 발견했다. 둘 다 만드라크 루트에서 골목 끝에 쓰레기 쌓여있었다. 짧은 거리에 세로 격리대가 있었다. 내부에 신선한 잠금이 있었고, 그들은 세로 내부에서 잠금되었다고 말했다."
 module,jrl,Categories/13/EntryList/9/Text,0,"위치: 시내 아래
 상태: 거의 완료
@@ -31266,7 +31266,7 @@ module,jrl,Categories/25/EntryList/1/Text,0,위치: Gypsy's Goods STATUS: 완성
 module,jrl,Categories/25/EntryList/2/Text,0,"위치: 황금 술잔
 상태: 완료
 
-마로는 선주물에 매우 만족했고 내가 그를 위해 시간을 내어 가져다준 것에 고마워했다. 거기에 있는 동안 그에게서 몇 디나르를 우려내기까지 했다!"
+마로는 선물에 매우 만족했고 내가 그를 위해 시간을 내어 가져다준 것에 고마워했다. 거기에 있는 동안 그에게서 몇 디나르를 우려내기까지 했다!"
 module,jrl,Categories/26/Name,0,알마레이벤: 미드나이트 골목 유령
 module,jrl,Categories/26/EntryList/0/Text,0,장소: 스트립 상태: 불완전 한 인간 암컷의 절단되고 떠 있는 머리는 밤중에 도크 워드 내 스트립의 한 골목에서 조용히 지나갔다. 그녀의 머리는 그녀의 몸에서 찢어진 것처럼 보였습니다. 그녀의 눈은 그녀의 머리의 뒷부분에 둥글고 있었다. 이 특별한 영과 소통하려면 먼저 한 병을 만들어야 합니다.
 module,jrl,Categories/26/EntryList/1/Text,0,"장소: 스트립 상태: 완전 닷크 워드 내 스트립 속 골목을 괴롭히는 영은 숨겨진 사회의 달리는 역할을 했다고 보인 것 같습니다. 아르바는 분명히 암흑이라고 부르는 단체가 살해당했고 그녀는 이러한 방식으로 살해된 유일한 덤프 사회의 달리는 사람이 아니었다. 최근 알브라이벤에서 사라지는 The Hidden Society의 보고서와 함께, 나는 이 이상한 단체가 전체 사회를 죽일 수 있었는지 궁금해하기 시작했습니다."
@@ -31337,7 +31337,7 @@ module,jrl,Categories/31/EntryList/3/Text,0,"위치: 라일크 로프트 상태:
 module,jrl,Categories/31/EntryList/4/Text,0,"장소 : 라일락 로프트
 상태 : 완료
 
-썩은내 라일리를 만났으나, 내가 아무것도 원하지 않는다고 하자 그는 그리 반기지 않았다. 나는 곧바로 쫓겨나 거리 내동댕이쳐졌다."
+썩은내 라일리를 만났으나, 내가 아무것도 원하지 않는다고 하자 그는 그리 반기지 않았다. 나는 곧바로 쫓겨나 거리로 내동댕이쳐졌다."
 module,jrl,Categories/31/EntryList/5/Text,0,위치: 라일크 로프트 상태: 완전 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로프트 로
 module,jrl,Categories/32/Name,0,알마레이벤: 뱀 물림
 module,jrl,Categories/32/EntryList/0/Text,0,"위치: Almraiven STATUS: 불완전 이레나 의 침대의 밑 에서 가져온 혈액 샘플 은 그 를 죽인 뱀 이 주입 한 독 때문 에 녹색 색 을 띠고 있습니다. 아마도 루아누 이나 플라우크 는 그 지역 에 있는 어떤 뱀 이도 몇 초 이내 사람 을 죽일 수 있는 능력을 가지고 있을 것 을 알고 있을 것 이다. 나는 단지 가 없고, 그 를 덮을 수 있는 도시 의 많은 곳 이 있다. . . ."
@@ -31642,7 +31642,7 @@ module,jrl,Categories/44/EntryList/8/Text,0,위치: 도시 상태 아래: 완전
 module,jrl,Categories/44/EntryList/9/Text,0,"위치: 도시 아래
 상태: 실패
 
-무슨 이유에서인지 윈드라의 감염을 치료할 수 없었고, 그녀는 결국 웨어포크 일원으로 변해 나를 공격했다. 달리 방법이 없어 그녀를 처분할 수밖에 없었다."
+무슨 이유에서인지 웬드라의 감염을 치료할 수 없었고, 그녀는 결국 웨어포크 일원으로 변해 나를 공격했다. 달리 방법이 없어 그녀를 처분할 수밖에 없었다."
 module,jrl,Categories/44/EntryList/10/Text,0,"위치: 도시 지하
 상태: 거의 완료
 
@@ -31689,7 +31689,7 @@ module,jrl,Categories/45/EntryList/15/Text,0,"위치: 황혼의 선술집
 
 쪽지에 적힌 위치를 확인하려면 루아누나 플라우스와 이야기하는 것이 좋겠다."
 module,jrl,Categories/45/EntryList/16/Text,0,"위치: 만드라크 노선 상태: 업데이트, 불완전하다 루아누와 이야기를 나눴는데, 그녀는 무역선과 서쪽 도로 이용자들에 대한 소식이 미르 숲이 통제를 벗어난다고 말했다. 루아누는 내가 도크 워드나 스트립에서 배를 타고 보트를 찾도록 제안했습니다."
-module,jrl,Categories/45/EntryList/17/Text,0,"위치: 에버닝 도적
+module,jrl,Categories/45/EntryList/17/Text,0,"위치: 에버버닝 로그
 상태: 업데이트됨, 미완료
 
 플라우스와 이야기를 나누었는데, 그는 상선들과 서쪽 길을 이용하는 여행자들의 말을 빌려 미르 숲이 통제 불능 상태로 자라나고 있다고 했다.
@@ -32131,7 +32131,7 @@ crun_com_npc9,utc,Description,0,"붉은색과 밝은 녹색의 천이 이 인간
 crun_fish_npc,utc,FirstName,0,인간 남성
 crun_fish_npc,utc,Description,0,의자에 앉아 평민들이 지나다니는 것을 지켜보고 있는 이 남성에게서는 강한 생선 냄새가 납니다.
 crun_rnd_f1,utc,FirstName,0,인간 여성
-crun_rnd_f1,utc,Description,0,휴식을 취하며 카라반 런을 걷는 사람들을 구경하는 이 인간 여성의 오후 따스한 햇살 속에서 주황색 머리카락이 빛난다. 그녀의 수수한 파란색 로브에는 몇 개의 붉은색 장식과 밧줄 벨트가 있다. 그녀는 당신을 보며 가끔 하품을 한다.
+crun_rnd_f1,utc,Description,0,카러밴 런을 오가는 사람들을 한가롭게 구경하는 이 인간 여성의 주황색 머리카락이 오후의 따스한 햇살에 빛난다. 그녀의 수수한 파란색 로브에는 몇 개의 붉은색 장식과 밧줄 벨트가 있다. 그녀는 당신을 보며 가끔 하품을 한다.
 crun_rnd_f2,utc,FirstName,0,인간 여성
 crun_rnd_f2,utc,Description,0,"만약 이 여자의 코가 더 높을 수 있다면, 그녀는 공중에서 떠다니고 있을 겁니다. 누군가 실수로 앉아 있는 동안 옷을 닦는 동안 항상 옷을 닦고 있습니다."
 crun_rnd_m1,utc,FirstName,0,인간 남성
@@ -32274,7 +32274,7 @@ horse_walk_npc1,utc,Description,0,"이 인간 남성의 윗입술이 이상하�
 horse_walk_npc2,utc,FirstName,0,인간 소년
 horse_walk_npc2,utc,Description,0,거리의 먼지와 다른 물건들이 무작위로 버려지고 이 어린 소년의 은 머리카락에 갇혀 있습니다. 그의 옷과 은 옷은 거리에서 생계를 사는 사람들의 옷입니다. 그는 주변에서 방황하면서 당신에게 별로 관심을 기울이지 않습니다.
 human,utc,FirstName,0,인간 여성
-human,utc,Description,0,"이 인간 여성은 아직 수거되지 않은 전령들을 분류하느라 여념이 없다. 카운터 위에 산더미 같이 쌓인 일에 정신이 팔렸는지, 당신이 러너의 상점에 들어온 것도 아직 알아차리지 못한 눈치다."
+human,utc,Description,0,"이 인간 여성은 아직 찾아가지 않은 전갈을 분류하느라 여념이 없다. 카운터 위에 산더미 같이 쌓인 일에 정신이 팔렸는지, 당신이 러너의 상점에 들어온 것도 아직 알아차리지 못한 눈치다."
 humanmale,utc,FirstName,0,인간 남성
 izmage,utc,FirstName,0,인간 남성
 izmage,utc,Description,0,"이 사람 의 옷 을 만든 오렌지색 의 와 은 이자나기 협회 의 옷 이다. 이 사람 의 손가락 이 당신 앞 에서 엮어지기 시작 할 때, 손 들 을 따라 무거운 표징 이 빛 으로 빛 을 다!"
@@ -32295,7 +32295,7 @@ king_guard5,utc,Description,0,"느긋한 하품이 이 경비병의 얼굴을 �
 king_kid1,utc,FirstName,0,인간 소년
 king_kid1,utc,Description,0,"이 어린 소년 은 어린 소녀 와 타그 게임 을 하면서 당신 에 대한 관심 을 거의 나타내지 않는다. 눈 으로 접촉 할 때, 그 소년 은 얼굴 에서 긴 발자국 을 닦아야 한다."
 king_kid2,utc,FirstName,0,인간 소녀
-king_kid2,utc,Description,0,잠시 후 아이들과 술래잡기를 하는 이 어린 소녀의 웃음소리가 근처 분수의 물줄기 소리를 뚫고 들려온다. 이따금 당신이 자신을 바라보고 있는 것을 눈치챌 때마다 그녀는 혀를 쏙 내밀고는 이내 다시 달아나 버린다.
+king_kid2,utc,Description,0,조금 떨어진 곳에서 소년과 술래잡기를 하는 이 어린 소녀의 웃음소리가 근처 분수의 물줄기 소리를 뚫고 들려온다. 이따금 당신이 자신을 바라보고 있는 것을 눈치챌 때마다 그녀는 혀를 쏙 내밀고는 이내 다시 달아나 버린다.
 king_patrol1,utc,FirstName,0,인간 남성
 king_patrol1,utc,Description,0,"이 경비원은 무거운 갑옷을 입고 있지만, 지나가면서 소리가 나지 않습니다. 방패는 기이한 에너지를 발산하면서, 반대 손에 든 검은 부드럽게 빛나고 있습니다."
 king_patrol2,utc,FirstName,0,인간 남성
@@ -32535,7 +32535,7 @@ tavern_npc_021,utc,Description,0,"이 인간 남성의 얼굴의 진지한 모�
 tavern_npc_022,utc,FirstName,0,단골손님
 tavern_npc_022,utc,Description,0,"이제는 엄마에게 데려오고 싶지 않은 녀석이다! 이 매우 큰 여성은 하프오크로, 근육의 크기와 함께 피부의 가벼운 녹색과 머리카락의 기름진 색이 그 사실을 더욱 분명히 한다."
 tavern_npc_023,utc,FirstName,0,단골손님
-tavern_npc_023,utc,Description,0,"이 하플링 여성은 아무 일도 없다는 듯 태연한 척하면서도 끊임없이 공동실의 다른 손님들을 경계하는 것이 뭔가 수상쩍어 보인다. 당신이 자신을 쳐다보는 것을 눈치채자, 그녀는 재빨리 돌아아서 빈 병을 홀짝이기 시작한다."
+tavern_npc_023,utc,Description,0,"이 하플링 여성은 아무 일도 없다는 듯 태연한 척하면서도 끊임없이 공동실의 다른 손님들을 경계하는 것이 뭔가 수상쩍어 보인다. 당신이 자신을 쳐다보는 것을 눈치채자, 그녀는 재빨리 돌아서 빈 병을 홀짝이기 시작한다."
 tavern_npc_024,utc,FirstName,0,단골손님
 tavern_npc_024,utc,Description,0,"당신이 도착하기 훨씬 전에 이 왜성남자는 맑은 상태였지만 공동실에서 많은 시간을 보낸 후, 그는 음주한 상태에서 잘 지나갔다. 그의 은 은 음료, 맥주, 와인, 심지어 물 때문에 젖어있다. 한 번 간헐적으로 그는 발에 큰, 폐가 가득한 튀어나온 그의 입에서 발발."
 tavern_npc_025,utc,FirstName,0,단골손님
@@ -32597,7 +32597,7 @@ ts_rnd_m3,utc,Description,0,"못생긴 하프오크가 당신이 훑어보는 �
 ts_sit_npc,utc,FirstName,0,인간 여성
 ts_sit_npc,utc,Description,0,"이 여자가 착용하는 갑옷에서 반짝이는 빛은 매우 밝고, 그 색은 그녀가 의자에 앉는 자세를 바꿀 때마다 변합니다. 긴 낡은 검은색 머리카락은 뚫린 귀를 덮고 있으며, 그녀의 자주색 눈은 주변 환경을 살펴봅니다."
 unuwen,utc,FirstName,0,에테르화된 존재
-unuwen,utc,Description,0,이 인간 여성은 당신이 죽은 자들의 땅에서 소환한 실험실 조수 유우벤입니다. 그녀의 영체 형태는 입고 있는 갑옷에서 튀어나온 불쾌하고 날카로운 가시들로 덮여 있습니다. 그녀는 당신을 바라볼 때 혐오감으로 눈을 번뜩입니다.
+unuwen,utc,Description,0,이 인간 여성은 당신이 죽은 자들의 땅에서 소환한 실험실 조수 유우벤입니다. 그녀의 영체 형태는 입고 있는 갑옷에서 튀어나온 불쾌하고 날카로운 가시들로 덮여 있습니다. 당신이 그녀를 바라보면 그녀는 혐오감으로 눈을 번뜩입니다.
 vi_ambush_npc1,utc,FirstName,0,인간 소년
 vi_ambush_npc1,utc,Description,0,"이 어린 인간 소년의 얼굴은 두려움으로 가득 차 있다! 눈물이 그 얼굴을 타고 흐르며, 그는 숨을 쉬는 동안 계속 숨을 가다듬는다. 피는 그의 옷과 두 손을 적신 채였다."
 vi_ambush_npc2,utc,FirstName,0,인간 남성
@@ -33998,10 +33998,10 @@ it_mring009,uti,DescIdentified,0,"""세상에는 부정한 피조물들이 참 �
 이 반지는 벤히의 익스프레스에 있는 캐스터스 클레임에서 구입한 것이다."
 it_mring010,uti,Description,0,"""세상에 아주 흔히 널린 이런 특수한 반지들은 손가락에 끼우는 모든 이에게 추가적인 보호 효과를 부여해 주지.""
 
-이 반지는 벤히의 특급 배송을 통해 캐스터즈 클레임에서 구입한 것이다."
+이 반지는 벤히 익스프레스에 있는 캐스터즈 클레임에서 구입한 것이다."
 it_mring010,uti,DescIdentified,0,"""세상에 아주 흔히 널린 이런 특수한 반지들은 손가락에 끼우는 모든 이에게 추가적인 보호 효과를 부여해 주지.""
 
-이 반지는 벤히의 특급 배송을 통해 캐스터즈 클레임에서 구입한 것이다."
+이 반지는 벤히 익스프레스에 있는 캐스터즈 클레임에서 구입한 것이다."
 it_mring014,uti,LocalizedName,0,스미머
 it_mring014,uti,Description,0,"이 반지는 에블린 사상가 들 이 가장 좋아하는 반지 이다. 많은 신입생 들 은 이 종류 의 반지를 구입 하여 밤 에 공부 할 수 있도록 하거나 필요 시 에 추가 가 빛 을 줄 수 있도록 한다"". 이 반지는 베니 에스프레스 에 대한 카스터 의 주장 에서 구입 되었다."
 it_mring014,uti,DescIdentified,0,"이 반지는 에블린 사상가 들 이 가장 좋아하는 반지 이다. 많은 신입생 들 은 이 종류 의 반지를 구입 하여 밤 에 공부 할 수 있도록 하거나 필요 시 에 추가 가 빛 을 줄 수 있도록 한다"". 이 반지는 베니 에스프레스 에 대한 카스터 의 주장 에서 구입 되었다."
@@ -34015,7 +34015,7 @@ it_mthnmisc019,uti,LocalizedName,0,보석 장식
 it_mthnmisc019,uti,Description,0,"이것은 보석으로 장식한 조각입니다. 체리가 달린 가지에 작은 새가 앉아 있고, 체리 하나하나가 짙은 붉은빛으로 반짝입니다."
 it_mthnmisc019,uti,DescIdentified,0,"이것은 보석으로 장식한 조각입니다. 체리가 달린 가지에 작은 새가 앉아 있고, 체리 하나하나가 짙은 붉은빛으로 반짝입니다."
 it_sparscr003,uti,LocalizedName,0,산성 분사
-it_sparscr003,uti,DescIdentified,0,"시전자 레벨(s): 마법사 / 요술사 0
+it_sparscr003,uti,DescIdentified,0,"시전자 레벨: 마법사 / 요술사 0
 선천적인 레벨: 0
 학파: 소환술
 속성: 산성
@@ -34024,7 +34024,7 @@ it_sparscr003,uti,DescIdentified,0,"시전자 레벨(s): 마법사 / 요술사 0
 효과 범위 / 대상: 단일
 지속 시간: 즉발
 추가 대응 주문:
-내성림: 없음
+내성굴림: 없음
 주문 저항: 있음"
 it_torch002,uti,LocalizedName,0,살아 움직이는 촛불
 item,uti,LocalizedName,0,독수리 깃털의
@@ -34145,14 +34145,14 @@ kcdockpaperc,uti,DescIdentified,0,"이것은 알마라이벤 항구를 떠나는
 kcdockpapers,uti,LocalizedName,0,검증 신청 서류 미완성
 kcdockpapers,uti,Description,0,"알마라이벤 항구를 떠나는 화물에 필요한 미완료 검증 요청 양식입니다.
 
-카라반 런의 워터스 엣지 주인으로부터 받았으며, 킹스코트의 부두 노동자가 건네주었습니다.
+킹스코트의 부두 노동자가 건네주었으며, 카라반 런의 워터스 엣지 주인이 도장을 찍었습니다.
 
-이 특정 검증 요청 양식에는 더 플릿에서 찾을 수 있는 바도의 직인이 아직 필요합니다."
+이 특정 검증 요청 양식에는 더 스플릿에서 찾을 수 있는 바도의 직인이 아직 필요합니다."
 kcdockpapers,uti,DescIdentified,0,"알마라이벤 항구를 떠나는 화물에 필요한 미완료 검증 요청 양식입니다.
 
-카라반 런의 워터스 엣지 주인으로부터 받았으며, 킹스코트의 부두 노동자가 건네주었습니다.
+킹스코트의 부두 노동자가 건네주었으며, 카라반 런의 워터스 엣지 주인이 도장을 찍었습니다.
 
-이 특정 검증 요청 양식에는 더 플릿에서 찾을 수 있는 바도의 직인이 아직 필요합니다."
+이 특정 검증 요청 양식에는 더 스플릿에서 찾을 수 있는 바도의 직인이 아직 필요합니다."
 kchammer,uti,LocalizedName,0,해머 쇠뇌화살
 kchammer,uti,Description,0,이것은 아주 멋진 구조용 망치입니다. 나무판에 못을 박는데 좋을 것입니다.
 kchammer,uti,DescIdentified,0,이것은 아주 멋진 구조용 망치입니다. 나무판에 못을 박는데 좋을 것입니다.
@@ -34302,7 +34302,7 @@ naptime,uti,LocalizedName,0,낮잠 시간
 naptime,uti,Description,0,이 화살들을 손에 쥐자 찌릿찌릿한 느낌이 든다.
 naptime,uti,DescIdentified,0,"낮잠 화살은 목표물을 마법으로 잠들게 할 확률이 있습니다.
 
-이 볼트 모음은 맨드라크 가스길에 위치한 '우즈 앤 굿즈'라는 현지 상점에서 만들어졌습니다."
+이 볼트 모음은 맨드라크 길에 위치한 '우즈 앤 굿즈'라는 현지 상점에서 만들어졌습니다."
 neck_missiles,uti,LocalizedName,0,금 목걸이
 neck_missiles,uti,Description,0,이건 단순히 값싼 메달리온일 뿐이야.
 neck_missiles,uti,DescIdentified,0,"진정한 본성이 드러난 이 목걸이는 여섯 개의 금색 구가 매달려 있는 금색 사슬처럼 보인다. 구는 착용자가 쉽게 떼어낼 수 있으며, 멀리 던질 수 있다. 구가 떨어져 나가면 마법의 힘을 뿜어낸다.
@@ -34411,7 +34411,7 @@ ringofhealth,uti,LocalizedName,0,건강 반지
 ringofhealth,uti,Description,0,이 은 반지는 서로 직각직선들을 굽혀야 합니다.
 ringofhealth,uti,DescIdentified,0,"건강의 반지에는 생명을 주는 물의 물결무늬가 새겨져 있으며 착용자에게 여러 가지 혜택을 제공합니다. 이 반지는 착용자가 다양한 방식으로 상처를 치유할 수 있도록 돕습니다. 치유 마법이 깃들어 있어 착용자 자신이나 다른 이의 열린 상처를 치유할 수 있습니다.
 
-이 특정 아이템은 The Split에 위치한 The Gifthouse에서 구입한 것입니다."
+이 특정 아이템은 더 스플릿에 있는 기프트하우스에서 구입한 것입니다."
 ringofillumin001,uti,LocalizedName,0,조명 반지
 ringofillumin001,uti,Description,0,"어느 손가락에든 끼우면, 빛의 반지가 은은한 초록빛을 뿜어내어 착용자가 왕국의 어두운 장소에서도 두 손을 자유롭게 사용할 수 있게 해줍니다."
 ringofillumin001,uti,DescIdentified,0,"어느 손가락에든 끼우면, 빛의 반지가 은은한 초록빛을 뿜어내어 착용자가 왕국의 어두운 장소에서도 두 손을 자유롭게 사용할 수 있게 해줍니다."
@@ -34468,8 +34468,8 @@ robeapprentice,uti,LocalizedName,0,아우렌 사회 의복
 robeapprentice,uti,Description,0,"아우렌 사회 의복은 완벽한 것 이며, 어두운 파란색, 보라색, 검은색 의색 이 잘 어울립니다. 아우렌 은 죽은 사람 들 과 함께 할 수 있는 능력 으로도 잘 알려져 있으며, 또한 전투의 열 속에서 아카니 를 엮는 능력 으로도 잘 알려져 있습니다. 루너 는 의복 의 양쪽 모두 를 뚫고 다니며 착용 시 활성화 되고, 또한 더 많은 힘을 얻었을 때 활성화 됩니다. 루너 는 활동 하지 않습니다."
 robeapprentice,uti,DescIdentified,0,"아우렌 사회 의복은 완벽한 것 이며, 어두운 파란색, 보라색, 검은색 의색 이 잘 어울립니다. 아우렌 은 죽은 사람 들 과 함께 할 수 있는 능력 으로도 잘 알려져 있으며, 또한 전투의 열 속에서 아카니 를 엮는 능력 으로도 잘 알려져 있습니다. 루너 는 의복 의 양쪽 모두 를 뚫고 다니며 착용 시 활성화 되고, 또한 더 많은 힘을 얻었을 때 활성화 됩니다. 루너 는 활동 하지 않습니다."
 rosepetals,uti,LocalizedName,0,장미꽃잎
-rosepetals,uti,Description,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
-rosepetals,uti,DescIdentified,0,"말린 장미 꽃잎에서 풍기는 은은한 땀 냄새가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+rosepetals,uti,Description,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
+rosepetals,uti,DescIdentified,0,"말린 장미 꽃잎에서 풍기는 달콤한 향기가 여전히 콧속을 맴돌며, 자칫 방심하면 그것이 맡게 될 마지막 냄새가 될 것입니다. 이 장미 꽃잎은 1레벨 주문인 수면을 시전할 때 소모됩니다."
 rottenegg,uti,LocalizedName,0,썩은 계란
 rottenegg,uti,DescIdentified,0,악취 구름 주문에서 사용됩니다.
 ruby_ward001,uti,LocalizedName,0,루비 워드 의복
@@ -34833,8 +34833,8 @@ unuwenarmor,uti,LocalizedName,0,우누웬의 갑옷
 unuwenarmor,uti,Description,0,"이 갑옷은 유누벤, 당신의 소환된 개인 비서로부터 옵니다. 이 갑옷은 당신에게 도움이 되지 않습니다. 왜냐하면 그것은 유누벤이 살아있는 땅을 떠날 때 입었던 것의 투영일 뿐이기 때문입니다."
 unuwenarmor,uti,DescIdentified,0,"이 갑옷은 유누벤, 당신의 소환된 개인 비서로부터 옵니다. 이 갑옷은 당신에게 도움이 되지 않습니다. 왜냐하면 그것은 유누벤이 살아있는 땅을 떠날 때 입었던 것의 투영일 뿐이기 때문입니다."
 unuwenspear,uti,LocalizedName,0,유우엔의 창
-unuwenspear,uti,Description,0,이것은 우누웬이 생사의 땅을 떠날 때 가지고 있던 창이다. 이것은 진짜 창의 투영일 뿐이므로 당신은 이 창을 사용할 수 없다.
-unuwenspear,uti,DescIdentified,0,이것은 우누웬이 생사의 땅을 떠날 때 가지고 있던 창이다. 이것은 진짜 창의 투영일 뿐이므로 당신은 이 창을 사용할 수 없다.
+unuwenspear,uti,Description,0,이것은 우누웬이 산 자들의 땅을 떠날 때 가지고 있던 창이다. 이것은 진짜 창의 투영일 뿐이므로 당신은 이 창을 사용할 수 없다.
+unuwenspear,uti,DescIdentified,0,이것은 우누웬이 산 자들의 땅을 떠날 때 가지고 있던 창이다. 이것은 진짜 창의 투영일 뿐이므로 당신은 이 창을 사용할 수 없다.
 venomwithin,uti,LocalizedName,0,내부의 독
 venomwithin,uti,Description,0,"이 페이지의 부피는 녹색, 뱀 피부로 묶여 있습니다. 책을 통해 손을 돌릴 때 피부의 부드러움을 느낄 수 있습니다. 페이지는 숫자를 돌릴 때 매우 밝은 녹색 색채를 가지고 있습니다. 나는 아이레나가 물었을 때 보여준 효과와 밀접하게 닮은 세 뱀을 표시했습니다. 스나이퍼 뱀 스나이퍼는 두 개의 매우 큰 톱으로 먹이를 뜯고 붙잡는 것으로 알려져 있습니다. 세 번째 바늘 모양의 톱이 톱을 썰고 독을 주입합니다. 그 결과 피부의 톱을 뜯어내는 것이 좋습니다. 매우 날카로운 칼로 잘 잘 잘 자른 것 같습니다. 만약 그렇지 않다면, 죽음은 독이 된 후 약 5 분 후에 도착합니다. 이 톱은 Moonshae에만 알려져 있으며, 실제로는 다른 곳에서는 흔하지 않습니다. Yunhun Yunhun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun"
 venomwithin,uti,DescIdentified,0,"이 페이지의 부피는 녹색, 뱀 피부로 묶여 있습니다. 책을 통해 손을 돌릴 때 피부의 부드러움을 느낄 수 있습니다. 페이지는 숫자를 돌릴 때 매우 밝은 녹색 색채를 가지고 있습니다. 나는 아이레나가 물었을 때 보여준 효과와 밀접하게 닮은 세 뱀을 표시했습니다. 스나이퍼 뱀 스나이퍼는 두 개의 매우 큰 톱으로 먹이를 뜯고 붙잡는 것으로 알려져 있습니다. 세 번째 바늘 모양의 톱이 톱을 썰고 독을 주입합니다. 그 결과 피부의 톱을 뜯어내는 것이 좋습니다. 매우 날카로운 칼로 잘 잘 잘 자른 것 같습니다. 만약 그렇지 않다면, 죽음은 독이 된 후 약 5 분 후에 도착합니다. 이 톱은 Moonshae에만 알려져 있으며, 실제로는 다른 곳에서는 흔하지 않습니다. Yunhun Yunhun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun Ajun"
@@ -34872,10 +34872,10 @@ wbwmsh005,uti,DescIdentified,0,"""적이 가까이 다가와도 걱정할 필요
 
 이 무기는 러너스 엔드의 가게 '먼 곳의 한 방'에서 가져온 것이다."
 wbwmsl002,uti,LocalizedName,0,친족 살인자
-wbwmsl002,uti,Description,0,"""투사체를 발사하기 전에 이 투석구를 몇 번 휘돌리면 더 강력한 타격이 가해집니다.
+wbwmsl002,uti,Description,0,"""투사체를 발사하기 전에 이 투석구를 몇 번 휘돌리면 더 강력한 타격이 가해집니다.""
 
 이 무기는 러너스 엔드의 상점인 '멀리서 쏜 화살'에서 판매하는 것입니다."
-wbwmsl002,uti,DescIdentified,0,"""투사체를 발사하기 전에 이 투석구를 몇 번 휘돌리면 더 강력한 타격이 가해집니다.
+wbwmsl002,uti,DescIdentified,0,"""투사체를 발사하기 전에 이 투석구를 몇 번 휘돌리면 더 강력한 타격이 가해집니다.""
 
 이 무기는 러너스 엔드의 상점인 '멀리서 쏜 화살'에서 판매하는 것입니다."
 wbwmxh003,uti,Description,0,이 무기 는 러너스 엔드 에 있는 한 가게인 슈트 오브 아파르 에서 나온 것 이다.
@@ -34935,10 +34935,10 @@ wswdg004,uti,DescIdentified,0,"""이 작은 칼은 싸움을 좋아해. 창녀�
 
 이 칼은 컷백 캣 골목의 노점상에게서 샀습니다."
 wswdg005,uti,LocalizedName,0,일렉트릭 딥
-wswdg005,uti,Description,0,"""물이 가까이 있을 때는 조심해야 한다. 이 검은 물과 아주 안 좋은 반응을 일으키기 때문이지. 그렇지 않다면, 이 검을 적의 배에 꽂아 넣어라. 상처에 강한 충격이 전해져 추가적인 고통을 줄 것이다.""
+wswdg005,uti,Description,0,"""물이 가까이 있을 때는 조심해야 한다. 이 검은 물과 아주 안 좋은 반응을 일으키기 때문이지. 그렇지 않다면, 이 검을 적의 배에 꽂아 넣어라. 상처에 강한 전기 충격이 전해져 추가적인 고통을 줄 것이다.""
 
 이 특정 검은 컷백 캣 앨리의 길가에서 구입한 것이다."
-wswdg005,uti,DescIdentified,0,"""물이 가까이 있을 때는 조심해야 한다. 이 검은 물과 아주 안 좋은 반응을 일으키기 때문이지. 그렇지 않다면, 이 검을 적의 배에 꽂아 넣어라. 상처에 강한 충격이 전해져 추가적인 고통을 줄 것이다.""
+wswdg005,uti,DescIdentified,0,"""물이 가까이 있을 때는 조심해야 한다. 이 검은 물과 아주 안 좋은 반응을 일으키기 때문이지. 그렇지 않다면, 이 검을 적의 배에 꽂아 넣어라. 상처에 강한 전기 충격이 전해져 추가적인 고통을 줄 것이다.""
 
 이 특정 검은 컷백 캣 앨리의 길가에서 구입한 것이다."
 wswmdg003,uti,Description,0,"""특별한 곳에 몰래 들어가야 하는데 그럴 능력이 부족했던 적 있나? 이 작은 칼은 필요할 때 필요한 도움을 줄 수 있다.""
